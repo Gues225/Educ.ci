@@ -1,0 +1,72 @@
+﻿<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#F6EEE0">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<title>Educ.ci — Le sentier du savoir</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📖</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <div class="topbar">
+    <div class="title">Educ.ci</div>
+    <div class="stars" id="topStars">★ 0</div>
+  </div>
+
+  <!-- VUE CARTE -->
+  <div class="view active" id="viewMap">
+    <div class="map" id="mapContainer"></div>
+  </div>
+
+  <!-- VUE OBSTACLE -->
+  <div class="view" id="viewObstacle">
+    <button class="back" id="backFromObstacle">← Carte</button>
+    <div class="obstacle-head">
+      <h2 id="obstacleTitle"></h2>
+      <p id="obstacleSub"></p>
+    </div>
+    <div id="epreuveList"></div>
+  </div>
+
+  <!-- VUE EXERCICE -->
+  <div class="view" id="viewExercise">
+    <button class="back" id="backFromExercise">← Épreuve</button>
+    <div class="exercise" id="exerciseHost"></div>
+  </div>
+
+  <!-- VUE RÉCOMPENSE -->
+  <div class="view" id="viewReward">
+    <div class="reward" id="rewardHost"></div>
+  </div>
+
+  <!-- VUE PARENT -->
+  <div class="view" id="viewParent">
+    <h2 style="margin-bottom:14px;font-size:22px;font-weight:800">Espace parent</h2>
+    <div id="parentHost"></div>
+  </div>
+</div>
+
+<nav class="bottomnav">
+  <button class="active" data-view="map"><span class="ic">🗺️</span>Carte</button>
+  <button data-view="parent"><span class="ic">👨‍👩‍👧</span>Parent</button>
+</nav>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script>
+if('serviceWorker' in navigator){
+  window.addEventListener('load', ()=> {
+    navigator.serviceWorker.register('./sw.js').then(reg => {
+      if(reg.active){ reg.active.postMessage({type:'PRECACHE_VIDEOS'}); }
+      else if(reg.installing){ reg.installing.addEventListener('statechange', ()=>{ if(reg.active) reg.active.postMessage({type:'PRECACHE_VIDEOS'}); }); }
+    }).catch(()=>{});
+  });
+}
+</script>
+</body>
+</html>

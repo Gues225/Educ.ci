@@ -1,0 +1,15 @@
+# Dependencies
+motion/node_modules/
+node_modules/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
+
+# Temp / generated QC
+out/stills/
+*.tmp
+
+# Keep rendered videos and posters (they are deliverables)
+EOF

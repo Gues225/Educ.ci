@@ -1,0 +1,577 @@
+﻿<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Educ.ci — pitch 30s</title>
+<style>
+  @font-face{font-family:'x';src:local('Arial Black')}
+  :root{
+    --cream:#F6EEE0; --sand:#E7D5B8; --ink:#17120F;
+    --terra:#BE4326; --orange:#F2A03D; --green:#104E42;
+    --indigo:#16305C; --gold:#E3B23C; --deep:#0C1B33;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{background:#000;overflow:hidden}
+  #stage{position:relative;width:1920px;height:1080px;overflow:hidden;background:var(--cream);
+    font-family:'Segoe UI',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  .scene{position:absolute;inset:0;will-change:opacity,transform}
+  .display{font-family:'Arial Black','Segoe UI Black',sans-serif;letter-spacing:-.035em;line-height:.94}
+  .serif{font-family:Georgia,'Times New Roman',serif;font-style:italic;letter-spacing:-.01em}
+  .eyebrow{font-size:21px;letter-spacing:.34em;text-transform:uppercase;font-weight:700}
+  .grain{position:absolute;inset:0;pointer-events:none;opacity:.05;mix-blend-mode:multiply;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E")}
+  .wax{position:absolute;inset:-10%;
+    background-image:
+      repeating-linear-gradient(45deg, rgba(227,178,60,.16) 0 2px, transparent 2px 46px),
+      repeating-linear-gradient(-45deg, rgba(227,178,60,.16) 0 2px, transparent 2px 46px)}
+  .band{position:absolute;left:0;right:0;height:26px;
+    background-image:repeating-linear-gradient(90deg,var(--gold) 0 26px,transparent 26px 52px)}
+  .w{display:inline-block}
+</style>
+</head>
+<body>
+<div id="stage">
+
+  <!-- ================= SCÈNE 1 — IL ÉTAIT UNE FOIS ================= -->
+  <div class="scene" id="s1" style="background:var(--indigo)">
+    <div class="wax"></div>
+    <div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px">
+      <div id="s1k" class="eyebrow" style="color:var(--gold)">Côte d’Ivoire · 2026</div>
+      <div id="s1a" class="serif" style="font-size:136px;color:var(--cream);line-height:1">Il était une fois…</div>
+      <div id="s1r" style="width:16px;height:16px;background:var(--gold);transform:rotate(45deg) scale(0);opacity:.9"></div>
+      <div id="s1b" style="font-size:52px;color:rgba(246,238,224,.82);font-weight:300;letter-spacing:.01em">
+        un enfant qui n’aimait pas réviser.
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= SCÈNE 2 — LE PROBLÈME ================= -->
+  <div class="scene" id="s2" style="background:var(--cream)">
+    <div style="position:absolute;left:150px;top:250px;width:820px">
+      <div id="s2e" class="eyebrow" style="color:var(--terra)">Le problème</div>
+      <div id="s2t" class="display" style="font-size:96px;color:var(--ink);margin-top:26px">
+        Chaque soir,<br>la même bataille.
+      </div>
+      <div id="s2p" style="font-size:31px;line-height:1.5;color:rgba(23,18,15,.66);margin-top:34px;max-width:700px;font-weight:400">
+        Des devoirs photocopiés, une concentration qui s’effiloche, et des parents qui font l’école après le travail.
+      </div>
+    </div>
+
+    <!-- cahier -->
+    <div id="s2book" style="position:absolute;right:150px;top:170px;width:620px;height:760px;
+      background:#fff;border-radius:6px;transform-origin:50% 50%;
+      box-shadow:0 40px 90px rgba(23,18,15,.22), 0 2px 0 rgba(0,0,0,.06)">
+      <div style="position:absolute;inset:0;border-radius:6px;overflow:hidden">
+        <div style="position:absolute;left:64px;top:0;bottom:0;width:2px;background:#E9C9C0"></div>
+        <div id="s2rules" style="position:absolute;inset:0"></div>
+        <div style="position:absolute;left:96px;top:64px;right:56px">
+          <div style="font-family:'Arial Black';font-size:27px;color:#2A2320">Exercice 12</div>
+          <div style="font-size:17px;color:#8A7F79;margin-top:8px">Conjuguez le verbe « être » au présent.</div>
+          <div id="s2lines" style="margin-top:44px;display:flex;flex-direction:column;gap:38px"></div>
+        </div>
+        <div id="s2cross" style="position:absolute;inset:0"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= SCÈNE 3 — LE SENTIER ================= -->
+  <div class="scene" id="s3" style="background:var(--green)">
+    <div id="s3t" class="display" style="position:absolute;left:150px;top:110px;width:1100px;font-size:86px;color:var(--cream)">
+      Et si le programme devenait un&nbsp;sentier&nbsp;?
+    </div>
+    <svg id="s3map" width="1920" height="1080" style="position:absolute;inset:0">
+      <path id="s3path" d="" fill="none" stroke="rgba(246,238,224,.28)" stroke-width="7" stroke-linecap="round"/>
+      <path id="s3path2" d="" fill="none" stroke="var(--gold)" stroke-width="7" stroke-linecap="round"/>
+    </svg>
+    <div id="s3nodes" style="position:absolute;inset:0"></div>
+    <div id="s3cap" style="position:absolute;left:150px;bottom:96px;font-size:17px;letter-spacing:.22em;text-transform:uppercase;color:rgba(246,238,224,.5);font-weight:700;opacity:0">
+      Le parcours officiel · préscolaire → primaire
+    </div>
+  </div>
+
+  <!-- ================= SCÈNE 4 — LE PRODUIT ================= -->
+  <div class="scene" id="s4" style="background:var(--cream)">
+    <div style="position:absolute;left:150px;top:300px;width:720px">
+      <div id="s4e" class="eyebrow" style="color:var(--terra)">Le produit</div>
+      <div id="s4t" class="display" style="font-size:84px;color:var(--ink);margin-top:24px">
+        9 étapes,<br>de la maternelle<br>au CM2.
+      </div>
+      <div id="s4p" style="font-size:29px;line-height:1.55;color:rgba(23,18,15,.66);margin-top:32px;max-width:680px">
+        Des épreuves de 4 minutes. Un parcours qui s’adapte au niveau réel de l’enfant, pas à son âge.
+      </div>
+    </div>
+
+    <!-- téléphone -->
+    <div id="s4phone" style="position:absolute;right:230px;top:120px;width:432px;height:840px;
+      background:var(--ink);border-radius:56px;padding:14px;transform-origin:50% 60%;
+      box-shadow:0 50px 110px rgba(23,18,15,.3)">
+      <div style="position:relative;width:100%;height:100%;background:#FBF6EC;border-radius:44px;overflow:hidden">
+        <!-- header -->
+        <div style="position:absolute;left:0;right:0;top:0;height:118px;padding:34px 28px 0;display:flex;align-items:center;gap:14px">
+          <div style="width:46px;height:46px;border-radius:50%;background:var(--terra);color:#fff;display:flex;align-items:center;justify-content:center;font-family:'Arial Black';font-size:20px">A</div>
+          <div>
+            <div style="font-family:'Arial Black';font-size:21px;color:var(--ink)">Le Sentier</div>
+            <div style="font-size:13px;color:rgba(23,18,15,.5)">Aya · CP1</div>
+          </div>
+          <div style="margin-left:auto;display:flex;gap:5px" id="s4stars"></div>
+        </div>
+        <!-- carte épreuve -->
+        <div id="s4card" style="position:absolute;left:22px;right:22px;top:170px;bottom:26px;background:#fff;border-radius:26px;
+          box-shadow:0 16px 40px rgba(23,18,15,.09);padding:30px 26px">
+          <div style="font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--terra);font-weight:700">Obstacle 1 · Lecture</div>
+          <div style="font-family:'Arial Black';font-size:27px;color:var(--ink);margin-top:10px" id="s4cardT">Les syllabes</div>
+          <div style="font-size:15px;color:rgba(23,18,15,.55);margin-top:8px">Touche la syllabe que tu entends.</div>
+          <div style="margin-top:26px;display:flex;gap:10px">
+            <div style="width:44px;height:44px;border-radius:50%;background:var(--indigo);display:flex;align-items:center;justify-content:center">
+              <div style="width:0;height:0;border-left:13px solid #fff;border-top:8px solid transparent;border-bottom:8px solid transparent;margin-left:4px"></div>
+            </div>
+            <div style="height:44px;flex:1;border-radius:22px;background:#F1E8DA;display:flex;align-items:center;gap:3px;padding:0 16px" id="s4wave"></div>
+          </div>
+          <div style="position:absolute;left:26px;right:26px;top:262px;display:flex;gap:12px;justify-content:center">
+            <div class="tile" id="s4t1" style="width:104px;height:104px;border-radius:20px;background:#F4ECDE;border:2px solid #E4D6BF;display:flex;align-items:center;justify-content:center;font-family:'Arial Black';font-size:34px;color:var(--ink)">MA</div>
+            <div class="tile" id="s4t2" style="width:104px;height:104px;border-radius:20px;background:#F4ECDE;border:2px solid #E4D6BF;display:flex;align-items:center;justify-content:center;font-family:'Arial Black';font-size:34px;color:var(--ink)">MI</div>
+            <div class="tile" id="s4t3" style="width:104px;height:104px;border-radius:20px;background:#F4ECDE;border:2px solid #E4D6BF;display:flex;align-items:center;justify-content:center;font-family:'Arial Black';font-size:34px;color:var(--ink)">MO</div>
+          </div>
+          <div id="s4reward" style="position:absolute;left:26px;right:26px;bottom:110px;opacity:0">
+            <div style="font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:rgba(23,18,15,.42);font-weight:700">Épisode débloqué</div>
+            <div style="display:flex;gap:6px;margin-top:10px" id="s4eps"></div>
+          </div>
+          <div id="s4ok" style="position:absolute;left:26px;right:26px;bottom:26px;height:66px;border-radius:18px;background:var(--green);color:#fff;
+            display:flex;align-items:center;justify-content:center;gap:12px;font-size:17px;font-weight:700;opacity:0">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+            Obstacle franchi
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= SCÈNE 5 — LA RÉCOMPENSE ================= -->
+  <div class="scene" id="s5" style="background:var(--terra)">
+    <div style="position:absolute;inset:0;overflow:hidden">
+      <!-- soleil -->
+      <div id="s5sun" style="position:absolute;right:170px;top:60px;width:340px;height:340px;border-radius:50%;background:var(--gold);opacity:.92"></div>
+      <!-- collines -->
+      <svg viewBox="0 0 1920 1080" style="position:absolute;inset:0" preserveAspectRatio="none">
+        <path d="M0 760 C 260 640, 470 800, 760 720 S 1180 600, 1440 700 S 1760 760, 1920 700 L1920 1080 L0 1080Z" fill="#0B3A32" opacity=".9"/>
+        <path d="M0 860 C 300 800, 520 900, 820 840 S 1280 760, 1560 840 S 1820 880, 1920 840 L1920 1080 L0 1080Z" fill="#072A24"/>
+      </svg>
+      <!-- Ananzè -->
+      <svg id="s5spider" width="420" height="420" viewBox="0 0 200 200" style="position:absolute;left:1180px;top:430px;color:var(--ink)">
+        <g stroke="currentColor" stroke-width="8" fill="none" stroke-linecap="round">
+          <path d="M86 104 C 62 96, 44 74, 36 48"/>
+          <path d="M84 114 C 56 112, 36 100, 22 82"/>
+          <path d="M84 124 C 56 132, 36 148, 24 168"/>
+          <path d="M88 132 C 68 148, 58 168, 54 188"/>
+          <path d="M114 104 C 138 96, 156 74, 164 48"/>
+          <path d="M116 114 C 144 112, 164 100, 178 82"/>
+          <path d="M116 124 C 144 132, 164 148, 176 168"/>
+          <path d="M112 132 C 132 148, 142 168, 146 188"/>
+        </g>
+        <ellipse cx="100" cy="116" rx="30" ry="27" fill="currentColor"/>
+        <circle cx="100" cy="80" r="19" fill="currentColor"/>
+        <circle cx="93" cy="76" r="4.2" fill="var(--gold)"/>
+        <circle cx="107" cy="76" r="4.2" fill="var(--gold)"/>
+      </svg>
+    </div>
+
+    <div style="position:absolute;left:150px;top:230px;width:900px">
+      <div id="s5e" class="eyebrow" style="color:rgba(246,238,224,.75)">La récompense</div>
+      <div id="s5t" class="display" style="font-size:82px;color:var(--cream);margin-top:24px">
+        Chaque obstacle franchi<br>ouvre un épisode<br>du conte.
+      </div>
+      <div id="s5p" style="font-size:28px;color:rgba(246,238,224,.8);margin-top:30px;line-height:1.5">
+        <b style="color:var(--gold)">5 épisodes · 30 secondes.</b><br>
+        Une histoire vraie de chez nous, découpée comme une série.
+      </div>
+    </div>
+
+    <div id="s5strip" style="position:absolute;left:150px;bottom:110px;display:flex;gap:14px"></div>
+  </div>
+
+  <!-- ================= SCÈNE 6 — BILINGUE ================= -->
+  <div class="scene" id="s6" style="background:var(--cream)">
+    <div style="position:absolute;left:150px;top:250px;width:760px">
+      <div id="s6e" class="eyebrow" style="color:var(--terra)">Bilingue, vraiment</div>
+      <div id="s6t" class="display" style="font-size:88px;color:var(--ink);margin-top:24px">
+        Français.<br>Anglais.<br>Ou les deux.
+      </div>
+      <div id="s6p" style="font-size:28px;line-height:1.55;color:rgba(23,18,15,.66);margin-top:30px;max-width:640px">
+        L’interface et la langue d’apprentissage se règlent séparément.
+        Un enfant francophone apprend l’anglais sans quitter sa langue.
+      </div>
+    </div>
+
+    <div style="position:absolute;right:170px;top:230px;width:640px">
+      <!-- toggle -->
+      <div id="s6toggle" style="width:250px;height:64px;border-radius:32px;background:#E9DECD;position:relative;margin:0 auto 40px">
+        <div id="s6knob" style="position:absolute;top:6px;left:6px;width:119px;height:52px;border-radius:26px;background:var(--ink);"></div>
+        <div style="position:absolute;inset:0;display:flex;align-items:center;font-family:'Arial Black';font-size:19px">
+          <div id="s6fr" style="width:50%;text-align:center;color:#fff;position:relative;z-index:2">FR</div>
+          <div id="s6en" style="width:50%;text-align:center;color:rgba(23,18,15,.45);position:relative;z-index:2">EN</div>
+        </div>
+      </div>
+      <!-- carte -->
+      <div style="background:#fff;border-radius:28px;padding:44px 40px;box-shadow:0 30px 70px rgba(23,18,15,.13)">
+        <div style="position:relative;height:18px">
+          <div id="s6kick" style="position:absolute;inset:0;font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--terra);font-weight:700">Obstacle 1 · Lecture</div>
+          <div id="s6kickEn" style="position:absolute;inset:0;font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--terra);font-weight:700;opacity:0">Challenge 1 · Reading</div>
+        </div>
+        <div style="position:relative;height:76px;margin-top:12px">
+          <div id="s6frT" style="position:absolute;inset:0;font-family:'Arial Black';font-size:38px;color:var(--ink)">Les syllabes</div>
+          <div id="s6enT" style="position:absolute;inset:0;font-family:'Arial Black';font-size:38px;color:var(--ink);opacity:0">Syllables</div>
+        </div>
+        <div style="position:relative;height:34px">
+          <div id="s6frS" style="position:absolute;inset:0;font-size:18px;color:rgba(23,18,15,.55)">Touche la syllabe que tu entends.</div>
+          <div id="s6enS" style="position:absolute;inset:0;font-size:18px;color:rgba(23,18,15,.55);opacity:0">Tap the syllable you hear.</div>
+        </div>
+        <div style="margin-top:34px;display:flex;gap:12px">
+          <div style="flex:1;height:76px;border-radius:16px;background:#F4ECDE;display:flex;align-items:center;justify-content:center;font-family:'Arial Black';font-size:24px;color:var(--ink)">MA</div>
+          <div style="flex:1;height:76px;border-radius:16px;background:var(--green);color:#fff;display:flex;align-items:center;justify-content:center;font-family:'Arial Black';font-size:24px">MI</div>
+          <div style="flex:1;height:76px;border-radius:16px;background:#F4ECDE;display:flex;align-items:center;justify-content:center;font-family:'Arial Black';font-size:24px;color:var(--ink)">MO</div>
+        </div>
+      </div>
+      <div id="s6cap" style="text-align:center;margin-top:26px;font-size:16px;color:rgba(23,18,15,.45);letter-spacing:.02em">
+        Le même exercice, dans l’autre langue. L’interface suit — ou pas.
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= SCÈNE 7 — SIGNATURE ================= -->
+  <div class="scene" id="s7" style="background:var(--cream)">
+    <div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center">
+      <div id="s7mark" class="display" style="font-size:190px;color:var(--ink);letter-spacing:-.05em">Educ.ci</div>
+      <svg id="s7arc" width="700" height="60" viewBox="0 0 700 60" style="margin-top:-6px">
+        <path d="M8 46 C 180 8, 520 8, 692 46" fill="none" stroke="var(--gold)" stroke-width="9" stroke-linecap="round"/>
+      </svg>
+      <div id="s7tag" class="serif" style="font-size:44px;color:rgba(23,18,15,.72);margin-top:26px">Le sentier du savoir</div>
+      <div id="s7lvl" style="margin-top:64px;font-size:17px;letter-spacing:.2em;color:rgba(23,18,15,.42);font-weight:600;text-transform:uppercase">
+        Maternelle · CP1 · CP2 · CE1 · CE2 · CM1 · CM2
+      </div>
+      <div id="s7cta" style="margin-top:26px;font-size:19px;color:var(--terra);font-weight:700;letter-spacing:.02em">
+        Hors ligne · Android &amp; Web · dès la rentrée
+      </div>
+    </div>
+  </div>
+
+  <div class="grain"></div>
+</div>
+
+<script>
+/* ---------------- moteur déterministe ---------------- */
+const S = (t,a,b)=>Math.min(1,Math.max(0,(t-a)/(b-a)));
+const eo = x=>1-Math.pow(1-x,3);
+const ei = x=>x*x*x;
+const eio= x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const lerp=(a,b,p)=>a+(b-a)*p;
+const back=(x,s=1.6)=>{const c=s+1;return 1+c*Math.pow(x-1,3)+s*Math.pow(x-1,2);};
+const $ = id=>document.getElementById(id);
+const st=(el,o)=>{for(const k in o) el.style[k]=o[k];};
+
+/* ---------------- construction ---------------- */
+// règles du cahier
+(()=>{
+  const box=$('s2rules');
+  let h='';
+  for(let y=150;y<760;y+=46) h+=`<div style="position:absolute;left:0;right:0;top:${y}px;height:1px;background:#EFE3DA"></div>`;
+  box.innerHTML=h;
+  // lignes d'écriture factices
+  const lines=$('s2lines');
+  const widths=[420,470,380,450,300,410,360];
+  lines.innerHTML=widths.map(w=>`<div style="height:13px;width:${w}px;border-radius:7px;background:#EFE7E1"></div>`).join('');
+})();
+
+// croix rouges (alignées sur les lignes du cahier)
+(()=>{
+  const c=$('s2cross');
+  const rows=[1,2,4,5,6];
+  const xs=[112,236,146,292,196];
+  c.innerHTML=rows.map((r,i)=>{
+    const x=xs[i], y=171+51*r-10;
+    return `<div class="cross" style="position:absolute;left:${x}px;top:${y}px;width:34px;height:34px;opacity:0">
+    <div style="position:absolute;left:0;top:15px;width:34px;height:4px;background:#C63A28;transform:rotate(45deg);border-radius:2px"></div>
+    <div style="position:absolute;left:0;top:15px;width:34px;height:4px;background:#C63A28;transform:rotate(-45deg);border-radius:2px"></div>
+  </div>`;
+  }).join('');
+})();
+
+// sentier : noeuds (positions le long d'une courbe douce)
+const NODES=[
+  {x:150,y:772,l:'PS'},{x:352,y:642,l:'MS'},{x:524,y:534,l:'GS'},
+  {x:706,y:664,l:'CP1'},{x:872,y:772,l:'CP2'},{x:1036,y:626,l:'CE1'},
+  {x:1204,y:520,l:'CE2'},{x:1378,y:648,l:'CM1'},{x:1546,y:768,l:'CM2'}
+];
+// spline Catmull-Rom -> Bézier : la courbe passe exactement par chaque noeud
+(()=>{
+  const P=NODES;
+  const get=i=>P[Math.max(0,Math.min(P.length-1,i))];
+  let d=`M ${P[0].x} ${P[0].y}`;
+  for(let i=0;i<P.length-1;i++){
+    const p0=get(i-1),p1=get(i),p2=get(i+1),p3=get(i+2);
+    const c1x=p1.x+(p2.x-p0.x)/6, c1y=p1.y+(p2.y-p0.y)/6;
+    const c2x=p2.x-(p3.x-p1.x)/6, c2y=p2.y-(p3.y-p1.y)/6;
+    d+=` C ${c1x.toFixed(1)} ${c1y.toFixed(1)}, ${c2x.toFixed(1)} ${c2y.toFixed(1)}, ${p2.x} ${p2.y}`;
+  }
+  $('s3path').setAttribute('d',d);
+  $('s3path2').setAttribute('d',d);
+})();
+(()=>{
+  $('s3nodes').innerHTML=NODES.map((n,i)=>{
+    const peak = (i>0 && i<NODES.length-1) ? (n.y < NODES[i-1].y && n.y < NODES[i+1].y) : false;
+    const ly = peak ? -62 : 58;
+    return `
+    <div class="nd" style="position:absolute;left:${n.x-26}px;top:${n.y-26}px;width:52px;height:52px;border-radius:50%;
+      background:var(--cream);display:flex;align-items:center;justify-content:center;opacity:0">
+      <div style="width:16px;height:16px;border-radius:50%;background:var(--green)"></div>
+      <div style="position:absolute;top:${ly}px;font-size:17px;letter-spacing:.14em;color:rgba(246,238,224,.92);font-weight:700;white-space:nowrap">${n.l}</div>
+    </div>`;
+  }).join('');
+})();
+
+// étoiles du header téléphone
+$('s4stars').innerHTML=[0,1,2].map(i=>`<div class="hstar" style="width:13px;height:13px;background:var(--gold);opacity:.2;clip-path:polygon(50% 0%,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%)"></div>`).join('');
+
+// onde audio
+(()=>{
+  const bars=[];for(let i=0;i<26;i++){bars.push(`<div class="bar" style="width:3px;border-radius:2px;background:rgba(22,48,92,.45);height:${6+Math.random()*16}px"></div>`);}
+  $('s4wave').innerHTML=bars.join('');
+})();
+
+// vignettes du conte débloqué
+$('s4eps').innerHTML=[1,2,3,4,5].map(i=>
+  `<div class="mep" style="flex:1;height:44px;border-radius:8px;background:#EDE3D2;display:flex;align-items:center;justify-content:center;
+    font-family:'Arial Black';font-size:14px;color:rgba(23,18,15,.45)">${i}</div>`).join('');
+
+// bande de 5 épisodes
+(()=>{
+  const strip=$('s5strip');
+  strip.innerHTML=[1,2,3,4,5].map(i=>`
+    <div class="ep" style="width:132px;height:96px;border-radius:12px;background:rgba(12,27,51,.35);border:1.5px solid rgba(246,238,224,.25);
+      display:flex;align-items:center;justify-content:center;opacity:.45">
+      <div style="font-family:'Arial Black';font-size:26px;color:rgba(246,238,224,.8)">${i}</div>
+    </div>`).join('');
+})();
+
+const crosses=[...document.querySelectorAll('.cross')];
+const nodes=[...document.querySelectorAll('.nd')];
+const stars=[...document.querySelectorAll('.hstar')];
+const bars=[...document.querySelectorAll('.bar')];
+const eps=[...document.querySelectorAll('.ep')];
+const meps=[...document.querySelectorAll('.mep')];
+
+/* ---------------- timeline ---------------- */
+const T1=0, T2=4.2, T3=8.6, T4=12.8, T5=18.6, T6=23.0, T7=27.4, END=30;
+
+function fade(el, t, inA, inB, outA, outB){
+  const i = S(t,inA,inB), o = outA==null?1:1-S(t,outA,outB);
+  el.style.opacity = String(i*o);
+  return i*o;
+}
+
+window.seek = function(t){
+  /* ---------- S1 ---------- */
+  {
+    const v = fade($('s1'), t, T1, T1+.5, null, null);
+    $('s1k').style.opacity = S(t,.25,.9);
+    $('s1k').style.letterSpacing = lerp(.5,.34,eo(S(t,.25,1.3)))+'em';
+    const a = S(t,.45,1.5);
+    $('s1a').style.opacity = a;
+    $('s1a').style.transform = `translateY(${lerp(46,0,eo(a))}px)`;
+    $('s1a').style.filter = `blur(${lerp(10,0,eo(a))}px)`;
+    const b = S(t,1.7,2.7);
+    $('s1b').style.opacity = b*.95;
+    $('s1b').style.transform = `translateY(${lerp(30,0,eo(b))}px)`;
+    $('s1r').style.transform = `rotate(45deg) scale(${lerp(0,1,back(S(t,1.55,2.0)))})`;
+    if(t>=T2 || v<.001) $('s1').style.display='none'; else $('s1').style.display='block';
+  }
+
+  /* ---------- S2 ---------- */
+  {
+    $('s2').style.opacity = '1';
+    $('s2e').style.opacity = S(t,T2+.2,T2+.7);
+    const tt = S(t,T2+.35,T2+1.2);
+    $('s2t').style.opacity = tt;
+    $('s2t').style.transform = `translateY(${lerp(40,0,eo(tt))}px)`;
+    const p = S(t,T2+.9,T2+1.6);
+    $('s2p').style.opacity = p*.95;
+    $('s2p').style.transform = `translateY(${lerp(24,0,eo(p))}px)`;
+
+    const bk = S(t,T2+.15,T2+1.0);
+    const crumple = S(t,T3-1.5,T3-.25);
+    $('s2book').style.opacity = bk;
+    $('s2book').style.transform =
+      `translate(${lerp(90,0,eo(bk))}px, ${lerp(-30,0,eo(bk))}px) rotate(${lerp(6,-2.2,eo(bk)) + crumple*10}deg) scale(${lerp(1,1,eo(bk)) * lerp(1,.16,eio(crumple))})`;
+    $('s2book').style.borderRadius = lerp(6,40,eio(crumple))+'px';
+    $('s2book').style.filter = `blur(${lerp(0,1.4,crumple)}px)`;
+    crosses.forEach((c,i)=>{
+      const a = S(t, T2+1.4+i*.22, T2+1.6+i*.22);
+      c.style.opacity = a;
+      c.style.transform = `scale(${lerp(1.6,1,back(a))})`;
+    });
+    $('s2').style.display = (t>=T2 && t<T3)?'block':'none';
+  }
+
+  /* ---------- S3 ---------- */
+  {
+    $('s3').style.opacity = '1';
+    const tt = S(t,T3+.25,T3+1.1);
+    $('s3t').style.opacity = tt;
+    $('s3t').style.transform = `translateY(${lerp(40,0,eo(tt))}px)`;
+
+    const L = $('s3path').getTotalLength();
+    const draw = eio(S(t,T3+.7,T3+2.6));
+    $('s3path').style.strokeDasharray = L;
+    $('s3path').style.strokeDashoffset = L;
+    $('s3path2').style.strokeDasharray = L;
+    $('s3path2').style.strokeDashoffset = L*(1-draw);
+
+    nodes.forEach((n,i)=>{
+      const a = S(t, T3+.9+i*.19, T3+1.15+i*.19);
+      n.style.opacity = a;
+      n.style.transform = `scale(${lerp(.3,1,back(a))})`;
+      const active = i===3;
+      n.style.background = active ? 'var(--gold)' : 'var(--cream)';
+      if(active) n.style.boxShadow='0 0 0 10px rgba(227,178,60,.22)';
+    });
+    $('s3cap').style.opacity = S(t,T3+2.4,T3+3.0)*.95;
+    $('s3').style.display = (t>=T3 && t<T4)?'block':'none';
+  }
+
+  /* ---------- S4 ---------- */
+  {
+    const v = fade($('s4'), t, T4-.35, T4+.35, null, null);
+    $('s4e').style.opacity = S(t,T4+.2,T4+.7);
+    const tt = S(t,T4+.35,T4+1.15);
+    $('s4t').style.opacity = tt;
+    $('s4t').style.transform = `translateY(${lerp(44,0,eo(tt))}px)`;
+    const p = S(t,T4+.9,T4+1.6);
+    $('s4p').style.opacity = p*.95;
+    $('s4p').style.transform = `translateY(${lerp(24,0,eo(p))}px)`;
+
+    const ph = S(t,T4+.1,T4+1.1);
+    $('s4phone').style.opacity = ph;
+    $('s4phone').style.transform = `translateY(${lerp(120,0,eo(ph))}px) rotate(${lerp(7,0,eo(ph))}deg) scale(${lerp(.94,1,eo(ph))})`;
+
+    const cd = S(t,T4+.6,T4+1.3);
+    $('s4card').style.opacity = cd;
+    $('s4card').style.transform = `translateY(${lerp(30,0,eo(cd))}px)`;
+
+    // onde animée
+    bars.forEach((b,i)=>{
+      const w = Math.sin((t*7.2) - i*.42);
+      b.style.height = (9 + Math.abs(w)*20)+'px';
+      b.style.opacity = .35+Math.abs(w)*.45;
+    });
+
+    // tuile MI qui monte
+    const lift = eio(S(t,T4+3.3,T4+3.85));
+    const t2 = $('s4t2');
+    t2.style.transform = `translateY(${lerp(0,-26,lift)}px) scale(${lerp(1,1.09,lift)})`;
+    t2.style.background = lift>.5?'var(--gold)':'#F4ECDE';
+    t2.style.borderColor = lift>.5?'var(--gold)':'#E4D6BF';
+    t2.style.boxShadow = lift>.5?`0 ${lerp(0,18,lift)}px 30px rgba(227,178,60,.45)`:'none';
+
+    const ok = S(t,T4+3.9,T4+4.25);
+    $('s4ok').style.opacity = ok;
+    $('s4ok').style.transform = `translateY(${lerp(16,0,eo(ok))}px)`;
+
+    stars.forEach((s,i)=>{
+      const a = S(t,T4+4.2+i*.16,T4+4.45+i*.16);
+      s.style.opacity = String(lerp(.2,1,a));
+      s.style.transform = `scale(${lerp(.6,1,back(a))})`;
+    });
+
+    const rw = S(t,T4+4.45,T4+4.85);
+    $('s4reward').style.opacity = rw;
+    $('s4reward').style.transform = `translateY(${lerp(12,0,eo(rw))}px)`;
+    meps.forEach((e,i)=>{
+      const a = i===0 ? S(t,T4+4.6,T4+4.8) : 0;
+      e.style.background = a>.5?'rgba(227,178,60,.85)':'#EDE3D2';
+      e.style.color = a>.5?'#17120F':'rgba(23,18,15,.45)';
+    });
+    $('s4').style.display = (t < T5 && v>=.001)?'block':'none';
+  }
+
+  /* ---------- S5 ---------- */
+  {
+    $('s5').style.opacity = '1';
+    $('s5').style.display = (t >= T5 && t < T6)?'block':'none';
+    $('s5e').style.opacity = S(t,T5+.2,T5+.7);
+    const tt = S(t,T5+.35,T5+1.15);
+    $('s5t').style.opacity = tt;
+    $('s5t').style.transform = `translateY(${lerp(46,0,eo(tt))}px)`;
+    const p = S(t,T5+.95,T5+1.6);
+    $('s5p').style.opacity = p*.95;
+
+    // soleil qui respire
+    const br = 1 + Math.sin(t*1.1)*.012;
+    $('s5sun').style.transform = `scale(${br})`;
+    // araignée qui avance légèrement
+    const wob = Math.sin(t*1.6)*8;
+    $('s5spider').style.transform = `translate(${lerp(80,0,eo(S(t,T5+.3,T5+1.8)))}px, ${wob}px) rotate(${Math.sin(t*1.2)*2.2}deg)`;
+    $('s5spider').style.opacity = S(t,T5+.3,T5+1.2);
+
+    eps.forEach((e,i)=>{
+      const a = S(t,T5+2.0+i*.28,T5+2.25+i*.28);
+      e.style.opacity = String(lerp(.45,1,a));
+      e.style.background = a>.5?`rgba(227,178,60,${.85*a})`:'rgba(12,27,51,.35)';
+      e.style.transform = `translateY(${lerp(14,0,eo(a))}px)`;
+    });
+  }
+
+  /* ---------- S6 ---------- */
+  {
+    $('s6').style.opacity = '1';
+    $('s6e').style.opacity = S(t,T6+.2,T6+.7);
+    const tt = S(t,T6+.35,T6+1.15);
+    $('s6t').style.opacity = tt;
+    $('s6t').style.transform = `translateY(${lerp(44,0,eo(tt))}px)`;
+    const p = S(t,T6+.9,T6+1.6);
+    $('s6p').style.opacity = p*.95;
+
+    const sw = eio(S(t,T6+2.75,T6+3.15)); // bascule FR -> EN
+    $('s6knob').style.transform = `translateX(${sw*119}px)`;
+    $('s6fr').style.color = sw>.5?'rgba(23,18,15,.45)':'#fff';
+    $('s6en').style.color = sw>.5?'#fff':'rgba(23,18,15,.45)';
+
+    // fondu-sortie puis fondu-entrée : jamais les deux textes superposés
+    const swap=(fr,en,o=18)=>{
+      const a=S(t,T6+2.7,T6+2.9), b=S(t,T6+2.95,T6+3.2);
+      fr.style.opacity=String(1-a); fr.style.transform=`translateY(${-o*a}px)`;
+      en.style.opacity=String(b);   en.style.transform=`translateY(${o*(1-b)}px)`;
+    };
+    swap($('s6kick'),$('s6kickEn'),12);
+    swap($('s6frT'),$('s6enT'),26);
+    swap($('s6frS'),$('s6enS'),16);
+
+    $('s6cap').style.opacity = S(t,T6+1.4,T6+1.9)*.95;
+    $('s6').style.display = (t >= T6 && t < T7-.2)?'block':'none';
+  }
+
+  /* ---------- S7 ---------- */
+  {
+    const cut = T7-.2;              // coupe franche : le carton final arrive plein, jamais de trou
+    const on = t >= cut;
+    $('s7').style.display = on?'block':'none';
+    $('s7').style.opacity = '1';
+    const settle = S(t,cut,cut+.5);
+    $('s7mark').style.opacity = '1';
+    $('s7mark').style.transform = `scale(${lerp(1.045,1,eo(settle))})`;
+    const arc = S(t,cut+.04,cut+.42);
+    const AL = 720;
+    $('s7arc').style.strokeDasharray = AL;
+    $('s7arc').querySelector('path').style.strokeDasharray = AL;
+    $('s7arc').querySelector('path').style.strokeDashoffset = AL*(1-eio(arc));
+    $('s7arc').style.opacity = arc>0?1:0;
+    const tg = S(t,cut+.25,cut+.65);
+    $('s7tag').style.opacity = tg*.85;
+    $('s7tag').style.transform = `translateY(${lerp(16,0,eo(tg))}px)`;
+    $('s7lvl').style.opacity = S(t,cut+.4,cut+.72)*.9;
+    $('s7cta').style.opacity = S(t,cut+.6,cut+.9);
+  }
+};
+
+document.fonts.ready.then(()=>{ window.seek(0); window.__ready=true; });
+</script>
+</body>
+</html>

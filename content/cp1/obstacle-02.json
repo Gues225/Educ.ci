@@ -1,0 +1,84 @@
+﻿{
+  "schema": "educ.exercises.v1",
+  "palier": "CP1",
+  "obstacle": 2,
+  "titre": "Les voyelles composées",
+  "competence_fil_rouge": "Syllabes avec voyelles composées (ou, on, an, oi, ai, eu)",
+  "conte": "Ananzè et le tambour d'or",
+  "episode_debloque": 2,
+  "nb_epreuves": 5,
+  "nb_exercices": 30,
+  "duree_cible_min": 20,
+  "epreuves": [
+    {
+      "id": "2.1",
+      "titre": "Reconnaître ou, on, an",
+      "competence": "voyelles composées ou, on, an",
+      "duree_cible_min": 4,
+      "exercices": [
+        { "id": "2.1.1", "type": "qcm_audio", "competence": "vc_ou", "prompt": "Écoute bien le son. Quelle syllabe entends-tu ?", "audio": "ou", "options": ["ou", "on", "an", "oi"], "reponse": "ou", "indice": "Le /ou/ arrondit les lèvres, comme pour dire « oui ».", "difficulte": 1 },
+        { "id": "2.1.2", "type": "qcm_audio", "competence": "vc_on", "prompt": "Écoute bien le son. Quelle syllabe entends-tu ?", "audio": "on", "options": ["ou", "on", "an", "oi"], "reponse": "on", "indice": "Le /on/ passe par le nez, comme dans « bon ».", "difficulte": 1 },
+        { "id": "2.1.3", "type": "qcm_audio", "competence": "vc_an", "prompt": "Écoute bien le son. Quelle syllabe entends-tu ?", "audio": "an", "options": ["ou", "on", "an", "oi"], "reponse": "an", "indice": "Le /an/ passe aussi par le nez, comme dans « maman ».", "difficulte": 1 },
+        { "id": "2.1.4", "type": "qcm_texte", "competence": "lecture_vc", "prompt": "Lis la syllabe et choisis la bonne.", "syllabe_affichee": "on", "options": ["ou", "on", "an", "oi"], "reponse": "on", "indice": "Le son nasal /on/.", "difficulte": 1 },
+        { "id": "2.1.5", "type": "appariement", "competence": "vc_image", "prompt": "Relie chaque syllabe à l'image qui commence par ce son.", "paires": [ { "gauche": "ou", "droite": "loup" }, { "gauche": "on", "droite": "rond" }, { "gauche": "an", "droite": "ananas" } ], "indice": "Dis la syllabe, puis le nom de l'image.", "difficulte": 2 },
+        { "id": "2.1.6", "type": "trace", "competence": "tracé_ou", "prompt": "Trace la syllabe « ou » avec ton doigt.", "lettre": "ou", "indice": "Le o puis le u, bien ronds.", "difficulte": 1 }
+      ]
+    },
+    {
+      "id": "2.2",
+      "titre": "Reconnaître oi, ai, eu",
+      "competence": "voyelles composées oi, ai, eu",
+      "duree_cible_min": 4,
+      "exercices": [
+        { "id": "2.2.1", "type": "qcm_audio", "competence": "vc_oi", "prompt": "Écoute bien le son. Quelle syllabe entends-tu ?", "audio": "oi", "options": ["oi", "ai", "eu", "ou"], "reponse": "oi", "indice": "Le /oi/ se fait en ouvrant puis en fermant, comme dans « roi ».", "difficulte": 1 },
+        { "id": "2.2.2", "type": "qcm_audio", "competence": "vc_ai", "prompt": "Écoute bien le son. Quelle syllabe entends-tu ?", "audio": "ai", "options": ["oi", "ai", "eu", "ou"], "reponse": "ai", "indice": "Le /ai/ est un son ouvert, comme dans « lait ».", "difficulte": 1 },
+        { "id": "2.2.3", "type": "qcm_audio", "competence": "vc_eu", "prompt": "Écoute bien le son. Quelle syllabe entends-tu ?", "audio": "eu", "options": ["oi", "ai", "eu", "ou"], "reponse": "eu", "indice": "Le /eu/ se fait avec les lèvres en avant, comme dans « jeu ».", "difficulte": 2 },
+        { "id": "2.2.4", "type": "qcm_texte", "competence": "lecture_vc", "prompt": "Lis la syllabe et choisis la bonne.", "syllabe_affichee": "ai", "options": ["oi", "ai", "eu", "ou"], "reponse": "ai", "indice": "Le son /ai/ ouvert.", "difficulte": 1 },
+        { "id": "2.2.5", "type": "appariement", "competence": "vc_image", "prompt": "Relie chaque syllabe à l'image qui commence par ce son.", "paires": [ { "gauche": "oi", "droite": "oiseau" }, { "gauche": "ai", "droite": "maison" }, { "gauche": "eu", "droite": "jeu" } ], "indice": "Dis la syllabe, puis le nom de l'image.", "difficulte": 2 },
+        { "id": "2.2.6", "type": "trace", "competence": "tracé_oi", "prompt": "Trace la syllabe « oi » avec ton doigt.", "lettre": "oi", "indice": "Le o puis le i, serré.", "difficulte": 2 }
+      ]
+    },
+    {
+      "id": "2.3",
+      "titre": "Reconnaître l, r, n, f",
+      "competence": "consonnes l, r, n, f en début de mot",
+      "duree_cible_min": 4,
+      "exercices": [
+        { "id": "2.3.1", "type": "qcm_audio", "competence": "consonne_l", "prompt": "Écoute bien le son. Quelle lettre entends-tu au début ?", "audio": "l", "options": ["l", "r", "n", "f"], "reponse": "l", "indice": "Le /l/ se fait avec la langue qui touche le palais, comme dans « loup ».", "difficulte": 1 },
+        { "id": "2.3.2", "type": "qcm_audio", "competence": "consonne_r", "prompt": "Écoute bien le son. Quelle lettre entends-tu au début ?", "audio": "r", "options": ["l", "r", "n", "f"], "reponse": "r", "indice": "Le /r/ vibre dans la gorge, comme dans « rond ».", "difficulte": 2 },
+        { "id": "2.3.3", "type": "qcm_texte", "competence": "consonne_initiale", "prompt": "Quelle lettre commence le mot « nez » ?", "options": ["l", "r", "n", "f"], "reponse": "n", "indice": "Dis « nez » lentement : le premier son est /n/.", "difficulte": 1 },
+        { "id": "2.3.4", "type": "appariement", "competence": "consonne_image", "prompt": "Relie chaque image à la lettre de son premier son.", "paires": [ { "gauche": "loup", "droite": "l" }, { "gauche": "rond", "droite": "r" }, { "gauche": "nez", "droite": "n" }, { "gauche": "fleur", "droite": "f" } ], "indice": "Dis le nom de l'image lentement.", "difficulte": 2 },
+        { "id": "2.3.5", "type": "qcm_texte", "competence": "complétion_mot", "prompt": "Quelle lettre manque ? _leur", "options": ["l", "r", "n", "f"], "reponse": "f", "indice": "Le mot se lit « fleur » : il commence par /f/.", "difficulte": 2 },
+        { "id": "2.3.6", "type": "trace", "competence": "tracé_r", "prompt": "Trace la lettre r avec ton doigt.", "lettre": "r", "indice": "Le r ressemble à une petite jambe avec une bosse.", "difficulte": 2 }
+      ]
+    },
+    {
+      "id": "2.4",
+      "titre": "Lire des mots avec voyelles composées",
+      "competence": "mots : loup, rond, ananas, oiseau, maison, jeu",
+      "duree_cible_min": 4,
+      "exercices": [
+        { "id": "2.4.1", "type": "qcm_texte", "competence": "lecture_mot", "prompt": "Lis le mot et choisis-le parmi les quatre.", "mot_affiche": "loup", "options": ["loup", "rond", "ananas", "oiseau"], "reponse": "loup", "indice": "Décompose : l-ou-p.", "difficulte": 1 },
+        { "id": "2.4.2", "type": "qcm_texte", "competence": "lecture_mot", "prompt": "Lis le mot et choisis-le parmi les quatre.", "mot_affiche": "maison", "options": ["loup", "rond", "ananas", "maison"], "reponse": "maison", "indice": "Décompose : m-ai-s-on.", "difficulte": 2 },
+        { "id": "2.4.3", "type": "appariement", "competence": "mot_image", "prompt": "Relie chaque mot à l'image qui lui correspond.", "paires": [ { "gauche": "loup", "droite": "animal gris" }, { "gauche": "rond", "droite": "forme ronde" }, { "gauche": "ananas", "droite": "fruit" }, { "gauche": "oiseau", "droite": "animal qui vole" } ], "indice": "Lis le mot lentement, puis regarde l'image.", "difficulte": 2 },
+        { "id": "2.4.4", "type": "qcm_audio", "competence": "reconnaissance_mot_oral", "prompt": "Écoute le mot. Lequel as-tu entendu ?", "audio": "jeu", "options": ["loup", "rond", "ananas", "jeu"], "reponse": "jeu", "indice": "Le mot a un son : /jø/.", "difficulte": 2 },
+        { "id": "2.4.5", "type": "saisie_courte", "competence": "écriture_mot", "prompt": "Écris le mot que tu entends.", "audio": "rond", "reponse": "rond", "indice": "Deux sons : r-on.", "difficulte": 2 },
+        { "id": "2.4.6", "type": "glisser_deposer", "competence": "syllabes_dans_mot", "prompt": "Glisse les syllabes dans le bon ordre pour former le mot « ananas ».", "elements": ["a", "na", "nas"], "cible": "ananas", "indice": "D'abord /a/, puis /na/, puis /nas/.", "difficulte": 3 }
+      ]
+    },
+    {
+      "id": "2.5",
+      "titre": "Grande épreuve — mélange des acquis",
+      "competence": "synthèse : voyelles composées, consonnes, mots",
+      "duree_cible_min": 4,
+      "exercices": [
+        { "id": "2.5.1", "type": "qcm_audio", "competence": "vc_ou_on_an", "prompt": "Écoute bien le son. Quelle syllabe entends-tu ?", "audio": "on", "options": ["ou", "on", "an", "oi"], "reponse": "on", "indice": "Le son nasal /on/.", "difficulte": 2 },
+        { "id": "2.5.2", "type": "qcm_texte", "competence": "consonne_initiale", "prompt": "Quelle lettre commence le mot « fleur » ?", "options": ["f", "l", "r", "n"], "reponse": "f", "indice": "Dis « fleur » lentement.", "difficulte": 2 },
+        { "id": "2.5.3", "type": "glisser_deposer", "competence": "formation_syllabe", "prompt": "Glisse les lettres dans le bon ordre pour former la syllabe « ai ».", "elements": ["a", "i"], "cible": "ai", "indice": "D'abord /a/, puis /i/ serré.", "difficulte": 2 },
+        { "id": "2.5.4", "type": "qcm_texte", "competence": "lecture_mot", "prompt": "Lis le mot et choisis-le parmi les quatre.", "mot_affiche": "oiseau", "options": ["loup", "rond", "ananas", "oiseau"], "reponse": "oiseau", "indice": "Décompose : oi-seau.", "difficulte": 3 },
+        { "id": "2.5.5", "type": "comptage", "competence": "nombre_syllabes", "prompt": "Combien de syllabes dans le mot « maison » ?", "mot": "maison", "options": ["1", "2", "3", "4"], "reponse": "2", "indice": "Tape sur la table : mai-son.", "difficulte": 2 },
+        { "id": "2.5.6", "type": "saisie_courte", "competence": "écriture_mot", "prompt": "Écris le mot que tu entends.", "audio": "loup", "reponse": "loup", "indice": "Deux sons : l-ou-p.", "difficulte": 2 }
+      ]
+    }
+  ]
+}

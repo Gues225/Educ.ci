@@ -1,0 +1,85 @@
+﻿{
+  "schema": "educ.exercises.v1",
+  "palier": "CP1",
+  "obstacle": 5,
+  "titre": "Synthèse du CP1",
+  "competence_fil_rouge": "Révision et synthèse de tout le CP1",
+  "conte": "Ananzè et le tambour d'or",
+  "episode_debloque": 5,
+  "note": "Dernier obstacle du palier : débloque l'épisode 5 (fin du conte) et fait évoluer le totem.",
+  "nb_epreuves": 5,
+  "nb_exercices": 30,
+  "duree_cible_min": 20,
+  "epreuves": [
+    {
+      "id": "5.1",
+      "titre": "Révision : voyelles et consonnes",
+      "competence": "voyelles (a,i,u,o,é,ou,on,an,oi,ai,eu) et consonnes (m,p,t,s,l,r,n,f)",
+      "duree_cible_min": 4,
+      "exercices": [
+        { "id": "5.1.1", "type": "qcm_audio", "competence": "voyelle_é", "prompt": "Écoute bien le son. Quelle lettre entends-tu ?", "audio": "é", "options": ["a", "é", "i", "u"], "reponse": "é", "indice": "Le son aigu /é/.", "difficulte": 2 },
+        { "id": "5.1.2", "type": "qcm_audio", "competence": "vc_ou", "prompt": "Écoute bien le son. Quelle syllabe entends-tu ?", "audio": "ou", "options": ["ou", "on", "an", "oi"], "reponse": "ou", "indice": "Le son /ou/ arrondi.", "difficulte": 2 },
+        { "id": "5.1.3", "type": "qcm_texte", "competence": "consonne_initiale", "prompt": "Quelle lettre commence le mot « fleur » ?", "options": ["f", "l", "r", "n"], "reponse": "f", "indice": "Dis « fleur » lentement.", "difficulte": 2 },
+        { "id": "5.1.4", "type": "qcm_texte", "competence": "consonne_initiale", "prompt": "Quelle lettre (ou groupe) commence le mot « chat » ?", "options": ["ch", "c", "s", "t"], "reponse": "ch", "indice": "Dis « chat » lentement.", "difficulte": 2 },
+        { "id": "5.1.5", "type": "appariement", "competence": "voyelle_image", "prompt": "Relie chaque son à la lettre qui le représente.", "paires": [ { "gauche": "son /a/", "droite": "a" }, { "gauche": "son /ou/", "droite": "ou" }, { "gauche": "son /on/", "droite": "on" }, { "gauche": "son /ch/", "droite": "ch" } ], "indice": "Chante le son tout seul.", "difficulte": 2 },
+        { "id": "5.1.6", "type": "trace", "competence": "tracé_ch", "prompt": "Trace le digramme « ch » avec ton doigt.", "lettre": "ch", "indice": "Le c et le h se touchent.", "difficulte": 2 }
+      ]
+    },
+    {
+      "id": "5.2",
+      "titre": "Révision : syllabes",
+      "competence": "syllabes directes et inverses, digrammes",
+      "duree_cible_min": 4,
+      "exercices": [
+        { "id": "5.2.1", "type": "qcm_audio", "competence": "syllabe_ma_mi", "prompt": "Écoute bien la syllabe. Laquelle entends-tu ?", "audio": "ma", "options": ["ma", "mi", "mu", "mo"], "reponse": "ma", "indice": "La bouche s'ouvre grand pour le /a/.", "difficulte": 1 },
+        { "id": "5.2.2", "type": "qcm_audio", "competence": "si_am", "prompt": "Écoute bien la syllabe. Laquelle entends-tu ?", "audio": "am", "options": ["am", "ap", "at", "an"], "reponse": "am", "indice": "Le son /am/ nasal.", "difficulte": 2 },
+        { "id": "5.2.3", "type": "glisser_deposer", "competence": "formation_syllabe", "prompt": "Glisse les lettres dans le bon ordre pour former la syllabe « cha ».", "elements": ["ch", "a"], "cible": "cha", "indice": "D'abord le digramme ch, puis la voyelle a.", "difficulte": 2 },
+        { "id": "5.2.4", "type": "glisser_deposer", "competence": "formation_syllabe", "prompt": "Glisse les lettres dans le bon ordre pour former la syllabe « si ».", "elements": ["s", "i"], "cible": "si", "indice": "D'abord /s/, puis /i/ serré.", "difficulte": 2 },
+        { "id": "5.2.5", "type": "qcm_texte", "competence": "lecture_syllabe", "prompt": "Lis la syllabe et choisis la bonne.", "syllabe_affichee": "gn", "options": ["gn", "n", "g", "ni"], "reponse": "gn", "indice": "Le digramme gn.", "difficulte": 3 },
+        { "id": "5.2.6", "type": "trace", "competence": "tracé_syllabe", "prompt": "Trace la syllabe « ma » avec ton doigt.", "lettre": "ma", "indice": "Le m (trois bosses), puis le a (cercle et queue).", "difficulte": 2 }
+      ]
+    },
+    {
+      "id": "5.3",
+      "titre": "Révision : mots",
+      "competence": "mots de 2 et 3 syllabes, digrammes",
+      "duree_cible_min": 4,
+      "exercices": [
+        { "id": "5.3.1", "type": "qcm_texte", "competence": "lecture_mot", "prompt": "Lis le mot et choisis-le parmi les quatre.", "mot_affiche": "maison", "options": ["maison", "maman", "papa", "loup"], "reponse": "maison", "indice": "Décompose : mai-son.", "difficulte": 2 },
+        { "id": "5.3.2", "type": "qcm_texte", "competence": "lecture_mot", "prompt": "Lis le mot et choisis-le parmi les quatre.", "mot_affiche": "cheval", "options": ["chat", "chien", "cheval", "agneau"], "reponse": "cheval", "indice": "Décompose : ch-e-val.", "difficulte": 3 },
+        { "id": "5.3.3", "type": "qcm_texte", "competence": "lecture_mot", "prompt": "Lis le mot et choisis-le parmi les quatre.", "mot_affiche": "chocolat", "options": ["tomate", "banane", "chocolat", "jardin"], "reponse": "chocolat", "indice": "Décompose : cho-co-lat.", "difficulte": 3 },
+        { "id": "5.3.4", "type": "appariement", "competence": "mot_image", "prompt": "Relie chaque mot à l'image qui lui correspond.", "paires": [ { "gauche": "maman", "droite": "femme" }, { "gauche": "papa", "droite": "homme" }, { "gauche": "chat", "droite": "félin" }, { "gauche": "loup", "droite": "animal gris" } ], "indice": "Lis le mot lentement, puis regarde l'image.", "difficulte": 2 },
+        { "id": "5.3.5", "type": "saisie_courte", "competence": "écriture_mot", "prompt": "Écris le mot que tu entends.", "audio": "tomate", "reponse": "tomate", "indice": "Trois syllabes : to-ma-te.", "difficulte": 3 },
+        { "id": "5.3.6", "type": "glisser_deposer", "competence": "syllabes_dans_mot", "prompt": "Glisse les syllabes dans le bon ordre pour former le mot « maison ».", "elements": ["mai", "son"], "cible": "maison", "indice": "D'abord /mai/, puis /son/.", "difficulte": 2 }
+      ]
+    },
+    {
+      "id": "5.4",
+      "titre": "Lire des phrases",
+      "competence": "phrases courtes et moyennes",
+      "duree_cible_min": 4,
+      "exercices": [
+        { "id": "5.4.1", "type": "qcm_texte", "competence": "lecture_phrase", "prompt": "Lis la phrase et choisis-la parmi les quatre.", "phrase_affichee": "Le chat dort.", "options": ["Le chat dort.", "Le chat court.", "Le chien dort.", "Le chien court."], "reponse": "Le chat dort.", "indice": "Lis mot par mot.", "difficulte": 2 },
+        { "id": "5.4.2", "type": "qcm_texte", "competence": "lecture_phrase", "prompt": "Lis la phrase et choisis-la parmi les quatre.", "phrase_affichee": "Maman mange une pomme.", "options": ["Maman mange une pomme.", "Papa mange une pomme.", "Maman boit un jus.", "Papa boit un jus."], "reponse": "Maman mange une pomme.", "indice": "Lis mot par mot.", "difficulte": 3 },
+        { "id": "5.4.3", "type": "qcm_texte", "competence": "lecture_phrase", "prompt": "Lis la phrase et choisis-la parmi les quatre.", "phrase_affichee": "Le cheval court vite.", "options": ["Le cheval court vite.", "Le chat court vite.", "Le chien court vite.", "Le cheval dort vite."], "reponse": "Le cheval court vite.", "indice": "Lis mot par mot.", "difficulte": 3 },
+        { "id": "5.4.4", "type": "appariement", "competence": "phrase_image", "prompt": "Relie chaque phrase à l'image qui la montre.", "paires": [ { "gauche": "Le chat dort.", "droite": "félin endormi" }, { "gauche": "Maman mange une pomme.", "droite": "femme qui mange" }, { "gauche": "Le cheval court vite.", "droite": "équidé en course" } ], "indice": "Lis la phrase, puis regarde l'image.", "difficulte": 3 },
+        { "id": "5.4.5", "type": "qcm_audio", "competence": "reconnaissance_phrase_oral", "prompt": "Écoute la phrase. Laquelle as-tu entendue ?", "audio": "Le loup court.", "options": ["Le loup court.", "Le loup dort.", "Le chat court.", "Le chien dort."], "reponse": "Le loup court.", "indice": "Écoute bien les mots.", "difficulte": 3 },
+        { "id": "5.4.6", "type": "comptage", "competence": "nombre_mots", "prompt": "Combien de mots dans la phrase « Le cheval court vite » ?", "phrase": "Le cheval court vite.", "options": ["3", "4", "5", "6"], "reponse": "4", "indice": "Compte sur tes doigts.", "difficulte": 2 }
+      ]
+    },
+    {
+      "id": "5.5",
+      "titre": "Grande épreuve finale — synthèse du CP1",
+      "competence": "synthèse complète du palier CP1",
+      "duree_cible_min": 4,
+      "exercices": [
+        { "id": "5.5.1", "type": "qcm_audio", "competence": "voyelle_é", "prompt": "Écoute bien le son. Quelle lettre entends-tu ?", "audio": "é", "options": ["a", "é", "i", "u"], "reponse": "é", "indice": "Le son aigu /é/.", "difficulte": 2 },
+        { "id": "5.5.2", "type": "qcm_texte", "competence": "lecture_mot", "prompt": "Lis le mot et choisis-le parmi les quatre.", "mot_affiche": "agneau", "options": ["chat", "chien", "cheval", "agneau"], "reponse": "agneau", "indice": "Décompose : a-gneau.", "difficulte": 3 },
+        { "id": "5.5.3", "type": "glisser_deposer", "competence": "formation_syllabe", "prompt": "Glisse les lettres dans le bon ordre pour former la syllabe « ou ».", "elements": ["o", "u"], "cible": "ou", "indice": "D'abord /o/, puis /u/.", "difficulte": 2 },
+        { "id": "5.5.4", "type": "qcm_texte", "competence": "lecture_phrase", "prompt": "Lis la phrase et choisis-la parmi les quatre.", "phrase_affichee": "Le chat dort.", "options": ["Le chat dort.", "Le chat court.", "Le chien dort.", "Le chien court."], "reponse": "Le chat dort.", "indice": "Lis mot par mot.", "difficulte": 3 },
+        { "id": "5.5.5", "type": "comptage", "competence": "nombre_syllabes", "prompt": "Combien de syllabes dans le mot « chocolat » ?", "mot": "chocolat", "options": ["2", "3", "4", "5"], "reponse": "3", "indice": "Tape sur la table : cho-co-lat.", "difficulte": 3 },
+        { "id": "5.5.6", "type": "saisie_courte", "competence": "écriture_mot", "prompt": "Écris le mot que tu entends.", "audio": "cheval", "reponse": "cheval", "indice": "Deux syllabes : ch-e-val.", "difficulte": 3 }
+      ]
+    }
+  ]
+}

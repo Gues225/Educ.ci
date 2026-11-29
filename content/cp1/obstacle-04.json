@@ -1,0 +1,84 @@
+﻿{
+  "schema": "educ.exercises.v1",
+  "palier": "CP1",
+  "obstacle": 4,
+  "titre": "Les digrammes",
+  "competence_fil_rouge": "Digrammes ch, gn, ph et phrases courtes",
+  "conte": "Ananzè et le tambour d'or",
+  "episode_debloque": 4,
+  "nb_epreuves": 5,
+  "nb_exercices": 30,
+  "duree_cible_min": 20,
+  "epreuves": [
+    {
+      "id": "4.1",
+      "titre": "Reconnaître le digramme ch",
+      "competence": "digramme ch",
+      "duree_cible_min": 4,
+      "exercices": [
+        { "id": "4.1.1", "type": "qcm_audio", "competence": "dg_ch", "prompt": "Écoute bien le son. Quelle lettre (ou groupe) entends-tu au début ?", "audio": "ch", "options": ["ch", "c", "s", "sh"], "reponse": "ch", "indice": "Le /ch/ est un son doux, comme un petit chat qui chuchote : « ch ».", "difficulte": 2 },
+        { "id": "4.1.2", "type": "qcm_texte", "competence": "lecture_dg", "prompt": "Lis la syllabe et choisis la bonne.", "syllabe_affichee": "cha", "options": ["cha", "ca", "sa", "sha"], "reponse": "cha", "indice": "Le digramme ch se lit /ch/.", "difficulte": 2 },
+        { "id": "4.1.3", "type": "qcm_texte", "competence": "consonne_initiale", "prompt": "Quelle lettre (ou groupe) commence le mot « chat » ?", "options": ["ch", "c", "s", "t"], "reponse": "ch", "indice": "Dis « chat » lentement : le premier son est /ch/.", "difficulte": 2 },
+        { "id": "4.1.4", "type": "appariement", "competence": "dg_image", "prompt": "Relie chaque image à son premier son.", "paires": [ { "gauche": "chat", "droite": "ch" }, { "gauche": "cheval", "droite": "ch" }, { "gauche": "chien", "droite": "ch" } ], "indice": "Dis le nom de l'animal lentement.", "difficulte": 2 },
+        { "id": "4.1.5", "type": "glisser_deposer", "competence": "formation_dg", "prompt": "Glisse les lettres dans le bon ordre pour former « cha ».", "elements": ["ch", "a"], "cible": "cha", "indice": "D'abord le digramme ch, puis la voyelle a.", "difficulte": 2 },
+        { "id": "4.1.6", "type": "trace", "competence": "tracé_ch", "prompt": "Trace le digramme « ch » avec ton doigt.", "lettre": "ch", "indice": "Le c et le h se touchent pour faire un seul son.", "difficulte": 2 }
+      ]
+    },
+    {
+      "id": "4.2",
+      "titre": "Reconnaître le digramme gn",
+      "competence": "digramme gn",
+      "duree_cible_min": 4,
+      "exercices": [
+        { "id": "4.2.1", "type": "qcm_audio", "competence": "dg_gn", "prompt": "Écoute bien le son. Quelle lettre (ou groupe) entends-tu au début ?", "audio": "gn", "options": ["gn", "n", "g", "ni"], "reponse": "gn", "indice": "Le /gn/ est un son mouillé, comme dans « agneau ».", "difficulte": 3 },
+        { "id": "4.2.2", "type": "qcm_texte", "competence": "lecture_dg", "prompt": "Lis la syllabe et choisis la bonne.", "syllabe_affichee": "gne", "options": ["gne", "ne", "ge", "nie"], "reponse": "gne", "indice": "Le digramme gn se lit /gn/.", "difficulte": 3 },
+        { "id": "4.2.3", "type": "qcm_texte", "competence": "consonne_initiale", "prompt": "Quelle lettre (ou groupe) commence le mot « gnou » ?", "options": ["gn", "n", "g", "ni"], "reponse": "gn", "indice": "Dis « gnou » lentement : le premier son est /gn/.", "difficulte": 3 },
+        { "id": "4.2.4", "type": "appariement", "competence": "dg_image", "prompt": "Relie chaque image à son premier son.", "paires": [ { "gauche": "agneau", "droite": "gn" }, { "gauche": "vigne", "droite": "gn" } ], "indice": "Dis le nom lentement.", "difficulte": 3 },
+        { "id": "4.2.5", "type": "glisser_deposer", "competence": "formation_dg", "prompt": "Glisse les lettres dans le bon ordre pour former « gne ».", "elements": ["gn", "e"], "cible": "gne", "indice": "D'abord le digramme gn, puis la voyelle e.", "difficulte": 3 },
+        { "id": "4.2.6", "type": "trace", "competence": "tracé_gn", "prompt": "Trace le digramme « gn » avec ton doigt.", "lettre": "gn", "indice": "Le g et le n se touchent pour faire un seul son mouillé.", "difficulte": 3 }
+      ]
+    },
+    {
+      "id": "4.3",
+      "titre": "Lire des mots avec digrammes",
+      "competence": "mots : chat, chien, cheval, agneau, vigne",
+      "duree_cible_min": 4,
+      "exercices": [
+        { "id": "4.3.1", "type": "qcm_texte", "competence": "lecture_mot", "prompt": "Lis le mot et choisis-le parmi les quatre.", "mot_affiche": "chat", "options": ["chat", "chien", "cheval", "agneau"], "reponse": "chat", "indice": "Décompose : ch-at.", "difficulte": 2 },
+        { "id": "4.3.2", "type": "qcm_texte", "competence": "lecture_mot", "prompt": "Lis le mot et choisis-le parmi les quatre.", "mot_affiche": "cheval", "options": ["chat", "chien", "cheval", "agneau"], "reponse": "cheval", "indice": "Décompose : ch-e-val.", "difficulte": 3 },
+        { "id": "4.3.3", "type": "appariement", "competence": "mot_image", "prompt": "Relie chaque mot à l'image qui lui correspond.", "paires": [ { "gauche": "chat", "droite": "félin" }, { "gauche": "chien", "droite": "canidé" }, { "gauche": "cheval", "droite": "équidé" }, { "gauche": "agneau", "droite": "bébé mouton" } ], "indice": "Lis le mot lentement, puis regarde l'image.", "difficulte": 3 },
+        { "id": "4.3.4", "type": "qcm_audio", "competence": "reconnaissance_mot_oral", "prompt": "Écoute le mot. Lequel as-tu entendu ?", "audio": "chien", "options": ["chat", "chien", "cheval", "agneau"], "reponse": "chien", "indice": "Le mot a deux sons : ch-ien.", "difficulte": 3 },
+        { "id": "4.3.5", "type": "saisie_courte", "competence": "écriture_mot", "prompt": "Écris le mot que tu entends.", "audio": "chat", "reponse": "chat", "indice": "Deux sons : ch-at.", "difficulte": 2 },
+        { "id": "4.3.6", "type": "glisser_deposer", "competence": "syllabes_dans_mot", "prompt": "Glisse les syllabes dans le bon ordre pour former le mot « cheval ».", "elements": ["ch", "e", "val"], "cible": "cheval", "indice": "D'abord /ch/, puis /e/, puis /val/.", "difficulte": 3 }
+      ]
+    },
+    {
+      "id": "4.4",
+      "titre": "Lire des phrases avec digrammes",
+      "competence": "phrases avec ch et gn",
+      "duree_cible_min": 4,
+      "exercices": [
+        { "id": "4.4.1", "type": "qcm_texte", "competence": "lecture_phrase", "prompt": "Lis la phrase et choisis-la parmi les quatre.", "phrase_affichee": "Le chat dort.", "options": ["Le chat dort.", "Le chat court.", "Le chien dort.", "Le chien court."], "reponse": "Le chat dort.", "indice": "Lis mot par mot.", "difficulte": 2 },
+        { "id": "4.4.2", "type": "qcm_texte", "competence": "lecture_phrase", "prompt": "Lis la phrase et choisis-la parmi les quatre.", "phrase_affichee": "Le cheval court vite.", "options": ["Le cheval court vite.", "Le chat court vite.", "Le chien court vite.", "Le cheval dort vite."], "reponse": "Le cheval court vite.", "indice": "Lis mot par mot.", "difficulte": 3 },
+        { "id": "4.4.3", "type": "appariement", "competence": "phrase_image", "prompt": "Relie chaque phrase à l'image qui la montre.", "paires": [ { "gauche": "Le chat dort.", "droite": "félin endormi" }, { "gauche": "Le cheval court vite.", "droite": "équidé en course" } ], "indice": "Lis la phrase, puis regarde l'image.", "difficulte": 3 },
+        { "id": "4.4.4", "type": "qcm_audio", "competence": "reconnaissance_phrase_oral", "prompt": "Écoute la phrase. Laquelle as-tu entendue ?", "audio": "Le chat dort.", "options": ["Le chat dort.", "Le chat court.", "Le chien dort.", "Le chien court."], "reponse": "Le chat dort.", "indice": "Écoute bien les mots.", "difficulte": 3 },
+        { "id": "4.4.5", "type": "saisie_courte", "competence": "écriture_mot", "prompt": "Écris le premier mot de la phrase « Le chat dort ».", "reponse": "Le", "indice": "Le premier mot commence par L.", "difficulte": 2 },
+        { "id": "4.4.6", "type": "comptage", "competence": "nombre_mots", "prompt": "Combien de mots dans la phrase « Le cheval court vite » ?", "phrase": "Le cheval court vite.", "options": ["3", "4", "5", "6"], "reponse": "4", "indice": "Compte sur tes doigts : Le (1) cheval (2) court (3) vite (4).", "difficulte": 3 }
+      ]
+    },
+    {
+      "id": "4.5",
+      "titre": "Grande épreuve — mélange des acquis",
+      "competence": "synthèse : digrammes, mots, phrases",
+      "duree_cible_min": 4,
+      "exercices": [
+        { "id": "4.5.1", "type": "qcm_audio", "competence": "dg_ch_gn", "prompt": "Écoute bien le son. Quelle lettre (ou groupe) entends-tu au début ?", "audio": "ch", "options": ["ch", "gn", "c", "g"], "reponse": "ch", "indice": "Le son doux /ch/.", "difficulte": 2 },
+        { "id": "4.5.2", "type": "qcm_texte", "competence": "lecture_mot", "prompt": "Lis le mot et choisis-le parmi les quatre.", "mot_affiche": "agneau", "options": ["chat", "chien", "cheval", "agneau"], "reponse": "agneau", "indice": "Décompose : a-gneau.", "difficulte": 3 },
+        { "id": "4.5.3", "type": "glisser_deposer", "competence": "formation_dg", "prompt": "Glisse les lettres dans le bon ordre pour former « cha ».", "elements": ["ch", "a"], "cible": "cha", "indice": "D'abord le digramme ch, puis la voyelle a.", "difficulte": 2 },
+        { "id": "4.5.4", "type": "qcm_texte", "competence": "lecture_phrase", "prompt": "Lis la phrase et choisis-la parmi les quatre.", "phrase_affichee": "Le chat dort.", "options": ["Le chat dort.", "Le chat court.", "Le chien dort.", "Le chien court."], "reponse": "Le chat dort.", "indice": "Lis mot par mot.", "difficulte": 3 },
+        { "id": "4.5.5", "type": "comptage", "competence": "nombre_syllabes", "prompt": "Combien de syllabes dans le mot « cheval » ?", "mot": "cheval", "options": ["1", "2", "3", "4"], "reponse": "2", "indice": "Tape sur la table : ch-e-val (3 sons, 2 syllabes).", "difficulte": 3 },
+        { "id": "4.5.6", "type": "saisie_courte", "competence": "écriture_mot", "prompt": "Écris le mot que tu entends.", "audio": "agneau", "reponse": "agneau", "indice": "Deux syllabes : a-gneau.", "difficulte": 3 }
+      ]
+    }
+  ]
+}

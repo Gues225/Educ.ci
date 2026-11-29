@@ -1,0 +1,84 @@
+﻿{
+  "schema": "educ.exercises.v1",
+  "palier": "CP1",
+  "obstacle": 3,
+  "titre": "Les syllabes inverses",
+  "competence_fil_rouge": "Syllabes inverses (am, ap, at, an, al, ar) et mots de 3 syllabes",
+  "conte": "Ananzè et le tambour d'or",
+  "episode_debloque": 3,
+  "nb_epreuves": 5,
+  "nb_exercices": 30,
+  "duree_cible_min": 20,
+  "epreuves": [
+    {
+      "id": "3.1",
+      "titre": "Reconnaître am, ap, at",
+      "competence": "syllabes inverses am, ap, at",
+      "duree_cible_min": 4,
+      "exercices": [
+        { "id": "3.1.1", "type": "qcm_audio", "competence": "si_am", "prompt": "Écoute bien la syllabe. Laquelle entends-tu ?", "audio": "am", "options": ["am", "ap", "at", "an"], "reponse": "am", "indice": "Le /am/ se fait avec la bouche ouverte et le nez, comme dans « dame ».", "difficulte": 2 },
+        { "id": "3.1.2", "type": "qcm_audio", "competence": "si_ap", "prompt": "Écoute bien la syllabe. Laquelle entends-tu ?", "audio": "ap", "options": ["am", "ap", "at", "an"], "reponse": "ap", "indice": "Le /ap/ explose les lèvres, comme dans « lapin ».", "difficulte": 2 },
+        { "id": "3.1.3", "type": "qcm_audio", "competence": "si_at", "prompt": "Écoute bien la syllabe. Laquelle entends-tu ?", "audio": "at", "options": ["am", "ap", "at", "an"], "reponse": "at", "indice": "Le /at/ se fait avec la langue contre les dents, comme dans « chat ».", "difficulte": 2 },
+        { "id": "3.1.4", "type": "qcm_texte", "competence": "lecture_si", "prompt": "Lis la syllabe et choisis la bonne.", "syllabe_affichee": "ap", "options": ["am", "ap", "at", "an"], "reponse": "ap", "indice": "Le son /ap/.", "difficulte": 2 },
+        { "id": "3.1.5", "type": "glisser_deposer", "competence": "formation_si", "prompt": "Glisse les lettres dans le bon ordre pour former la syllabe « am ».", "elements": ["a", "m"], "cible": "am", "indice": "D'abord /a/, puis /m/ qui ferme la bouche.", "difficulte": 2 },
+        { "id": "3.1.6", "type": "trace", "competence": "tracé_am", "prompt": "Trace la syllabe « am » avec ton doigt.", "lettre": "am", "indice": "Le a (cercle et queue), puis le m (trois bosses).", "difficulte": 2 }
+      ]
+    },
+    {
+      "id": "3.2",
+      "titre": "Reconnaître an, al, ar",
+      "competence": "syllabes inverses an, al, ar",
+      "duree_cible_min": 4,
+      "exercices": [
+        { "id": "3.2.1", "type": "qcm_audio", "competence": "si_an", "prompt": "Écoute bien la syllabe. Laquelle entends-tu ?", "audio": "an", "options": ["an", "al", "ar", "am"], "reponse": "an", "indice": "Le /an/ nasal, comme dans « maman ».", "difficulte": 2 },
+        { "id": "3.2.2", "type": "qcm_audio", "competence": "si_al", "prompt": "Écoute bien la syllabe. Laquelle entends-tu ?", "audio": "al", "options": ["an", "al", "ar", "am"], "reponse": "al", "indice": "Le /al/ se fait avec la langue qui touche le palais, comme dans « bal ».", "difficulte": 2 },
+        { "id": "3.2.3", "type": "qcm_audio", "competence": "si_ar", "prompt": "Écoute bien la syllabe. Laquelle entends-tu ?", "audio": "ar", "options": ["an", "al", "ar", "am"], "reponse": "ar", "indice": "Le /ar/ vibre, comme dans « car ».", "difficulte": 2 },
+        { "id": "3.2.4", "type": "qcm_texte", "competence": "lecture_si", "prompt": "Lis la syllabe et choisis la bonne.", "syllabe_affichee": "al", "options": ["an", "al", "ar", "am"], "reponse": "al", "indice": "Le son /al/.", "difficulte": 2 },
+        { "id": "3.2.5", "type": "appariement", "competence": "si_image", "prompt": "Relie chaque syllabe à l'image qui contient ce son.", "paires": [ { "gauche": "an", "droite": "banane" }, { "gauche": "al", "droite": "bal" }, { "gauche": "ar", "droite": "car" } ], "indice": "Dis la syllabe, puis le nom de l'image.", "difficulte": 2 },
+        { "id": "3.2.6", "type": "trace", "competence": "tracé_an", "prompt": "Trace la syllabe « an » avec ton doigt.", "lettre": "an", "indice": "Le a (cercle et queue), puis le n (une bosse).", "difficulte": 2 }
+      ]
+    },
+    {
+      "id": "3.3",
+      "titre": "Lire des mots de 3 syllabes",
+      "competence": "mots de 3 syllabes : banana, chocolat, tomate, jardin",
+      "duree_cible_min": 4,
+      "exercices": [
+        { "id": "3.3.1", "type": "qcm_texte", "competence": "lecture_mot", "prompt": "Lis le mot et choisis-le parmi les quatre.", "mot_affiche": "tomate", "options": ["tomate", "banane", "chocolat", "jardin"], "reponse": "tomate", "indice": "Décompose : to-ma-te.", "difficulte": 2 },
+        { "id": "3.3.2", "type": "qcm_texte", "competence": "lecture_mot", "prompt": "Lis le mot et choisis-le parmi les quatre.", "mot_affiche": "banane", "options": ["tomate", "banane", "chocolat", "jardin"], "reponse": "banane", "indice": "Décompose : ba-na-ne.", "difficulte": 2 },
+        { "id": "3.3.3", "type": "appariement", "competence": "mot_image", "prompt": "Relie chaque mot à l'image qui lui correspond.", "paires": [ { "gauche": "tomate", "droite": "légume rouge" }, { "gauche": "banane", "droite": "fruit jaune" }, { "gauche": "chocolat", "droite": "tablette" }, { "gauche": "jardin", "droite": "fleurs et plantes" } ], "indice": "Lis le mot lentement, puis regarde l'image.", "difficulte": 2 },
+        { "id": "3.3.4", "type": "qcm_audio", "competence": "reconnaissance_mot_oral", "prompt": "Écoute le mot. Lequel as-tu entendu ?", "audio": "chocolat", "options": ["tomate", "banane", "chocolat", "jardin"], "reponse": "chocolat", "indice": "Trois syllabes : cho-co-lat.", "difficulte": 3 },
+        { "id": "3.3.5", "type": "saisie_courte", "competence": "écriture_mot", "prompt": "Écris le mot que tu entends.", "audio": "jardin", "reponse": "jardin", "indice": "Deux syllabes : jar-din.", "difficulte": 3 },
+        { "id": "3.3.6", "type": "glisser_deposer", "competence": "syllabes_dans_mot", "prompt": "Glisse les syllabes dans le bon ordre pour former le mot « tomate ».", "elements": ["to", "ma", "te"], "cible": "tomate", "indice": "D'abord /to/, puis /ma/, puis /te/.", "difficulte": 3 }
+      ]
+    },
+    {
+      "id": "3.4",
+      "titre": "Lire des phrases courtes",
+      "competence": "phrases de 3-5 mots",
+      "duree_cible_min": 4,
+      "exercices": [
+        { "id": "3.4.1", "type": "qcm_texte", "competence": "lecture_phrase", "prompt": "Lis la phrase et choisis-la parmi les quatre.", "phrase_affichee": "Le loup court.", "options": ["Le loup court.", "Le loup dort.", "Le chat court.", "Le chien dort."], "reponse": "Le loup court.", "indice": "Lis mot par mot.", "difficulte": 2 },
+        { "id": "3.4.2", "type": "qcm_texte", "competence": "lecture_phrase", "prompt": "Lis la phrase et choisis-la parmi les quatre.", "phrase_affichee": "Maman mange une pomme.", "options": ["Maman mange une pomme.", "Papa mange une pomme.", "Maman boit un jus.", "Papa boit un jus."], "reponse": "Maman mange une pomme.", "indice": "Lis mot par mot.", "difficulte": 3 },
+        { "id": "3.4.3", "type": "appariement", "competence": "phrase_image", "prompt": "Relie chaque phrase à l'image qui la montre.", "paires": [ { "gauche": "Le loup court.", "droite": "animal qui court" }, { "gauche": "Maman mange une pomme.", "droite": "femme qui mange" } ], "indice": "Lis la phrase, puis regarde l'image.", "difficulte": 3 },
+        { "id": "3.4.4", "type": "qcm_audio", "competence": "reconnaissance_phrase_oral", "prompt": "Écoute la phrase. Laquelle as-tu entendue ?", "audio": "Le loup court.", "options": ["Le loup court.", "Le loup dort.", "Le chat court.", "Le chien dort."], "reponse": "Le loup court.", "indice": "Écoute bien les mots.", "difficulte": 3 },
+        { "id": "3.4.5", "type": "saisie_courte", "competence": "écriture_mot", "prompt": "Écris le premier mot de la phrase « Maman mange une pomme ».", "reponse": "Maman", "indice": "Le premier mot commence par M.", "difficulte": 2 },
+        { "id": "3.4.6", "type": "comptage", "competence": "nombre_mots", "prompt": "Combien de mots dans la phrase « Maman mange une pomme » ?", "phrase": "Maman mange une pomme.", "options": ["3", "4", "5", "6"], "reponse": "4", "indice": "Compte sur tes doigts : Ma-man (1) mange (2) une (3) pomme (4).", "difficulte": 2 }
+      ]
+    },
+    {
+      "id": "3.5",
+      "titre": "Grande épreuve — mélange des acquis",
+      "competence": "synthèse : syllabes inverses, mots, phrases",
+      "duree_cible_min": 4,
+      "exercices": [
+        { "id": "3.5.1", "type": "qcm_audio", "competence": "si_am_ap_at", "prompt": "Écoute bien la syllabe. Laquelle entends-tu ?", "audio": "at", "options": ["am", "ap", "at", "an"], "reponse": "at", "indice": "Le son /at/.", "difficulte": 2 },
+        { "id": "3.5.2", "type": "qcm_texte", "competence": "lecture_mot", "prompt": "Lis le mot et choisis-le parmi les quatre.", "mot_affiche": "chocolat", "options": ["tomate", "banane", "chocolat", "jardin"], "reponse": "chocolat", "indice": "Décompose : cho-co-lat.", "difficulte": 3 },
+        { "id": "3.5.3", "type": "glisser_deposer", "competence": "formation_si", "prompt": "Glisse les lettres dans le bon ordre pour former la syllabe « ar ».", "elements": ["a", "r"], "cible": "ar", "indice": "D'abord /a/, puis /r/ qui vibre.", "difficulte": 2 },
+        { "id": "3.5.4", "type": "qcm_texte", "competence": "lecture_phrase", "prompt": "Lis la phrase et choisis-la parmi les quatre.", "phrase_affichee": "Le loup court.", "options": ["Le loup court.", "Le loup dort.", "Le chat court.", "Le chien dort."], "reponse": "Le loup court.", "indice": "Lis mot par mot.", "difficulte": 3 },
+        { "id": "3.5.5", "type": "comptage", "competence": "nombre_syllabes", "prompt": "Combien de syllabes dans le mot « chocolat » ?", "mot": "chocolat", "options": ["2", "3", "4", "5"], "reponse": "3", "indice": "Tape sur la table : cho-co-lat.", "difficulte": 3 },
+        { "id": "3.5.6", "type": "saisie_courte", "competence": "écriture_mot", "prompt": "Écris le mot que tu entends.", "audio": "tomate", "reponse": "tomate", "indice": "Trois syllabes : to-ma-te.", "difficulte": 3 }
+      ]
+    }
+  ]
+}
