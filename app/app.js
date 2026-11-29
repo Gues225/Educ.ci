@@ -29,12 +29,32 @@ const $ = id => document.getElementById(id);
 function speak(text){
   try {
     if('speechSynthesis' in window){
-      const u = new SpeechSynthesisUtterance(text);
-      u.lang = 'fr-FR'; u.rate = 0.9;
-      window.speechSynthesis.cancel();
-      window.speechSynthesis.speak(u);
+      const synth = window.speechSynthesis;
+      const doSpeak = (attempt) => {
+        try {
+          const u = new SpeechSynthesisUtterance(text.length <= 2 ? (text + '. ' + text + '. ' + text + '.') : text);
+          u.lang = 'fr-FR';
+          u.rate = 0.8;
+          u.pitch = 1.0;
+          u.volume = 1.0;
+          const voices = synth.getVoices();
+          const fr = voices.find(v => v.lang && v.lang.toLowerCase().startsWith('fr'));
+          if(fr) u.voice = fr;
+          u.onend = () => {};
+          u.onerror = (e) => { if(attempt < 2) setTimeout(()=>doSpeak(attempt+1), 200); };
+          synth.speak(u);
+        } catch(e){ if(attempt < 2) setTimeout(()=>doSpeak(attempt+1), 200); }
+      };
+      // avoid cancel() which can drop the next speak on some browsers
+      if(synth.speaking){ synth.cancel(); }
+      if(synth.getVoices().length === 0){
+        synth.onvoiceschanged = () => { doSpeak(0); synth.onvoiceschanged = null; };
+        setTimeout(()=>doSpeak(0), 400);
+      } else {
+        doSpeak(0);
+      }
     }
-  } catch(e){}
+  } catch(e){ console.warn('TTS error', e); }
 }
 function starsStr(n){ return '★'.repeat(n) + '☆'.repeat(3-n); }
 function totalStars(){
@@ -188,12 +208,12 @@ function renderExercise(){
     btn.addEventListener('click', ()=> speak(ex.audio));
     ab.appendChild(btn);
     const lbl = document.createElement('span');
-    lbl.style.fontSize='14px'; lbl.style.color='var(--muted)';
-    lbl.textContent = 'Écoute';
+    lbl.style.fontSize='18px'; lbl.style.color='var(--ink)'; lbl.style.fontWeight='700';
+    lbl.textContent = 'Écoute : ' + ex.audio;
     ab.appendChild(lbl);
     host.appendChild(ab);
-    // auto-speak once
-    setTimeout(()=> speak(ex.audio), 400);
+    // auto-speak once (may be blocked by browser until user gesture)
+    setTimeout(()=> speak(ex.audio), 600);
   }
 
   const fb = document.createElement('div');
@@ -246,6 +266,11 @@ function renderExercise(){
     host.appendChild(btn);
   }
   host.appendChild(fb);
+  // allow first tap anywhere to trigger audio (browsers require user gesture)
+  if(ex.audio){
+    const once = () => { speak(ex.audio); host.removeEventListener('click', once); };
+    host.addEventListener('click', once, { once: true });
+  }
 }
 
 function handleChoice(btn, chosen, correct){
