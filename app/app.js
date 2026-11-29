@@ -199,7 +199,26 @@ function renderExercise(){
   q.textContent = ex.prompt;
   host.appendChild(q);
 
-  // audio prompt
+  // stimulus à lire (syllabe / mot / phrase) pour les exercices de lecture
+  const stim = ex.syllabe_affichee || ex.mot_affiche || ex.phrase_affichee;
+  if(stim){
+    const box = document.createElement('div');
+    box.style.cssText = 'margin:12px 0 18px;padding:18px;border-radius:16px;background:var(--bg);text-align:center;font-size:34px;font-weight:800;letter-spacing:.02em;color:var(--ink);border:2px solid rgba(23,18,15,.08)';
+    box.textContent = stim;
+    host.appendChild(box);
+    // bouton audio pour lire le stimulus
+    const ab = document.createElement('div');
+    ab.className='prompt-audio';
+    const btn = document.createElement('button');
+    btn.className='audio-btn'; btn.textContent='🔊';
+    btn.addEventListener('click', ()=> speak(stim));
+    ab.appendChild(btn);
+    const lbl = document.createElement('span');
+    lbl.style.fontSize='16px'; lbl.style.color='var(--muted)';
+    lbl.textContent = 'Écoute le mot';
+    ab.appendChild(lbl);
+    host.appendChild(ab);
+  }
   if(ex.audio){
     const ab = document.createElement('div');
     ab.className='prompt-audio';

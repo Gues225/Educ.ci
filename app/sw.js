@@ -1,4 +1,4 @@
-﻿const CORE_CACHE = 'educ-core-v2';
+﻿const CORE_CACHE = 'educ-core-v3';
 const MEDIA_CACHE = 'educ-media-v1';
 const CORE_ASSETS = [
   './', './index.html', './style.css', './app.js', './data.js',
