@@ -21,6 +21,16 @@
 - 1 guide parent (1 page) : « 15 minutes par jour, sans bataille, laissez l'enfant choisir ».
 - Carnet d'observation parent (papier ou formulaire en ligne).
 
+### Contrôle avant remise (10 minutes, sur l'appareil de l'enfant)
+
+1. Ouvrir `https://educci.vercel.app` dans Chrome, puis « Ajouter à l'écran d'accueil ».
+2. **Audio au haut-parleur** : couper le casque, lancer l'épreuve 1.1, toucher 🔊, entendre la syllabe. Vérifier le volume média (pas seulement sonnerie).
+3. **Hors-ligne** : activer le mode avion, rouvrir l'app depuis l'icône, rejouer un exercice et un épisode déjà vus.
+4. **Progression** : terminer une épreuve, vérifier l'étoile, revenir à la carte, recharger l'app : l'étoile doit rester.
+5. **Espace parent** : vérifier les totaux, puis exporter le JSON (il servira de référence pour le jour 21).
+
+Si un point échoue, noter le modèle d'appareil et la version d'Android avant de remettre l'appareil.
+
 ## 3. Déroulement (3 semaines)
 
 ### Semaine 0 — Installation (jour 0)
@@ -103,7 +113,19 @@ Commentaire libre : ___________________________________________
 | ≥ 10 enfants ont fini mais rétention faible | ⚠️ Le conte attire mais les exercices rebutent → revoir le moteur |
 | Problèmes techniques majeurs (> 3 enfants bloqués) | ❌ Corriger avant tout |
 
-## 9. Livrables de l'étape 3
+## 9. Contrôle automatisé avant la vague de test
+
+Sur un poste de développement (Chromium installé) :
+
+```bash
+node tools/validate.mjs    # contenu, réponses, audio, livrables
+node motion/e2e.mjs        # 150 exercices, 5 récompenses, audio, hors-ligne, mobile 390x844
+node motion/shots.mjs      # captures de contrôle dans out/stills/
+```
+
+`motion/e2e.mjs` doit afficher `SUCCÈS — parcours complet validé` : 150 exercices, 25 épreuves, 75 étoiles, 5 vidéos, 0 erreur console, audio et mode hors-ligne opérationnels.
+
+## 10. Livrables de l'étape 3
 
 - [ ] 20 enfants recrutés et consentements signés
 - [ ] App installée et fonctionnelle hors-ligne sur tous les appareils

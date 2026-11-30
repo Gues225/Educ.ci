@@ -12,5 +12,5 @@ out/stills/
 *.tmp
 
 # Keep rendered videos and posters (they are deliverables)
-EOF
+
 .vercel

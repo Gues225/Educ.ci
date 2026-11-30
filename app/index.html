@@ -4,11 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#F6EEE0">
+<meta name="description" content="Educ.ci — le programme scolaire ivoirien en jeu, du préscolaire au CM2. MVP CP1 : 150 exercices et un conte du terroir à chaque obstacle.">
+<meta property="og:title" content="Educ.ci — Le sentier du savoir">
+<meta property="og:description" content="150 exercices de CP1 et un conte ivoirien à débloquer. Hors-ligne, sans compte, sans publicité.">
+<meta property="og:type" content="website">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <title>Educ.ci — Le sentier du savoir</title>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📖</text></svg>">
+<link rel="apple-touch-icon" href="icon-192.png">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -44,6 +49,13 @@
     <div class="reward" id="rewardHost"></div>
   </div>
 
+  <!-- VUE CARNET -->
+  <div class="view" id="viewCarnet">
+    <h2 style="margin-bottom:6px;font-size:22px;font-weight:800">Mon carnet</h2>
+    <p style="font-size:13px;color:var(--muted);margin-bottom:14px">Chaque obstacle franchi y ajoute une image et une phrase du conte.</p>
+    <div id="carnetHost"></div>
+  </div>
+
   <!-- VUE PARENT -->
   <div class="view" id="viewParent">
     <h2 style="margin-bottom:14px;font-size:22px;font-weight:800">Espace parent</h2>
@@ -53,9 +65,11 @@
 
 <nav class="bottomnav">
   <button class="active" data-view="map"><span class="ic">🗺️</span>Carte</button>
+  <button data-view="carnet"><span class="ic">📖</span>Carnet</button>
   <button data-view="parent"><span class="ic">👨‍👩‍👧</span>Parent</button>
 </nav>
 
+<script src="audio-map.js"></script>
 <script src="data.js"></script>
 <script src="app.js"></script>
 <script>

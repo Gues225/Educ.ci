@@ -1,10 +1,11 @@
 ﻿/* Educ.ci — MVP app (offline-first, CP1 only) */
 const DATA = window.EDUC_DATA;
 const STORAGE_KEY = 'educ_state_v1';
+const APP_VERSION = '1.0.0';
 
 /* ---------- state ---------- */
 function defaultState(){
-  const s = { palier:'CP1', obstacles:{} };
+  const s = { palier:'CP1', obstacles:{}, meta:{ created:Date.now(), sessions:0, lastSession:null, history:[] } };
   DATA.obstacles.forEach(o => {
     const epr = {};
     o.epreuves.forEach(e => { epr[e.id] = { stars:0, mastery:0, done:false, attempts:0, lastScore:0 }; });
@@ -12,10 +13,38 @@ function defaultState(){
   });
   return s;
 }
+function mergeState(stored){
+  const base = defaultState();
+  if(!stored || !stored.obstacles) return base;
+  if(stored.meta && typeof stored.meta === 'object'){
+    base.meta.created = Number(stored.meta.created) || base.meta.created;
+    base.meta.sessions = Math.max(0, Number(stored.meta.sessions) || 0);
+    base.meta.lastSession = stored.meta.lastSession || null;
+    base.meta.history = Array.isArray(stored.meta.history) ? stored.meta.history.slice(-300) : [];
+  }
+  for(const key of Object.keys(base.obstacles)){
+    const old = stored.obstacles[key];
+    if(!old) continue;
+    base.obstacles[key].done = !!old.done;
+    base.obstacles[key].unlocked = !!old.unlocked || key === '1';
+    const oldEpr = old.epreuves || {};
+    for(const eid of Object.keys(base.obstacles[key].epreuves)){
+      const se = oldEpr[eid];
+      if(!se) continue;
+      const t = base.obstacles[key].epreuves[eid];
+      t.stars = Math.min(3, Math.max(0, Number(se.stars) || 0));
+      t.mastery = Math.min(100, Math.max(0, Number(se.mastery) || 0));
+      t.done = !!se.done;
+      t.attempts = Math.max(0, Number(se.attempts) || 0);
+      t.lastScore = Math.min(100, Math.max(0, Number(se.lastScore) || 0));
+    }
+  }
+  return base;
+}
 function loadState(){
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
-    if(raw){ const s=JSON.parse(raw); if(s && s.obstacles) return s; }
+    if(raw){ return mergeState(JSON.parse(raw)); }
   } catch(e){}
   const s = defaultState(); saveState(s); return s;
 }
@@ -24,9 +53,47 @@ function saveState(s){ localStorage.setItem(STORAGE_KEY, JSON.stringify(s)); }
 let state = loadState();
 let current = { obstacle:null, epreuve:null, index:0, results:[] };
 
+// point d'entrée pour les tests automatisés (aucun effet sur l'interface)
+window.EDUC_DEBUG = {
+  DATA,
+  get state(){ return state; },
+  get current(){ return current; },
+  totalStars,
+  jump(epId, idx = 0){
+    const [o] = String(epId).split('.');
+    current.obstacle = Number(o);
+    current.epreuve = epId;
+    current.index = idx;
+    current.results = [];
+    current.startedAt = Date.now();
+    showView('exercise');
+    renderExercise();
+  },
+  reward(obsIndex, done){ current.obstacle = obsIndex; showReward(DATA.obstacles[obsIndex - 1], !!done); },
+  refresh(){ renderMap(); renderCarnet(); renderParent(); updateTopStars(); },
+};
+
 /* ---------- helpers ---------- */
 const $ = id => document.getElementById(id);
-function speak(text){
+
+/* ---------- audio ----------
+   1) clip MP3 enregistré (fiable, sortie haut-parleur, hors-ligne)
+   2) synthèse vocale du navigateur en secours                            */
+let audioPlayer = null;
+function playRecorded(text){
+  const src = window.EDUC_AUDIO && window.EDUC_AUDIO[text];
+  if(!src) return false;
+  try {
+    if(audioPlayer){ audioPlayer.pause(); audioPlayer.currentTime = 0; }
+    audioPlayer = new Audio(src);
+    audioPlayer.preload = 'auto';
+    audioPlayer.volume = 1;
+    const p = audioPlayer.play();
+    if(p && typeof p.catch === 'function') p.catch(()=> speakTTS(text));
+    return true;
+  } catch(e){ return false; }
+}
+function speakTTS(text){
   try {
     if('speechSynthesis' in window){
       const synth = window.speechSynthesis;
@@ -40,12 +107,10 @@ function speak(text){
           const voices = synth.getVoices();
           const fr = voices.find(v => v.lang && v.lang.toLowerCase().startsWith('fr'));
           if(fr) u.voice = fr;
-          u.onend = () => {};
-          u.onerror = (e) => { if(attempt < 2) setTimeout(()=>doSpeak(attempt+1), 200); };
+          u.onerror = () => { if(attempt < 2) setTimeout(()=>doSpeak(attempt+1), 200); };
           synth.speak(u);
         } catch(e){ if(attempt < 2) setTimeout(()=>doSpeak(attempt+1), 200); }
       };
-      // avoid cancel() which can drop the next speak on some browsers
       if(synth.speaking){ synth.cancel(); }
       if(synth.getVoices().length === 0){
         synth.onvoiceschanged = () => { doSpeak(0); synth.onvoiceschanged = null; };
@@ -56,6 +121,7 @@ function speak(text){
     }
   } catch(e){ console.warn('TTS error', e); }
 }
+function speak(text){ if(!playRecorded(text)) speakTTS(text); }
 function starsStr(n){ return '★'.repeat(n) + '☆'.repeat(3-n); }
 function totalStars(){
   let t=0;
@@ -88,9 +154,10 @@ const VILLAGES = [
 ];
 function renderMap(){
   const c = $('mapContainer'); c.innerHTML='';
+  const cp1Done = Object.values(state.obstacles).filter(o=>o.done).length === DATA.obstacles.length;
   VILLAGES.forEach((v,i)=>{
     const el = document.createElement('div');
-    el.className = 'village' + (v.locked?' locked':'') + (v.playable && state.obstacles[1] && state.obstacles[1].done ? ' done':'');
+    el.className = 'village' + (v.locked?' locked':'') + (v.playable && cp1Done ? ' done':'');
     el.innerHTML = `<div class="icon">${v.playable?'📖':'🔒'}</div>
       <div><div class="name">${v.name}</div><div class="sub">${v.sub}</div></div>
       ${v.playable?`<div class="badge">${totalStars()}★</div>`:''}`;
@@ -106,7 +173,53 @@ function renderMap(){
   note.textContent = 'MVP : seul le palier CP1 est jouable pour le test.';
   c.appendChild(note);
 }
+const FRAGMENTS = [
+  { n:1, titre:"Le départ", phrase:"Ananzè partit. Ses huit pattes ne tremblaient pas.", img:"../out/posters/02-conte-ep01.png" },
+  { n:2, titre:"La rivière", phrase:"Ananzè tissa un fil d'argent et marcha sur l'eau.", img:"../out/posters/02-conte-ep02.png" },
+  { n:3, titre:"Le génie", phrase:"Le génie sourit : « Tu es différente des autres. »", img:"../out/posters/02-conte-ep03.png" },
+  { n:4, titre:"Le serpent", phrase:"Le serpent se réveilla. Trop tard.", img:"../out/posters/02-conte-ep04.png" },
+  { n:5, titre:"Le tambour", phrase:"Ananzè sourit. Elle n'avait plus faim.", img:"../out/posters/02-conte-ep05.png" },
+];
+
+function renderCarnet(){
+  const host = $('carnetHost');
+  host.innerHTML = '';
+  let unlocked = 0;
+  FRAGMENTS.forEach(f => {
+    const done = !!(state.obstacles[f.n] && state.obstacles[f.n].done);
+    if(done) unlocked++;
+    const card = document.createElement('div');
+    card.className = 'fragment-card' + (done ? '' : ' locked');
+    if(done){
+      const img = document.createElement('img');
+      img.src = f.img; img.alt = 'Image du conte, épisode ' + f.n; img.loading = 'lazy';
+      card.appendChild(img);
+      const body = document.createElement('div');
+      body.className = 'fc-body';
+      body.innerHTML = `<div class="fc-kicker">Épisode ${f.n} sur 5 · ${f.titre}</div>
+        <div class="fc-phrase">« ${f.phrase} »</div>`;
+      card.appendChild(body);
+    } else {
+      const lock = document.createElement('div');
+      lock.className = 'fc-lock';
+      lock.textContent = '🔒';
+      card.appendChild(lock);
+      const body = document.createElement('div');
+      body.className = 'fc-body';
+      body.innerHTML = `<div class="fc-kicker">Épisode ${f.n} sur 5</div>
+        <div class="fc-phrase">Termine l'obstacle ${f.n} pour révéler ce fragment.</div>`;
+      card.appendChild(body);
+    }
+    host.appendChild(card);
+  });
+  const note = document.createElement('div');
+  note.className = 'empty';
+  note.textContent = `${unlocked} fragment${unlocked > 1 ? 's' : ''} sur 5`;
+  host.appendChild(note);
+}
+
 function openObstacleList(){
+  current.obstacle = null;
   showView('obstacle');
   $('backFromObstacle').onclick = ()=> showView('map');
   renderObstacleList();
@@ -149,7 +262,6 @@ function openObstacle(obsId){
   const c = $('epreuveList'); c.innerHTML='';
   o.epreuves.forEach(e => {
     const est = ost.epreuves[e.id];
-    const locked = !est.unlocked && e.id !== o.epreuves[0].id && !ost.epreuves[o.epreuves[0].id].done;
     // unlock sequentially
     const idx = o.epreuves.indexOf(e);
     const prevDone = idx===0 || ost.epreuves[o.epreuves[idx-1].id].done;
@@ -176,6 +288,7 @@ function startEpreuve(epId){
   current.epreuve = epId;
   current.index = 0;
   current.results = [];
+  current.startedAt = Date.now();
   showView('exercise');
   $('backFromExercise').onclick = ()=> { openObstacle(current.obstacle); };
   renderExercise();
@@ -203,7 +316,7 @@ function renderExercise(){
   const stim = ex.syllabe_affichee || ex.mot_affiche || ex.phrase_affichee;
   if(stim){
     const box = document.createElement('div');
-    box.style.cssText = 'margin:12px 0 18px;padding:18px;border-radius:16px;background:var(--bg);text-align:center;font-size:34px;font-weight:800;letter-spacing:.02em;color:var(--ink);border:2px solid rgba(23,18,15,.08)';
+    box.className = 'stimulus';
     box.textContent = stim;
     host.appendChild(box);
     // bouton audio pour lire le stimulus
@@ -211,11 +324,13 @@ function renderExercise(){
     ab.className='prompt-audio';
     const btn = document.createElement('button');
     btn.className='audio-btn'; btn.textContent='🔊';
+    btn.setAttribute('aria-label', 'Écouter : ' + stim);
     btn.addEventListener('click', ()=> speak(stim));
     ab.appendChild(btn);
     const lbl = document.createElement('span');
-    lbl.style.fontSize='16px'; lbl.style.color='var(--muted)';
-    lbl.textContent = 'Écoute le mot';
+    lbl.className = 'audio-label';
+    const kind = ex.syllabe_affichee ? 'la syllabe' : (ex.mot_affiche ? 'le mot' : 'la phrase');
+    lbl.textContent = 'Écouter ' + kind;
     ab.appendChild(lbl);
     host.appendChild(ab);
   }
@@ -224,20 +339,22 @@ function renderExercise(){
     ab.className='prompt-audio';
     const btn = document.createElement('button');
     btn.className='audio-btn'; btn.textContent='🔊';
+    btn.setAttribute('aria-label', 'Écouter : ' + ex.audio);
     btn.addEventListener('click', ()=> speak(ex.audio));
     ab.appendChild(btn);
     const lbl = document.createElement('span');
-    lbl.style.fontSize='18px'; lbl.style.color='var(--ink)'; lbl.style.fontWeight='700';
-    lbl.textContent = 'Écoute : ' + ex.audio;
+    lbl.className = 'audio-label';
+    lbl.textContent = 'Écouter : ' + ex.audio;
     ab.appendChild(lbl);
     host.appendChild(ab);
-    // auto-speak once (may be blocked by browser until user gesture)
+    // tentative de lecture automatique (peut être bloquée sans geste utilisateur)
     setTimeout(()=> speak(ex.audio), 600);
   }
 
   const fb = document.createElement('div');
   fb.className='feedback';
   fb.id='feedback';
+  fb.setAttribute('aria-live', 'polite');
 
   const type = ex.type;
   if(type==='qcm_audio' || type==='qcm_texte'){
@@ -275,21 +392,9 @@ function renderExercise(){
     });
     host.appendChild(opts);
   } else if(type==='trace'){
-    const zone = document.createElement('div');
-    zone.className='trace-zone';
-    zone.textContent = ex.lettre || '?';
-    host.appendChild(zone);
-    const btn = document.createElement('button');
-    btn.className='submit'; btn.textContent='J\'ai tracé ✓';
-    btn.addEventListener('click', ()=> handleTrace(ex));
-    host.appendChild(btn);
+    renderTrace(host, ex);
   }
   host.appendChild(fb);
-  // allow first tap anywhere to trigger audio (browsers require user gesture)
-  if(ex.audio){
-    const once = () => { speak(ex.audio); host.removeEventListener('click', once); };
-    host.addEventListener('click', once, { once: true });
-  }
 }
 
 function handleChoice(btn, chosen, correct){
@@ -333,6 +438,98 @@ function recordResult(ok){
   current.results.push(ok);
 }
 
+function renderTrace(host, ex){
+  const wrap = document.createElement('div');
+  wrap.className = 'trace-wrap';
+  const canvas = document.createElement('canvas');
+  canvas.className = 'trace-canvas';
+  canvas.setAttribute('aria-label', 'Zone de tracé de la lettre ' + (ex.lettre || ''));
+  wrap.appendChild(canvas);
+  const hint = document.createElement('div');
+  hint.className = 'trace-hint';
+  hint.textContent = 'Trace avec ton doigt dans le cadre';
+  wrap.appendChild(hint);
+  host.appendChild(wrap);
+
+  let ctx = null, drawing = false, dirty = false;
+  const setup = () => {
+    const r = canvas.getBoundingClientRect();
+    if(!r.width || !r.height) return;
+    const dpr = Math.min(2, window.devicePixelRatio || 1);
+    canvas.width = Math.round(r.width * dpr);
+    canvas.height = Math.round(r.height * dpr);
+    ctx = canvas.getContext('2d');
+    ctx.scale(dpr, dpr);
+    ctx.lineWidth = 12;
+    ctx.lineCap = 'round';
+    ctx.lineJoin = 'round';
+    ctx.strokeStyle = '#16305C';
+    ctx.save();
+    ctx.globalAlpha = .14;
+    ctx.fillStyle = '#17120F';
+    ctx.font = `700 ${Math.round(r.height * 0.6)}px 'Arial Black', 'Segoe UI Black', sans-serif`;
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.fillText(ex.lettre || '?', r.width / 2, r.height / 2);
+    ctx.restore();
+    dirty = false;
+  };
+  requestAnimationFrame(setup);
+
+  const pos = e => {
+    const r = canvas.getBoundingClientRect();
+    return { x: e.clientX - r.left, y: e.clientY - r.top };
+  };
+  const start = e => {
+    if(!ctx) return;
+    e.preventDefault();
+    drawing = true;
+    dirty = true;
+    btn.disabled = false;
+    try { canvas.setPointerCapture(e.pointerId); } catch(_) {}
+    const p = pos(e);
+    ctx.beginPath();
+    ctx.moveTo(p.x, p.y);
+  };
+  const move = e => {
+    if(!drawing || !ctx) return;
+    e.preventDefault();
+    const p = pos(e);
+    ctx.lineTo(p.x, p.y);
+    ctx.stroke();
+  };
+  const end = () => { drawing = false; };
+  canvas.addEventListener('pointerdown', start);
+  canvas.addEventListener('pointermove', move);
+  canvas.addEventListener('pointerup', end);
+  canvas.addEventListener('pointercancel', end);
+
+  const actions = document.createElement('div');
+  actions.className = 'trace-actions';
+
+  const clear = document.createElement('button');
+  clear.className = 'ghost-btn';
+  clear.textContent = 'Effacer';
+  clear.addEventListener('click', ()=>{
+    if(!ctx) return;
+    const r = canvas.getBoundingClientRect();
+    ctx.clearRect(0, 0, r.width, r.height);
+    setup();
+    btn.disabled = true;
+  });
+
+  const btn = document.createElement('button');
+  btn.className = 'submit';
+  btn.textContent = 'J\'ai tracé ✓';
+  btn.disabled = true;
+  btn.addEventListener('click', ()=> handleTrace(ex));
+
+  actions.appendChild(clear);
+  actions.appendChild(btn);
+  host.appendChild(actions);
+}
+
+
 function renderPairing(host, ex){
   // simple: show left items, tap to select, then tap right
   const zone = document.createElement('div');
@@ -341,10 +538,10 @@ function renderPairing(host, ex){
   const right = document.createElement('div');
   left.style.display='flex'; left.style.flexDirection='column'; left.style.gap='8px';
   right.style.display='flex'; right.style.flexDirection='column'; right.style.gap='8px';
-  let selectedLeft = null;
   const pairs = ex.paires;
   const leftItems = pairs.map(p=>p.gauche);
-  const rightItems = pairs.map(p=>p.droite).sort(()=>Math.random()-.5);
+  // plusieurs mots peuvent partager le même son : on dédoublonne la colonne droite
+  const rightItems = [...new Set(pairs.map(p=>p.droite))].sort(()=>Math.random()-.5);
   const matched = new Set();
   leftItems.forEach(l => {
     const b = document.createElement('button');
@@ -368,7 +565,8 @@ function renderPairing(host, ex){
         matched.add(selectedLeft);
         const lb = [...host.querySelectorAll('.pair-item[data-side="L"]')].find(x=>x.dataset.val===selectedLeft);
         b.style.background='#E6F4EA'; b.style.color='#1E6B3A';
-        if(lb){ lb.style.background='#E6F4EA'; lb.style.color='#1E6B3A'; }
+        setTimeout(()=>{ b.style.background=''; b.style.color=''; }, 650);
+        if(lb){ lb.style.background='#E6F4EA'; lb.style.color='#1E6B3A'; lb.disabled = true; lb.style.opacity='.75'; }
         host._selectedLeft = null;
         if(matched.size===pairs.length){
           const fb=$('feedback'); fb.textContent='✓ Toutes les paires trouvées !'; fb.className='feedback show ok';
@@ -392,9 +590,20 @@ function renderDrag(host, ex){
   const zone = document.createElement('div');
   zone.className='drag-zone';
   const items = [...ex.elements].sort(()=>Math.random()-.5);
-  const chosen = [];
+  let chosen = [];
   const drop = document.createElement('div');
   drop.className='drop';
+  drop.setAttribute('aria-live','polite');
+  const chips = [];
+
+  const reset = () => {
+    chosen = [];
+    drop.innerHTML = '';
+    chips.forEach(c => { c.disabled = false; c.style.opacity = '1'; });
+    const fb = $('feedback');
+    if(fb){ fb.className = 'feedback'; fb.textContent = ''; }
+  };
+
   items.forEach(it => {
     const chip = document.createElement('button');
     chip.className='chip'; chip.textContent=it;
@@ -406,23 +615,30 @@ function renderDrag(host, ex){
       c.textContent=it; c.style.fontWeight='700'; c.style.fontSize='18px';
       drop.appendChild(c);
       if(chosen.length===ex.elements.length){
-        const ok = chosen.join('')===ex.cible || chosen.join(' ' )===ex.cible || chosen.join('-')===ex.cible;
-        // flexible: compare joined without separator
         const joined = chosen.join('');
         const target = ex.cible.replace(/\s/g,'');
+        const fb=$('feedback');
         if(joined===target){
-          const fb=$('feedback'); fb.textContent='✓ Bravo !'; fb.className='feedback show ok';
+          fb.textContent='✓ Bravo !'; fb.className='feedback show ok';
           recordResult(true); setTimeout(nextOrFinish,900);
         } else {
-          const fb=$('feedback'); fb.textContent='✗ '+(ex.indice||'La réponse était : '+ex.cible); fb.className='feedback show ko';
+          fb.textContent='✗ '+(ex.indice||'La réponse était : '+ex.cible); fb.className='feedback show ko';
           recordResult(false); setTimeout(nextOrFinish,1600);
         }
       }
     });
+    chips.push(chip);
     zone.appendChild(chip);
   });
   host.appendChild(zone);
   host.appendChild(drop);
+
+  const again = document.createElement('button');
+  again.className = 'ghost-btn';
+  again.textContent = 'Recommencer';
+  again.addEventListener('click', reset);
+  host.appendChild(again);
+
   const fb = $('feedback');
   if(fb){ fb.className='feedback'; }
 }
@@ -451,6 +667,10 @@ function finishEpreuve(){
   est.done = true;
   est.attempts += 1;
   est.lastScore = Math.round(ratio*100);
+  const seconds = Math.max(1, Math.round((Date.now() - (current.startedAt || Date.now())) / 1000));
+  est.lastDurationSec = seconds;
+  state.meta.history.push({ ep: current.epreuve, at: Date.now(), correct, total, seconds, stars });
+  if(state.meta.history.length > 300) state.meta.history = state.meta.history.slice(-300);
   // mastery update (simple): maîtrise' = maîtrise + k*(result - maîtrise), averaged
   const k = 0.35;
   const avg = ratio;
@@ -503,11 +723,20 @@ function showReward(obs, obstacleDone){
     badge.className='badge';
     badge.textContent = `Conte débloqué · épisode ${epNum} sur 5`;
     host.appendChild(badge);
-    // fragment (image + phrase) — placeholder text
-    const frag = document.createElement('div');
-    frag.className='fragment';
-    frag.textContent = `Fragment : « ${obs.epreuves[0].titre} » — une image du conte s'ajoute à ton carnet.`;
-    host.appendChild(frag);
+    // fragment réel : image de l'épisode + phrase du conte
+    const fragData = FRAGMENTS[epNum - 1];
+    if(fragData){
+      const frag = document.createElement('div');
+      frag.className = 'fragment fragment-unlocked';
+      const img = document.createElement('img');
+      img.src = fragData.img;
+      img.alt = 'Fragment du conte, épisode ' + epNum;
+      frag.appendChild(img);
+      const p = document.createElement('p');
+      p.textContent = '« ' + fragData.phrase + ' »';
+      frag.appendChild(p);
+      host.appendChild(frag);
+    }
   } else {
     const title = document.createElement('h2');
     title.textContent = 'Épreuve réussie !';
@@ -523,16 +752,27 @@ function showReward(obs, obstacleDone){
     host.appendChild(stars);
     const frag = document.createElement('div');
     frag.className='fragment';
-    frag.textContent = `Fragment ajouté au carnet : une image et une phrase du conte.`;
+    const remaining = obs.epreuves.filter(e => !state.obstacles[current.obstacle].epreuves[e.id].done).length;
+    frag.textContent = `${est.lastScore} % de réussite — encore ${remaining} épreuve(s) avant l'épisode.`;
     host.appendChild(frag);
   }
+  const actions = document.createElement('div');
+  actions.className = 'reward-actions';
   const btn = document.createElement('button');
-  btn.textContent = obstacleDone ? 'Retour à la carte' : 'Continuer';
+  btn.textContent = obstacleDone ? 'Voir mon carnet' : 'Continuer';
   btn.addEventListener('click', ()=>{
-    if(obstacleDone){ showView('map'); renderMap(); updateTopStars(); }
+    if(obstacleDone){ showView('carnet'); renderCarnet(); }
     else { openObstacle(current.obstacle); showView('obstacle'); }
   });
-  host.appendChild(btn);
+  actions.appendChild(btn);
+  if(obstacleDone){
+    const back = document.createElement('button');
+    back.className = 'ghost';
+    back.textContent = 'Retour à la carte';
+    back.addEventListener('click', ()=>{ showView('map'); renderMap(); updateTopStars(); });
+    actions.appendChild(back);
+  }
+  host.appendChild(actions);
 }
 
 /* ---------- parent space ---------- */
@@ -553,15 +793,64 @@ function renderParent(){
   });
   const tot = document.createElement('div');
   tot.className='parent';
+  const totalMinutes = Math.round((state.meta.history || []).reduce((a, h) => a + (h.seconds || 0), 0) / 60);
   tot.innerHTML = `<h3>Total</h3>
     <div class="row"><span>Étoiles totales</span><span>${totalStars()}</span></div>
-    <div class="row"><span>Obstacles franchis</span><span>${Object.values(state.obstacles).filter(o=>o.done).length}/5</span></div>`;
+    <div class="row"><span>Obstacles franchis</span><span>${Object.values(state.obstacles).filter(o=>o.done).length}/5</span></div>
+    <div class="row"><span>Épreuves jouées</span><span>${(state.meta.history || []).length}</span></div>
+    <div class="row"><span>Temps de jeu cumulé</span><span>${totalMinutes} min</span></div>
+    <div class="row"><span>Sessions ouvertes</span><span>${state.meta.sessions}</span></div>`;
   host.appendChild(tot);
+
+  const tools = document.createElement('div');
+  tools.className = 'parent-actions';
+
+  const exportBtn = document.createElement('button');
+  exportBtn.className = 'primary-btn';
+  exportBtn.textContent = 'Exporter les données (JSON)';
+  exportBtn.addEventListener('click', exportData);
+  tools.appendChild(exportBtn);
+
   const reset = document.createElement('button');
-  reset.style.cssText='margin-top:12px;padding:10px 16px;border-radius:12px;background:#FDECEA;color:#A52714;font-weight:700;font-size:13px';
-  reset.textContent='Réinitialiser la progression (test)';
-  reset.addEventListener('click', ()=>{ if(confirm('Effacer toute la progression ?')){ localStorage.removeItem(STORAGE_KEY); state=defaultState(); saveState(state); renderMap(); renderParent(); updateTopStars(); }});
-  host.appendChild(reset);
+  reset.className = 'danger-btn';
+  reset.textContent = 'Réinitialiser la progression (test)';
+  reset.addEventListener('click', ()=>{
+    if(confirm('Effacer toute la progression ?')) {
+      localStorage.removeItem(STORAGE_KEY);
+      state = defaultState();
+      saveState(state);
+      renderMap(); renderCarnet(); renderParent(); updateTopStars();
+    }
+  });
+  tools.appendChild(reset);
+  host.appendChild(tools);
+
+  const version = document.createElement('div');
+  version.className = 'version';
+  version.textContent = `Educ.ci ${APP_VERSION} · données stockées uniquement sur cet appareil`;
+  host.appendChild(version);
+}
+
+function exportData(){
+  const payload = {
+    app: 'Educ.ci',
+    version: APP_VERSION,
+    exportedAt: new Date().toISOString(),
+    palier: state.palier,
+    meta: state.meta,
+    obstacles: state.obstacles,
+  };
+  const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  const d = new Date();
+  const stamp = `${d.getFullYear()}${String(d.getMonth()+1).padStart(2,'0')}${String(d.getDate()).padStart(2,'0')}`;
+  a.href = url;
+  a.download = `educ-ci-donnees-${stamp}.json`;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  setTimeout(()=> URL.revokeObjectURL(url), 2000);
 }
 
 /* ---------- init ---------- */
@@ -570,11 +859,15 @@ document.addEventListener('DOMContentLoaded', ()=>{
   DATA.obstacles.forEach((o,i)=>{
     if(i===0) state.obstacles[o.obstacle].unlocked = true;
   });
+  state.meta.sessions = (state.meta.sessions || 0) + 1;
+  state.meta.lastSession = Date.now();
   saveState(state);
   renderMap();
   updateTopStars();
   $('backFromObstacle').addEventListener('click', ()=>{ showView('map'); renderMap(); });
   $('backFromExercise').addEventListener('click', ()=>{ openObstacle(current.obstacle); showView('obstacle'); });
-  // nav parent render
+  // rendu des vues secondaires à l'ouverture
+  document.querySelector('[data-view="map"]').addEventListener('click', ()=>{ renderMap(); updateTopStars(); });
   document.querySelector('[data-view="parent"]').addEventListener('click', ()=>{ setTimeout(renderParent,50); });
+  document.querySelector('[data-view="carnet"]').addEventListener('click', ()=>{ setTimeout(renderCarnet,50); });
 });
