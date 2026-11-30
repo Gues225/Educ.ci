@@ -1,4 +1,4 @@
-﻿// shots.mjs â€” captures d'Ã©cran de contrÃ´le (mobile 390x844).
+﻿// shots.mjs — captures d'écran de contrôle (mobile 390x844).
 // usage: node motion/shots.mjs
 import http from 'node:http';
 import fs from 'node:fs';
@@ -62,15 +62,15 @@ await page.evaluate(() => {
 });
 await shot('01-carte');
 
-// 2. exercice de lecture (stimulus affichÃ©)
+// 2. exercice de lecture (stimulus affiché)
 await page.evaluate(() => window.EDUC_DEBUG.jump('1.3', 2));
 await shot('02-lecture');
 
-// 3. appariement Ã  son partagÃ©
+// 3. appariement à son partagé
 await page.evaluate(() => window.EDUC_DEBUG.jump('4.1', 3));
 await shot('03-appariement');
 
-// 4. tracÃ©
+// 4. tracé
 const trace = await page.evaluate(() => {
   for (const o of window.EDUC_DEBUG.DATA.obstacles) {
     for (const e of o.epreuves) {
@@ -86,7 +86,7 @@ if (trace) {
   await shot('04-trace');
 }
 
-// 5. rÃ©compense (Ã©pisode dÃ©bloquÃ©)
+// 5. récompense (épisode débloqué)
 await page.evaluate(() => window.EDUC_DEBUG.reward(2, true));
 await shot('05-recompense');
 
