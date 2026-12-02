@@ -1,0 +1,253 @@
+{
+  "auditedAt": "2026-12-02T15:50:09.766Z",
+  "viewports": {
+    "320": {
+      "innerHeight": 568,
+      "topbarBottom": 53,
+      "navTop": 491,
+      "items": [
+        {
+          "name": "Petite section",
+          "cls": "village locked",
+          "role": null,
+          "top": 109,
+          "bottom": 197,
+          "height": 88,
+          "fullyVisible": true,
+          "partiallyVisible": true
+        },
+        {
+          "name": "Moyenne section",
+          "cls": "village locked",
+          "role": null,
+          "top": 257,
+          "bottom": 345,
+          "height": 88,
+          "fullyVisible": true,
+          "partiallyVisible": true
+        },
+        {
+          "name": "Grande section",
+          "cls": "village locked",
+          "role": null,
+          "top": 405,
+          "bottom": 493,
+          "height": 88,
+          "fullyVisible": false,
+          "partiallyVisible": true
+        },
+        {
+          "name": "CP1",
+          "cls": "village",
+          "role": "button",
+          "top": 553,
+          "bottom": 641,
+          "height": 88,
+          "fullyVisible": false,
+          "partiallyVisible": false
+        },
+        {
+          "name": "CP2",
+          "cls": "village locked",
+          "role": null,
+          "top": 701,
+          "bottom": 789,
+          "height": 88,
+          "fullyVisible": false,
+          "partiallyVisible": false
+        },
+        {
+          "name": "CE1",
+          "cls": "village locked",
+          "role": null,
+          "top": 849,
+          "bottom": 937,
+          "height": 88,
+          "fullyVisible": false,
+          "partiallyVisible": false
+        },
+        {
+          "name": "CE2",
+          "cls": "village locked",
+          "role": null,
+          "top": 997,
+          "bottom": 1085,
+          "height": 88,
+          "fullyVisible": false,
+          "partiallyVisible": false
+        },
+        {
+          "name": "CM1",
+          "cls": "village locked",
+          "role": null,
+          "top": 1145,
+          "bottom": 1233,
+          "height": 88,
+          "fullyVisible": false,
+          "partiallyVisible": false
+        },
+        {
+          "name": "CM2",
+          "cls": "village locked",
+          "role": null,
+          "top": 1293,
+          "bottom": 1381,
+          "height": 88,
+          "fullyVisible": false,
+          "partiallyVisible": false
+        }
+      ],
+      "scrollHeight": 1635,
+      "screenshot": "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\map-fold-320.png",
+      "fullScreenshot": "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\map-fold-320-full.png"
+    },
+    "390": {
+      "innerHeight": 844,
+      "topbarBottom": 53,
+      "navTop": 767,
+      "items": [
+        {
+          "name": "Petite section",
+          "cls": "village locked",
+          "role": null,
+          "top": 109,
+          "bottom": 197,
+          "height": 88,
+          "fullyVisible": true,
+          "partiallyVisible": true
+        },
+        {
+          "name": "Moyenne section",
+          "cls": "village locked",
+          "role": null,
+          "top": 257,
+          "bottom": 345,
+          "height": 88,
+          "fullyVisible": true,
+          "partiallyVisible": true
+        },
+        {
+          "name": "Grande section",
+          "cls": "village locked",
+          "role": null,
+          "top": 405,
+          "bottom": 493,
+          "height": 88,
+          "fullyVisible": true,
+          "partiallyVisible": true
+        },
+        {
+          "name": "CP1",
+          "cls": "village",
+          "role": "button",
+          "top": 553,
+          "bottom": 641,
+          "height": 88,
+          "fullyVisible": true,
+          "partiallyVisible": true
+        },
+        {
+          "name": "CP2",
+          "cls": "village locked",
+          "role": null,
+          "top": 701,
+          "bottom": 789,
+          "height": 88,
+          "fullyVisible": false,
+          "partiallyVisible": true
+        },
+        {
+          "name": "CE1",
+          "cls": "village locked",
+          "role": null,
+          "top": 849,
+          "bottom": 937,
+          "height": 88,
+          "fullyVisible": false,
+          "partiallyVisible": false
+        },
+        {
+          "name": "CE2",
+          "cls": "village locked",
+          "role": null,
+          "top": 997,
+          "bottom": 1085,
+          "height": 88,
+          "fullyVisible": false,
+          "partiallyVisible": false
+        },
+        {
+          "name": "CM1",
+          "cls": "village locked",
+          "role": null,
+          "top": 1145,
+          "bottom": 1233,
+          "height": 88,
+          "fullyVisible": false,
+          "partiallyVisible": false
+        },
+        {
+          "name": "CM2",
+          "cls": "village locked",
+          "role": null,
+          "top": 1293,
+          "bottom": 1381,
+          "height": 88,
+          "fullyVisible": false,
+          "partiallyVisible": false
+        }
+      ],
+      "scrollHeight": 1616,
+      "screenshot": "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\map-fold-390.png",
+      "fullScreenshot": "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\map-fold-390-full.png"
+    }
+  },
+  "summary": {
+    "320": {
+      "firstPlayable": {
+        "name": "CP1",
+        "cls": "village",
+        "role": "button",
+        "top": 553,
+        "bottom": 641,
+        "height": 88,
+        "fullyVisible": false,
+        "partiallyVisible": false
+      },
+      "fullyVisible": [
+        "Petite section",
+        "Moyenne section"
+      ],
+      "partiallyVisible": [
+        "Petite section",
+        "Moyenne section",
+        "Grande section"
+      ]
+    },
+    "390": {
+      "firstPlayable": {
+        "name": "CP1",
+        "cls": "village",
+        "role": "button",
+        "top": 553,
+        "bottom": 641,
+        "height": 88,
+        "fullyVisible": true,
+        "partiallyVisible": true
+      },
+      "fullyVisible": [
+        "Petite section",
+        "Moyenne section",
+        "Grande section",
+        "CP1"
+      ],
+      "partiallyVisible": [
+        "Petite section",
+        "Moyenne section",
+        "Grande section",
+        "CP1",
+        "CP2"
+      ]
+    }
+  }
+}

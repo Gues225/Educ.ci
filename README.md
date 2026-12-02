@@ -29,7 +29,7 @@ Démo en ligne : **https://educci.vercel.app**
 
 - 9 villages sur la carte (PS → CM2) ; seul **CP1** est jouable dans le MVP.
 - 5 obstacles × 5 épreuves × 6 exercices = **150 exercices**, 7 types (QCM audio, QCM texte, appariement, glisser-déposer, saisie courte, comptage, tracé).
-- Une épreuve est réussie à partir de **4 bonnes réponses sur 6** : 4/6 = 1 étoile, 5/6 = 2 étoiles, 6/6 = 3 étoiles. En dessous de 4/6, l'enfant voit « Presque ! » et réessaie l'épreuve, sans déblocage. Un obstacle franchi (les 5 épreuves) débloque un **épisode du conte d'Ananzè** et ajoute une image + une phrase au **carnet**.
+- Une épreuve est réussie à partir de **4 bonnes réponses sur 6** : 4/6 = 1 étoile, 5/6 = 2 étoiles, 6/6 = 3 étoiles. En dessous de 4/6, l'enfant voit « Presque ! » et réessaie l'épreuve, sans déblocage. Chaque exercice ne compte qu'une fois, même si l'enfant double-valide ou se trompe plusieurs fois dans un appariement. Un obstacle franchi (les 5 épreuves) débloque un **épisode du conte d'Ananzè** et ajoute une image + une phrase au **carnet**.
 - **Audio réel** : 47 clips MP3 fr-FR précachés (consignes, syllabes, mots, phrases), avec la synthèse vocale du navigateur en secours.
 - **Hors-ligne** : service worker `educ-core-v5` (app, données, audio, polices système) + cache média pour les vidéos. Le tout premier chargement doit se faire en ligne (le service worker n'existe qu'après cette visite).
 - **Sans compte, sans publicité** : progression en `localStorage` (`educ_state_v1`), export JSON et réinitialisation dans l'espace parent.
@@ -111,6 +111,7 @@ Titres : Arial Black. Narration : Georgia italique. Interface : Segoe UI / Inter
 ## Limites connues du MVP
 
 - L'exercice de tracé est validé au premier contact / à la première touche de flèche, sans reconnaissance du geste.
+- En appariement, une erreur de liaison rend l'exercice faux (comme une mauvaise réponse ailleurs) mais l'enfant peut terminer toutes les paires ; l'erreur ne crée pas d'exercice supplémentaire.
 - Les vidéos sont mises en cache au premier visionnage (les 5 épisodes + le pitch restent légers, ~2,5 Mo chacun).
 - Un seul profil enfant par appareil ; pas de synchronisation entre appareils.
 - Le premier chargement doit être en ligne : sans visite préalable, l'app ne peut pas encore s'ouvrir hors-ligne.

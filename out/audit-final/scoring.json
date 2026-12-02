@@ -1,0 +1,424 @@
+{
+  "auditedAt": "2026-12-02T15:30:33.094Z",
+  "scenarios": {
+    "zeroSurSix": {
+      "outcomes": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "reward": {
+        "title": "Presque !",
+        "text": "Presque ! | 0 bonne(s) réponse(s) sur 6 | Il en faut 4 pour franchir l'épreuve. Écoute bien, puis réessaie. | Réessayer | Retour au sentier",
+        "buttons": [
+          "Réessayer",
+          "Retour au sentier"
+        ],
+        "stars": {
+          "stars": 0,
+          "done": false,
+          "attempts": 1,
+          "lastScore": 0
+        },
+        "video": null,
+        "fragment": {
+          "text": "Il en faut 4 pour franchir l'épreuve. Écoute bien, puis réessaie.",
+          "img": null
+        }
+      },
+      "epreuve": {
+        "stars": 0,
+        "mastery": 0,
+        "done": false,
+        "attempts": 1,
+        "lastScore": 0,
+        "lastDurationSec": 10
+      },
+      "obstacleDone": false,
+      "topStars": "★ 0",
+      "screenshot": "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\scoring-0sur6-presque.png"
+    },
+    "troisSurSix": {
+      "outcomes": [
+        true,
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "reward": {
+        "title": "Presque !",
+        "text": "Presque ! | 3 bonne(s) réponse(s) sur 6 | Il en faut 4 pour franchir l'épreuve. Écoute bien, puis réessaie. | Réessayer | Retour au sentier",
+        "buttons": [
+          "Réessayer",
+          "Retour au sentier"
+        ],
+        "stars": {
+          "stars": 0,
+          "done": false,
+          "attempts": 1,
+          "lastScore": 50
+        },
+        "video": null,
+        "fragment": {
+          "text": "Il en faut 4 pour franchir l'épreuve. Écoute bien, puis réessaie.",
+          "img": null
+        }
+      },
+      "epreuve": {
+        "stars": 0,
+        "mastery": 0,
+        "done": false,
+        "attempts": 1,
+        "lastScore": 50,
+        "lastDurationSec": 8
+      },
+      "obstacleDone": false,
+      "topStars": "★ 0",
+      "screenshot": "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\scoring-3sur6-presque.png"
+    },
+    "quatreSurSix": {
+      "outcomes": [
+        true,
+        true,
+        false,
+        false,
+        true,
+        true
+      ],
+      "reward": {
+        "title": "Épreuve réussie !",
+        "text": "Épreuve réussie ! | Reconnaître les voyelles | ★☆☆ | 67 % de réussite — encore 4 épreuve(s) avant l'épisode. | Continuer",
+        "buttons": [
+          "Continuer"
+        ],
+        "stars": {
+          "stars": 1,
+          "done": true,
+          "attempts": 1,
+          "lastScore": 67
+        },
+        "video": null,
+        "fragment": {
+          "text": "67 % de réussite — encore 4 épreuve(s) avant l'épisode.",
+          "img": null
+        }
+      },
+      "epreuve": {
+        "stars": 1,
+        "mastery": 23,
+        "done": true,
+        "attempts": 1,
+        "lastScore": 67,
+        "lastDurationSec": 7
+      },
+      "nextUnlocked": true,
+      "topStars": "★ 1",
+      "unlockUi": {
+        "button12Count": 1,
+        "cardClass": "epreuve",
+        "buttonText": "Commencer"
+      },
+      "rewardScreenshot": "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\scoring-4sur6-1etoile.png",
+      "unlockScreenshot": "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\scoring-4sur6-deblocage.png"
+    },
+    "cinqSurSix": {
+      "outcomes": [
+        true,
+        true,
+        true,
+        false,
+        true,
+        true
+      ],
+      "reward": {
+        "title": "Épreuve réussie !",
+        "text": "Épreuve réussie ! | Reconnaître les voyelles | ★★☆ | 83 % de réussite — encore 4 épreuve(s) avant l'épisode. | Continuer",
+        "buttons": [
+          "Continuer"
+        ],
+        "stars": {
+          "stars": 2,
+          "done": true,
+          "attempts": 1,
+          "lastScore": 83
+        },
+        "video": null,
+        "fragment": {
+          "text": "83 % de réussite — encore 4 épreuve(s) avant l'épisode.",
+          "img": null
+        }
+      },
+      "epreuve": {
+        "stars": 2,
+        "mastery": 29,
+        "done": true,
+        "attempts": 1,
+        "lastScore": 83,
+        "lastDurationSec": 7
+      },
+      "nextUnlocked": true,
+      "screenshot": "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\scoring-5sur6-2etoiles.png"
+    },
+    "sixSurSix": {
+      "outcomes": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "reward": {
+        "title": "Épreuve réussie !",
+        "text": "Épreuve réussie ! | Reconnaître les voyelles | ★★★ | 100 % de réussite — encore 4 épreuve(s) avant l'épisode. | Continuer",
+        "buttons": [
+          "Continuer"
+        ],
+        "stars": {
+          "stars": 3,
+          "done": true,
+          "attempts": 1,
+          "lastScore": 100
+        },
+        "video": null,
+        "fragment": {
+          "text": "100 % de réussite — encore 4 épreuve(s) avant l'épisode.",
+          "img": null
+        }
+      },
+      "epreuve": {
+        "stars": 3,
+        "mastery": 35,
+        "done": true,
+        "attempts": 1,
+        "lastScore": 100,
+        "lastDurationSec": 6
+      },
+      "nextUnlocked": true,
+      "screenshot": "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\scoring-6sur6-3etoiles.png"
+    }
+  },
+  "audioLabels": {
+    "total": 38,
+    "badCount": 0,
+    "bad": [],
+    "samples": [
+      {
+        "ep": "1.1",
+        "index": 0,
+        "id": "1.1.1",
+        "answer": "a",
+        "label": "Écouter le son",
+        "aria": "Écouter le son"
+      },
+      {
+        "ep": "1.1",
+        "index": 1,
+        "id": "1.1.2",
+        "answer": "i",
+        "label": "Écouter le son",
+        "aria": "Écouter le son"
+      },
+      {
+        "ep": "1.1",
+        "index": 2,
+        "id": "1.1.3",
+        "answer": "u",
+        "label": "Écouter le son",
+        "aria": "Écouter le son"
+      },
+      {
+        "ep": "1.2",
+        "index": 0,
+        "id": "1.2.1",
+        "answer": "m",
+        "label": "Écouter le son",
+        "aria": "Écouter le son"
+      }
+    ],
+    "screenshot": "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\audio-label-generique.png"
+  },
+  "traceKeyboard": {
+    "tabIndex": "0",
+    "focused": true,
+    "submitDisabledAfterArrows": false,
+    "resultsBefore": 5,
+    "submitStateAfterEnter": {
+      "resultsLength": 6,
+      "last": true
+    },
+    "reward": {
+      "title": "Épreuve réussie !",
+      "stars": 3
+    },
+    "screenshotBefore": "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\trace-clavier-avant-entree.png",
+    "screenshotReward": "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\trace-clavier-recompense.png"
+  },
+  "edge": {
+    "repriseApresEchec": {
+      "fail": {
+        "title": "Presque !",
+        "stars": 0,
+        "done": false
+      },
+      "failScreenshot": "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\edge-echec-reessayer.png",
+      "afterRetry": {
+        "index": 0,
+        "results": 0
+      },
+      "success": {
+        "title": "Épreuve réussie !",
+        "stars": 3,
+        "done": true,
+        "nextUnlocked": true
+      },
+      "successScreenshot": "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\edge-reprise-reussie.png"
+    },
+    "retourEnCours": {
+      "quit": {
+        "beforeIndex": 2,
+        "resultsBefore": 2,
+        "view": "viewObstacle",
+        "attempts": 0,
+        "stars": 0,
+        "done": false,
+        "history": 0,
+        "screenshot": "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\edge-retour-en-cours.png"
+      },
+      "restart": {
+        "index": 0,
+        "results": 0
+      }
+    },
+    "saisieMajusculesEspaces": {
+      "reponse": "papa",
+      "saisie": "  PAPA  ",
+      "feedback": "✓ Bravo !",
+      "results": [
+        true
+      ],
+      "screenshot": "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\edge-saisie-majuscules.png"
+    },
+    "doubleValidationSaisie": {
+      "exercise": "1.4.5",
+      "resultsJustAfter": [
+        true,
+        true
+      ],
+      "indexJustAfter": 4,
+      "resultsLater": [
+        true,
+        true
+      ],
+      "indexLater": 6,
+      "rewardVisible": true,
+      "reward": {
+        "title": "Épreuve réussie !",
+        "stars": {
+          "stars": 3,
+          "done": true,
+          "attempts": 1,
+          "lastScore": 100
+        }
+      },
+      "screenshot": "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\edge-double-validation.png"
+    }
+  },
+  "errors": {
+    "zeroSurSix": {
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "badResponses": []
+    },
+    "troisSurSix": {
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "badResponses": []
+    },
+    "quatreSurSix": {
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "badResponses": []
+    },
+    "cinqSurSix": {
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "badResponses": []
+    },
+    "sixSurSix": {
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "badResponses": []
+    },
+    "reprise": {
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "badResponses": []
+    },
+    "retour": {
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "badResponses": []
+    },
+    "audioLabels": {
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "badResponses": []
+    },
+    "traceKeyboard": {
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "badResponses": []
+    },
+    "saisie": {
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "badResponses": []
+    },
+    "doubleValidation": {
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "badResponses": []
+    }
+  },
+  "summary": {
+    "zeroSurSixPass": true,
+    "troisSurSixPass": true,
+    "quatreSurSixStars": 1,
+    "cinqSurSixStars": 2,
+    "sixSurSixStars": 3,
+    "audioLabelsBad": 0,
+    "traceKeyboard": {
+      "tabIndex": "0",
+      "focused": true,
+      "submitDisabledAfterArrows": false,
+      "resultsBefore": 5,
+      "submitStateAfterEnter": {
+        "resultsLength": 6,
+        "last": true
+      },
+      "reward": {
+        "title": "Épreuve réussie !",
+        "stars": 3
+      },
+      "screenshotBefore": "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\trace-clavier-avant-entree.png",
+      "screenshotReward": "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\trace-clavier-recompense.png"
+    }
+  }
+}

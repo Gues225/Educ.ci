@@ -1,0 +1,338 @@
+{
+  "auditedAt": "2026-12-02T15:53:26.054Z",
+  "unlockedVillage": {
+    ".village:not(.locked) .name": [
+      {
+        "ratio": 18.59,
+        "required": 4.5,
+        "pass": true,
+        "fontSize": "16px",
+        "fontWeight": 700,
+        "opacity": 1,
+        "text": "CP1"
+      }
+    ],
+    ".village:not(.locked) .sub": [
+      {
+        "ratio": 6.44,
+        "required": 4.5,
+        "pass": true,
+        "fontSize": "12px",
+        "fontWeight": 400,
+        "opacity": 1,
+        "text": "Les premières syllabes"
+      }
+    ],
+    ".village:not(.locked) .badge": [
+      {
+        "ratio": 9.47,
+        "required": 4.5,
+        "pass": true,
+        "fontSize": "12px",
+        "fontWeight": 700,
+        "opacity": 1,
+        "text": "0★"
+      }
+    ],
+    ".village:not(.locked) .cta": []
+  },
+  "unlockedVillageScreenshot": "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\contrast-village-debloque.png",
+  "carnetDom": [
+    "div.",
+    "div.fragment-card.locked",
+    "div.fc-lock",
+    "div.fc-body",
+    "div.empty"
+  ],
+  "carnet": {
+    "#carnetHost .fc-kicker": [
+      {
+        "ratio": 3.21,
+        "required": 4.5,
+        "pass": false,
+        "fontSize": "11px",
+        "fontWeight": 800,
+        "opacity": 0.72,
+        "text": "Épisode 1 sur 5"
+      },
+      {
+        "ratio": 3.21,
+        "required": 4.5,
+        "pass": false,
+        "fontSize": "11px",
+        "fontWeight": 800,
+        "opacity": 0.72,
+        "text": "Épisode 2 sur 5"
+      },
+      {
+        "ratio": 3.21,
+        "required": 4.5,
+        "pass": false,
+        "fontSize": "11px",
+        "fontWeight": 800,
+        "opacity": 0.72,
+        "text": "Épisode 3 sur 5"
+      },
+      {
+        "ratio": 3.21,
+        "required": 4.5,
+        "pass": false,
+        "fontSize": "11px",
+        "fontWeight": 800,
+        "opacity": 0.72,
+        "text": "Épisode 4 sur 5"
+      },
+      {
+        "ratio": 3.21,
+        "required": 4.5,
+        "pass": false,
+        "fontSize": "11px",
+        "fontWeight": 800,
+        "opacity": 0.72,
+        "text": "Épisode 5 sur 5"
+      }
+    ],
+    "#carnetHost .fc-phrase": [
+      {
+        "ratio": 7.46,
+        "required": 4.5,
+        "pass": true,
+        "fontSize": "16px",
+        "fontWeight": 400,
+        "opacity": 0.72,
+        "text": "Termine l'obstacle 1 pour révéler ce fra"
+      },
+      {
+        "ratio": 7.46,
+        "required": 4.5,
+        "pass": true,
+        "fontSize": "16px",
+        "fontWeight": 400,
+        "opacity": 0.72,
+        "text": "Termine l'obstacle 2 pour révéler ce fra"
+      },
+      {
+        "ratio": 7.46,
+        "required": 4.5,
+        "pass": true,
+        "fontSize": "16px",
+        "fontWeight": 400,
+        "opacity": 0.72,
+        "text": "Termine l'obstacle 3 pour révéler ce fra"
+      },
+      {
+        "ratio": 7.46,
+        "required": 4.5,
+        "pass": true,
+        "fontSize": "16px",
+        "fontWeight": 400,
+        "opacity": 0.72,
+        "text": "Termine l'obstacle 4 pour révéler ce fra"
+      },
+      {
+        "ratio": 7.46,
+        "required": 4.5,
+        "pass": true,
+        "fontSize": "16px",
+        "fontWeight": 400,
+        "opacity": 0.72,
+        "text": "Termine l'obstacle 5 pour révéler ce fra"
+      }
+    ],
+    "#carnetHost .fragment-card.locked .fc-kicker": [
+      {
+        "ratio": 3.21,
+        "required": 4.5,
+        "pass": false,
+        "fontSize": "11px",
+        "fontWeight": 800,
+        "opacity": 0.72,
+        "text": "Épisode 1 sur 5"
+      },
+      {
+        "ratio": 3.21,
+        "required": 4.5,
+        "pass": false,
+        "fontSize": "11px",
+        "fontWeight": 800,
+        "opacity": 0.72,
+        "text": "Épisode 2 sur 5"
+      },
+      {
+        "ratio": 3.21,
+        "required": 4.5,
+        "pass": false,
+        "fontSize": "11px",
+        "fontWeight": 800,
+        "opacity": 0.72,
+        "text": "Épisode 3 sur 5"
+      },
+      {
+        "ratio": 3.21,
+        "required": 4.5,
+        "pass": false,
+        "fontSize": "11px",
+        "fontWeight": 800,
+        "opacity": 0.72,
+        "text": "Épisode 4 sur 5"
+      },
+      {
+        "ratio": 3.21,
+        "required": 4.5,
+        "pass": false,
+        "fontSize": "11px",
+        "fontWeight": 800,
+        "opacity": 0.72,
+        "text": "Épisode 5 sur 5"
+      }
+    ],
+    "#carnetHost .fragment-card.locked .fc-phrase": [
+      {
+        "ratio": 7.46,
+        "required": 4.5,
+        "pass": true,
+        "fontSize": "16px",
+        "fontWeight": 400,
+        "opacity": 0.72,
+        "text": "Termine l'obstacle 1 pour révéler ce fra"
+      },
+      {
+        "ratio": 7.46,
+        "required": 4.5,
+        "pass": true,
+        "fontSize": "16px",
+        "fontWeight": 400,
+        "opacity": 0.72,
+        "text": "Termine l'obstacle 2 pour révéler ce fra"
+      },
+      {
+        "ratio": 7.46,
+        "required": 4.5,
+        "pass": true,
+        "fontSize": "16px",
+        "fontWeight": 400,
+        "opacity": 0.72,
+        "text": "Termine l'obstacle 3 pour révéler ce fra"
+      },
+      {
+        "ratio": 7.46,
+        "required": 4.5,
+        "pass": true,
+        "fontSize": "16px",
+        "fontWeight": 400,
+        "opacity": 0.72,
+        "text": "Termine l'obstacle 4 pour révéler ce fra"
+      },
+      {
+        "ratio": 7.46,
+        "required": 4.5,
+        "pass": true,
+        "fontSize": "16px",
+        "fontWeight": 400,
+        "opacity": 0.72,
+        "text": "Termine l'obstacle 5 pour révéler ce fra"
+      }
+    ],
+    "#carnetHost .empty": [
+      {
+        "ratio": 6.05,
+        "required": 4.5,
+        "pass": true,
+        "fontSize": "14px",
+        "fontWeight": 400,
+        "opacity": 1,
+        "text": "0 fragment sur 5"
+      }
+    ],
+    "#carnetHost .fc-lock": [
+      {
+        "ratio": 7.46,
+        "required": 3,
+        "pass": true,
+        "fontSize": "28px",
+        "fontWeight": 400,
+        "opacity": 0.72,
+        "text": "🔒"
+      },
+      {
+        "ratio": 7.46,
+        "required": 3,
+        "pass": true,
+        "fontSize": "28px",
+        "fontWeight": 400,
+        "opacity": 0.72,
+        "text": "🔒"
+      },
+      {
+        "ratio": 7.46,
+        "required": 3,
+        "pass": true,
+        "fontSize": "28px",
+        "fontWeight": 400,
+        "opacity": 0.72,
+        "text": "🔒"
+      },
+      {
+        "ratio": 7.46,
+        "required": 3,
+        "pass": true,
+        "fontSize": "28px",
+        "fontWeight": 400,
+        "opacity": 0.72,
+        "text": "🔒"
+      },
+      {
+        "ratio": 7.46,
+        "required": 3,
+        "pass": true,
+        "fontSize": "28px",
+        "fontWeight": 400,
+        "opacity": 0.72,
+        "text": "🔒"
+      }
+    ]
+  },
+  "carnetScreenshot": "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\contrast-carnet-debloque.png",
+  "carnetUnlocked": {
+    "#carnetHost .fragment-card:not(.locked) .fc-kicker": [
+      {
+        "ratio": 5.22,
+        "required": 4.5,
+        "pass": true,
+        "fontSize": "11px",
+        "fontWeight": 800,
+        "opacity": 1,
+        "text": "Épisode 1 sur 5 · Le départ"
+      }
+    ],
+    "#carnetHost .fragment-card:not(.locked) .fc-phrase": [
+      {
+        "ratio": 18.59,
+        "required": 4.5,
+        "pass": true,
+        "fontSize": "16px",
+        "fontWeight": 400,
+        "opacity": 1,
+        "text": "« Ananzè partit. Ses huit pattes ne trem"
+      }
+    ],
+    "#carnetHost .empty": [
+      {
+        "ratio": 6.05,
+        "required": 4.5,
+        "pass": true,
+        "fontSize": "14px",
+        "fontWeight": 400,
+        "opacity": 1,
+        "text": "1 fragment sur 5"
+      }
+    ]
+  },
+  "carnetUnlockedScreenshot": "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\contrast-carnet-1fragment.png",
+  "errors": {
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": [],
+    "badResponses": []
+  }
+}

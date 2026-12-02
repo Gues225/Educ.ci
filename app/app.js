@@ -1,7 +1,7 @@
 ﻿/* Educ.ci — MVP app (offline-first, CP1 only) */
 const DATA = window.EDUC_DATA;
 const STORAGE_KEY = 'educ_state_v1';
-const APP_VERSION = '1.1.0';
+const APP_VERSION = '1.1.1';
 
 /* ---------- state ---------- */
 function defaultState(){
@@ -60,7 +60,7 @@ function saveState(s){
 }
 
 let state = loadState();
-let current = { obstacle:null, epreuve:null, index:0, results:[] };
+let current = { obstacle:null, epreuve:null, index:0, results:[], answered:false };
 
 // point d'entrée pour les tests automatisés (aucun effet sur l'interface)
 window.EDUC_DEBUG = {
@@ -74,6 +74,7 @@ window.EDUC_DEBUG = {
     current.epreuve = epId;
     current.index = idx;
     current.results = [];
+    current.answered = false;
     current.startedAt = Date.now();
     showView('exercise');
     renderExercise();
@@ -307,6 +308,7 @@ function startEpreuve(epId){
   current.epreuve = epId;
   current.index = 0;
   current.results = [];
+  current.answered = false;
   current.startedAt = Date.now();
   showView('exercise');
   $('backFromExercise').onclick = ()=> { openObstacle(current.obstacle); };
@@ -320,6 +322,7 @@ function renderExercise(){
   const ex = currentExercise();
   const host = $('exerciseHost');
   host.innerHTML = '';
+  current.answered = false; // un seul enregistrement par exercice
   const total = currentEpreuve().exercices.length;
   const prog = document.createElement('div');
   prog.className='progress';
@@ -418,6 +421,7 @@ function renderExercise(){
 }
 
 function handleChoice(btn, chosen, correct){
+  if(current.answered) return;
   const host = $('exerciseHost');
   const opts = host.querySelectorAll('.opt');
   opts.forEach(o=> o.disabled=true);
@@ -439,6 +443,7 @@ function handleChoice(btn, chosen, correct){
   }
 }
 function handleInput(val, correct){
+  if(current.answered) return;
   const fb = $('feedback');
   if(val.toLowerCase() === correct.toLowerCase()){
     fb.textContent='✓ Bravo !'; fb.className='feedback show ok';
@@ -450,12 +455,16 @@ function handleInput(val, correct){
   }
 }
 function handleTrace(ex){
+  if(current.answered) return;
   const fb = $('feedback');
   fb.textContent='✓ Bien tracé !'; fb.className='feedback show ok';
   recordResult(true); setTimeout(nextOrFinish,900);
 }
 function recordResult(ok){
+  if(current.answered) return false;
+  current.answered = true;
   current.results.push(ok);
+  return true;
 }
 
 function renderTrace(host, ex){
@@ -593,6 +602,7 @@ function renderPairing(host, ex){
   // plusieurs mots peuvent partager le même son : on dédoublonne la colonne droite
   const rightItems = [...new Set(pairs.map(p=>p.droite))].sort(()=>Math.random()-.5);
   const matched = new Set();
+  let mistakes = 0; // une erreur de liaison ne crée pas une question supplémentaire
   leftItems.forEach(l => {
     const b = document.createElement('button');
     b.className='pair-item'; b.textContent=l; b.dataset.side='L'; b.dataset.val=l;
@@ -619,12 +629,18 @@ function renderPairing(host, ex){
         if(lb){ lb.style.background='#E6F4EA'; lb.style.color='#1E6B3A'; lb.disabled = true; lb.style.opacity='.75'; }
         host._selectedLeft = null;
         if(matched.size===pairs.length){
-          const fb=$('feedback'); fb.textContent='✓ Toutes les paires trouvées !'; fb.className='feedback show ok';
-          recordResult(true); setTimeout(nextOrFinish,900);
+          const ok = mistakes === 0;
+          const fb=$('feedback');
+          fb.textContent = ok
+            ? '✓ Toutes les paires trouvées !'
+            : '✗ Paires trouvées, mais avec ' + mistakes + ' erreur(s). ' + (ex.indice || '');
+          fb.className = 'feedback show ' + (ok ? 'ok' : 'ko');
+          recordResult(ok);
+          setTimeout(nextOrFinish, ok ? 900 : 1600);
         }
       } else {
+        mistakes += 1;
         const fb=$('feedback'); fb.textContent='✗ '+(ex.indice||'Réessaie.'); fb.className='feedback show ko';
-        recordResult(false);
         host._selectedLeft = null;
       }
     });
@@ -645,13 +661,24 @@ function renderDrag(host, ex){
   drop.className='drop';
   drop.setAttribute('aria-live','polite');
   const chips = [];
+  let timer = null;
+  let recordedHere = false;
 
   const reset = () => {
+    // annuler l'avance déjà programmée et retirer le résultat enregistré
+    if(timer){ clearTimeout(timer); timer = null; }
+    if(recordedHere){ current.results.pop(); recordedHere = false; }
+    current.answered = false;
     chosen = [];
     drop.innerHTML = '';
     chips.forEach(c => { c.disabled = false; c.style.opacity = '1'; });
     const fb = $('feedback');
     if(fb){ fb.className = 'feedback'; fb.textContent = ''; }
+  };
+  const schedule = (ok) => {
+    recordedHere = recordResult(ok);
+    if(!recordedHere) return;
+    timer = setTimeout(()=>{ timer = null; nextOrFinish(); }, ok ? 900 : 1600);
   };
 
   items.forEach(it => {
@@ -670,10 +697,10 @@ function renderDrag(host, ex){
         const fb=$('feedback');
         if(joined===target){
           fb.textContent='✓ Bravo !'; fb.className='feedback show ok';
-          recordResult(true); setTimeout(nextOrFinish,900);
+          schedule(true);
         } else {
           fb.textContent='✗ '+(ex.indice||'La réponse était : '+ex.cible); fb.className='feedback show ko';
-          recordResult(false); setTimeout(nextOrFinish,1600);
+          schedule(false);
         }
       }
     });

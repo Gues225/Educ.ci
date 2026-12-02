@@ -1,0 +1,49 @@
+{
+  "auditedAt": "2026-12-02T15:44:34.403Z",
+  "scenario": {
+    "exercise": "1.5.3",
+    "target": "si",
+    "chosenOrder": [
+      "i",
+      "s"
+    ],
+    "feedback": "✗ D'abord la consonne /s/, puis la voyelle /i/.",
+    "before": {
+      "obstacle": 1,
+      "epreuve": "1.5",
+      "index": 2,
+      "results": [
+        false
+      ],
+      "startedAt": 1796226276537
+    },
+    "restartVisible": 1,
+    "justAfterRestart": {
+      "obstacle": 1,
+      "epreuve": "1.5",
+      "index": 2,
+      "results": [
+        false
+      ],
+      "startedAt": 1796226276537
+    },
+    "dropAfter": "",
+    "later": {
+      "obstacle": 1,
+      "epreuve": "1.5",
+      "index": 3,
+      "results": [
+        false
+      ],
+      "startedAt": 1796226276537
+    },
+    "advanced": true,
+    "screenshot": "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\drag-recommencer.png",
+    "errors": {
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "badResponses": []
+    }
+  }
+}

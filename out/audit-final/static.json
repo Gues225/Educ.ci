@@ -1,0 +1,112 @@
+{
+  "auditedAt": "2026-12-02T15:42:10.374Z",
+  "files": [
+    {
+      "file": "app/app.js",
+      "localBytes": 37990,
+      "prodBytes": 37990,
+      "localSha256": "EEFFE4D0B6C983606AF41E791AAA3EA726BE01093C419A418674EF6ED03F0DE2",
+      "prodSha256": "EEFFE4D0B6C983606AF41E791AAA3EA726BE01093C419A418674EF6ED03F0DE2",
+      "identical": true
+    },
+    {
+      "file": "app/style.css",
+      "localBytes": 10339,
+      "prodBytes": 10339,
+      "localSha256": "C7E3847DC4F28D7F61A5104D6EAD8CB602716E0062F43956B2CA8B2D8F0F2D2B",
+      "prodSha256": "C7E3847DC4F28D7F61A5104D6EAD8CB602716E0062F43956B2CA8B2D8F0F2D2B",
+      "identical": true
+    },
+    {
+      "file": "app/sw.js",
+      "localBytes": 2940,
+      "prodBytes": 2940,
+      "localSha256": "3AECE989157136D4539B552FDDD33642DDC717753BA7EA337476F77D7C7CCA6E",
+      "prodSha256": "3AECE989157136D4539B552FDDD33642DDC717753BA7EA337476F77D7C7CCA6E",
+      "identical": true
+    },
+    {
+      "file": "app/data.js",
+      "localBytes": 43368,
+      "prodBytes": 43368,
+      "localSha256": "D63157013365AFC805E353072A93B5CE928E5EA8BD0134D88A2FE7D6C6B04ACA",
+      "prodSha256": "D63157013365AFC805E353072A93B5CE928E5EA8BD0134D88A2FE7D6C6B04ACA",
+      "identical": true
+    },
+    {
+      "file": "app/audio-map.js",
+      "localBytes": 1501,
+      "prodBytes": 1501,
+      "localSha256": "034F81D8FC9F172E4989816E634470668A06BE442B8A5D7C0F8F9AC1AACC31C5",
+      "prodSha256": "034F81D8FC9F172E4989816E634470668A06BE442B8A5D7C0F8F9AC1AACC31C5",
+      "identical": true
+    },
+    {
+      "file": "app/index.html",
+      "localBytes": 3008,
+      "prodBytes": 3008,
+      "localSha256": "6069BD995812D6C2472F05B05796158ABC9B30614C90D413463056804BBFB969",
+      "prodSha256": "6069BD995812D6C2472F05B05796158ABC9B30614C90D413463056804BBFB969",
+      "identical": true
+    }
+  ],
+  "appVersion": "1.1.0",
+  "data": {
+    "obstacles": 5,
+    "epreuves": 25,
+    "exercises": 150,
+    "types": {
+      "qcm_audio": 38,
+      "qcm_texte": 45,
+      "appariement": 18,
+      "trace": 12,
+      "glisser_deposer": 16,
+      "saisie_courte": 13,
+      "comptage": 8
+    },
+    "epreuveIds": [
+      "1.1",
+      "1.2",
+      "1.3",
+      "1.4",
+      "1.5",
+      "2.1",
+      "2.2",
+      "2.3",
+      "2.4",
+      "2.5",
+      "3.1",
+      "3.2",
+      "3.3",
+      "3.4",
+      "3.5",
+      "4.1",
+      "4.2",
+      "4.3",
+      "4.4",
+      "4.5",
+      "5.1",
+      "5.2",
+      "5.3",
+      "5.4",
+      "5.5"
+    ]
+  },
+  "fragments": [],
+  "summary": {
+    "allIdentical": true,
+    "appVersion": "1.1.0",
+    "obstacles": 5,
+    "epreuves": 25,
+    "exercises": 150,
+    "types": {
+      "qcm_audio": 38,
+      "qcm_texte": 45,
+      "appariement": 18,
+      "trace": 12,
+      "glisser_deposer": 16,
+      "saisie_courte": 13,
+      "comptage": 8
+    }
+  }
+}

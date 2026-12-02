@@ -1,7 +1,8 @@
 ﻿/* Educ.ci — service worker (hors-ligne : app + audio + vidéos) */
 importScripts('./audio-map.js');
 
-const CORE_CACHE = 'educ-core-v5';
+// À INCRÉMENTER à chaque release touchant app/ : sinon les anciens assets restent servis.
+const CORE_CACHE = 'educ-core-v6';
 const MEDIA_CACHE = 'educ-media-v1';
 const CORE_ASSETS = [
   './', './index.html', './style.css', './app.js', './register-sw.js', './data.js', './audio-map.js',

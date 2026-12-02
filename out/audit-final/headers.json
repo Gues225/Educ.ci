@@ -1,0 +1,904 @@
+{
+  "auditedAt": "2026-12-02T15:28:58.981Z",
+  "url": "https://educci.vercel.app/app/index.html",
+  "checks": [
+    {
+      "name": "CSP présente sur /app/index.html",
+      "pass": true,
+      "detail": "default-src 'self'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'; form-action 'none'; img-src 'self' data:; media-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self'; manifest-src 'self'"
+    },
+    {
+      "name": "CSP default-src 'self'",
+      "pass": true,
+      "detail": "default-src 'self'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'; form-action 'none'; img-src 'self' data:; media-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self'; manifest-src 'self'"
+    },
+    {
+      "name": "CSP object-src 'none'",
+      "pass": true,
+      "detail": "default-src 'self'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'; form-action 'none'; img-src 'self' data:; media-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self'; manifest-src 'self'"
+    },
+    {
+      "name": "CSP frame-ancestors 'none'",
+      "pass": true,
+      "detail": "default-src 'self'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'; form-action 'none'; img-src 'self' data:; media-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self'; manifest-src 'self'"
+    },
+    {
+      "name": "CSP script-src 'self'",
+      "pass": true,
+      "detail": "default-src 'self'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'; form-action 'none'; img-src 'self' data:; media-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self'; manifest-src 'self'"
+    },
+    {
+      "name": "CSP présente sur /app/",
+      "pass": true,
+      "detail": "default-src 'self'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'; form-action 'none'; img-src 'self' data:; media-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self'; manifest-src 'self'"
+    },
+    {
+      "name": "X-Content-Type-Options: nosniff (index)",
+      "pass": true,
+      "detail": "nosniff"
+    },
+    {
+      "name": "Referrer-Policy (index)",
+      "pass": true,
+      "detail": "strict-origin-when-cross-origin"
+    },
+    {
+      "name": "Permissions-Policy (index)",
+      "pass": true,
+      "detail": "geolocation=(), microphone=(), camera=(), payment=()"
+    },
+    {
+      "name": "/app/sw.js -> 200",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "/app/sw.js no-cache",
+      "pass": true,
+      "detail": "no-cache, no-store, must-revalidate"
+    },
+    {
+      "name": "/app/sw.js no-store",
+      "pass": true,
+      "detail": "no-cache, no-store, must-revalidate"
+    },
+    {
+      "name": "/app/sw.js type javascript",
+      "pass": true,
+      "detail": "application/javascript; charset=utf-8"
+    },
+    {
+      "name": "/app/register-sw.js no-cache",
+      "pass": true,
+      "detail": "no-cache"
+    },
+    {
+      "name": "/app/audio/* immutable",
+      "pass": true,
+      "detail": "public, max-age=31536000, immutable"
+    },
+    {
+      "name": "/app/audio/* content-type audio/mpeg",
+      "pass": true,
+      "detail": "audio/mpeg"
+    },
+    {
+      "name": "/out/*.mp4 immutable",
+      "pass": true,
+      "detail": "public, max-age=31536000, immutable"
+    },
+    {
+      "name": "/out/*.mp4 content-type video/mp4",
+      "pass": true,
+      "detail": "video/mp4"
+    },
+    {
+      "name": "/out/posters/*.png 200 image/png",
+      "pass": true,
+      "detail": "200 image/png"
+    },
+    {
+      "name": "manifest 200",
+      "pass": true,
+      "detail": "200 application/manifest+json; charset=utf-8"
+    },
+    {
+      "name": "404 renvoie bien 404",
+      "pass": true,
+      "detail": 404
+    },
+    {
+      "name": "47 clips audio accessibles (47 inventoriés)",
+      "pass": true,
+      "detail": {
+        "count": 47,
+        "bad": []
+      }
+    },
+    {
+      "name": "6 vidéos MP4 accessibles",
+      "pass": true,
+      "detail": [
+        {
+          "file": "01-pitch.mp4",
+          "status": 200,
+          "type": "video/mp4",
+          "length": "5325736"
+        },
+        {
+          "file": "02-conte-ep01.mp4",
+          "status": 200,
+          "type": "video/mp4",
+          "length": "7951373"
+        },
+        {
+          "file": "02-conte-ep02.mp4",
+          "status": 200,
+          "type": "video/mp4",
+          "length": "7909598"
+        },
+        {
+          "file": "02-conte-ep03.mp4",
+          "status": 200,
+          "type": "video/mp4",
+          "length": "8662550"
+        },
+        {
+          "file": "02-conte-ep04.mp4",
+          "status": 200,
+          "type": "video/mp4",
+          "length": "8240657"
+        },
+        {
+          "file": "02-conte-ep05.mp4",
+          "status": 200,
+          "type": "video/mp4",
+          "length": "8714076"
+        }
+      ]
+    },
+    {
+      "name": "5 posters du conte accessibles",
+      "pass": true,
+      "detail": [
+        {
+          "file": "02-conte-ep01.png",
+          "status": 200,
+          "type": "image/png"
+        },
+        {
+          "file": "02-conte-ep02.png",
+          "status": 200,
+          "type": "image/png"
+        },
+        {
+          "file": "02-conte-ep03.png",
+          "status": 200,
+          "type": "image/png"
+        },
+        {
+          "file": "02-conte-ep04.png",
+          "status": 200,
+          "type": "image/png"
+        },
+        {
+          "file": "02-conte-ep05.png",
+          "status": 200,
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Assets cœur 200",
+      "pass": true,
+      "detail": [
+        {
+          "path": "/app/index.html",
+          "status": 200,
+          "type": "text/html; charset=utf-8"
+        },
+        {
+          "path": "/app/style.css",
+          "status": 200,
+          "type": "text/css; charset=utf-8"
+        },
+        {
+          "path": "/app/app.js",
+          "status": 200,
+          "type": "application/javascript; charset=utf-8"
+        },
+        {
+          "path": "/app/data.js",
+          "status": 200,
+          "type": "application/javascript; charset=utf-8"
+        },
+        {
+          "path": "/app/audio-map.js",
+          "status": 200,
+          "type": "application/javascript; charset=utf-8"
+        },
+        {
+          "path": "/app/manifest.webmanifest",
+          "status": 200,
+          "type": "application/manifest+json; charset=utf-8"
+        },
+        {
+          "path": "/app/icon-192.png",
+          "status": 200,
+          "type": "image/png"
+        },
+        {
+          "path": "/app/icon-512.png",
+          "status": 200,
+          "type": "image/png"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "total": 25,
+    "pass": 25,
+    "fail": 0,
+    "failed": []
+  },
+  "audio": {
+    "count": 47,
+    "bad": [],
+    "results": [
+      {
+        "path": "le-chat-dort-d85d13.mp3",
+        "status": 200,
+        "type": "audio/mpeg",
+        "cache": "public, max-age=31536000, immutable",
+        "length": "17179"
+      },
+      {
+        "path": "le-cheval-court-vite-dd45c1.mp3",
+        "status": 200,
+        "type": "audio/mpeg",
+        "cache": "public, max-age=31536000, immutable",
+        "length": "21149"
+      },
+      {
+        "path": "le-loup-court-edee5c.mp3",
+        "status": 200,
+        "type": "audio/mpeg",
+        "cache": "public, max-age=31536000, immutable",
+        "length": "18224"
+      },
+      {
+        "path": "maman-mange-une-pomme-ea3bde.mp3",
+        "status": 200,
+        "type": "audio/mpeg",
+        "cache": "public, max-age=31536000, immutable",
+        "length": "20523"
+      },
+      {
+        "path": "a-86f7e4.mp3",
+        "status": 200,
+        "type": "audio/mpeg",
+        "cache": "public, max-age=31536000, immutable",
+        "length": "9865"
+      },
+      {
+        "path": "agneau-4e3f0e.mp3",
+        "status": 200,
+        "type": "audio/mpeg",
+        "cache": "public, max-age=31536000, immutable",
+        "length": "12372"
+      },
+      {
+        "path": "ai-141a92.mp3",
+        "status": 200,
+        "type": "audio/mpeg",
+        "cache": "public, max-age=31536000, immutable",
+        "length": "9865"
+      },
+      {
+        "path": "al-2f9ee2.mp3",
+        "status": 200,
+        "type": "audio/mpeg",
+        "cache": "public, max-age=31536000, immutable",
+        "length": "11536"
+      },
+      {
+        "path": "am-96e815.mp3",
+        "status": 200,
+        "type": "audio/mpeg",
+        "cache": "public, max-age=31536000, immutable",
+        "length": "11536"
+      },
+      {
+        "path": "ami-519902.mp3",
+        "status": 200,
+        "type": "audio/mpeg",
+        "cache": "public, max-age=31536000, immutable",
+        "length": "11745"
+      },
+      {
+        "path": "an-de73ea.mp3",
+        "status": 200,
+        "type": "audio/mpeg",
+        "cache": "public, max-age=31536000, immutable",
+        "length": "11745"
+      },
+      {
+        "path": "ap-ac78b0.mp3",
+        "status": 200,
+        "type": "audio/mpeg",
+        "cache": "public, max-age=31536000, immutable",
+        "length": "11745"
+      },
+      {
+        "path": "ar-23d8e0.mp3",
+        "status": 200,
+        "type": "audio/mpeg",
+        "cache": "public, max-age=31536000, immutable",
+        "length": "11745"
+      },
+      {
+        "path": "at-27e90d.mp3",
+        "status": 200,
+        "type": "audio/mpeg",
+        "cache": "public, max-age=31536000, immutable",
+        "length": "11745"
+      },
+      {
+        "path": "banane-93ef5d.mp3",
+        "status": 200,
+        "type": "audio/mpeg",
+        "cache": "public, max-age=31536000, immutable",
+        "length": "13626"
+      },
+      {
+        "path": "ch-482bd6.mp3",
+        "status": 200,
+        "type": "audio/mpeg",
+        "cache": "public, max-age=31536000, immutable",
+        "length": "12163"
+      },
+      {
+        "path": "cha-55c681.mp3",
+        "status": 200,
+        "type": "audio/mpeg",
+        "cache": "public, max-age=31536000, immutable",
+        "length": "11745"
+      },
+      {
+        "path": "chat-7ecde3.mp3",
+        "status": 200,
+        "type": "audio/mpeg",
+        "cache": "public, max-age=31536000, immutable",
+        "length": "11745"
+      },
+      {
+        "path": "cheval-042ebe.mp3",
+        "status": 200,
+        "type": "audio/mpeg",
+        "cache": "public, max-age=31536000, immutable",
+        "length": "14044"
+      },
+      {
+        "path": "chien-bb58b6.mp3",
+        "status": 200,
+        "type": "audio/mpeg",
+        "cache": "public, max-age=31536000, immutable",
+        "length": "12372"
+      },
+      {
+        "path": "chocolat-14b104.mp3",
+        "status": 200,
+        "type": "audio/mpeg",
+        "cache": "public, max-age=31536000, immutable",
+        "length": "14253"
+      },
+      {
+        "path": "eu-608e01.mp3",
+        "status": 200,
+        "type": "audio/mpeg",
+        "cache": "public, max-age=31536000, immutable",
+        "length": "9865"
+      },
+      {
+        "path": "gn-d4f834.mp3",
+        "status": 200,
+        "type": "audio/mpeg",
+        "cache": "public, max-age=31536000, immutable",
+        "length": "13417"
+      },
+      {
+        "path": "gne-e88f76.mp3",
+        "status": 200,
+        "type": "audio/mpeg",
+        "cache": "public, max-age=31536000, immutable",
+        "length": "13417"
+      },
+      {
+        "path": "i-042dc4.mp3",
+        "status": 200,
+        "type": "audio/mpeg",
+        "cache": "public, max-age=31536000, immutable",
+        "length": "9865"
+      },
+      {
+        "path": "ici-084c40.mp3",
+        "status": 200,
+        "type": "audio/mpeg",
+        "cache": "public, max-age=31536000, immutable",
+        "length": "12790"
+      },
+      {
+        "path": "jardin-c00635.mp3",
+        "status": 200,
+        "type": "audio/mpeg",
+        "cache": "public, max-age=31536000, immutable",
+        "length": "13626"
+      },
+      {
+        "path": "jeu-74af53.mp3",
+        "status": 200,
+        "type": "audio/mpeg",
+        "cache": "public, max-age=31536000, immutable",
+        "length": "11745"
+      },
+      {
+        "path": "l-07c342.mp3",
+        "status": 200,
+        "type": "audio/mpeg",
+        "cache": "public, max-age=31536000, immutable",
+        "length": "11536"
+      },
+      {
+        "path": "loup-b460b9.mp3",
+        "status": 200,
+        "type": "audio/mpeg",
+        "cache": "public, max-age=31536000, immutable",
+        "length": "11536"
+      },
+      {
+        "path": "m-6b0d31.mp3",
+        "status": 200,
+        "type": "audio/mpeg",
+        "cache": "public, max-age=31536000, immutable",
+        "length": "11536"
+      },
+      {
+        "path": "ma-138224.mp3",
+        "status": 200,
+        "type": "audio/mpeg",
+        "cache": "public, max-age=31536000, immutable",
+        "length": "11536"
+      },
+      {
+        "path": "maison-996c8d.mp3",
+        "status": 200,
+        "type": "audio/mpeg",
+        "cache": "public, max-age=31536000, immutable",
+        "length": "12999"
+      },
+      {
+        "path": "maman-50d743.mp3",
+        "status": 200,
+        "type": "audio/mpeg",
+        "cache": "public, max-age=31536000, immutable",
+        "length": "12581"
+      },
+      {
+        "path": "mi-9c51ad.mp3",
+        "status": 200,
+        "type": "audio/mpeg",
+        "cache": "public, max-age=31536000, immutable",
+        "length": "11327"
+      },
+      {
+        "path": "oi-ef67e0.mp3",
+        "status": 200,
+        "type": "audio/mpeg",
+        "cache": "public, max-age=31536000, immutable",
+        "length": "11327"
+      },
+      {
+        "path": "oiseau-5ace7a.mp3",
+        "status": 200,
+        "type": "audio/mpeg",
+        "cache": "public, max-age=31536000, immutable",
+        "length": "12790"
+      },
+      {
+        "path": "on-db3d40.mp3",
+        "status": 200,
+        "type": "audio/mpeg",
+        "cache": "public, max-age=31536000, immutable",
+        "length": "9865"
+      },
+      {
+        "path": "ou-d5f10c.mp3",
+        "status": 200,
+        "type": "audio/mpeg",
+        "cache": "public, max-age=31536000, immutable",
+        "length": "9865"
+      },
+      {
+        "path": "p-516b97.mp3",
+        "status": 200,
+        "type": "audio/mpeg",
+        "cache": "public, max-age=31536000, immutable",
+        "length": "11118"
+      },
+      {
+        "path": "pa-379fc0.mp3",
+        "status": 200,
+        "type": "audio/mpeg",
+        "cache": "public, max-age=31536000, immutable",
+        "length": "12163"
+      },
+      {
+        "path": "papa-f722f2.mp3",
+        "status": 200,
+        "type": "audio/mpeg",
+        "cache": "public, max-age=31536000, immutable",
+        "length": "12790"
+      },
+      {
+        "path": "r-4dc7c9.mp3",
+        "status": 200,
+        "type": "audio/mpeg",
+        "cache": "public, max-age=31536000, immutable",
+        "length": "11745"
+      },
+      {
+        "path": "rond-2fc7ef.mp3",
+        "status": 200,
+        "type": "audio/mpeg",
+        "cache": "public, max-age=31536000, immutable",
+        "length": "11536"
+      },
+      {
+        "path": "tomate-13f200.mp3",
+        "status": 200,
+        "type": "audio/mpeg",
+        "cache": "public, max-age=31536000, immutable",
+        "length": "13626"
+      },
+      {
+        "path": "u-51e698.mp3",
+        "status": 200,
+        "type": "audio/mpeg",
+        "cache": "public, max-age=31536000, immutable",
+        "length": "9865"
+      },
+      {
+        "path": "e-bf15be.mp3",
+        "status": 200,
+        "type": "audio/mpeg",
+        "cache": "public, max-age=31536000, immutable",
+        "length": "9865"
+      }
+    ]
+  },
+  "videos": [
+    {
+      "file": "01-pitch.mp4",
+      "status": 200,
+      "type": "video/mp4",
+      "length": "5325736"
+    },
+    {
+      "file": "02-conte-ep01.mp4",
+      "status": 200,
+      "type": "video/mp4",
+      "length": "7951373"
+    },
+    {
+      "file": "02-conte-ep02.mp4",
+      "status": 200,
+      "type": "video/mp4",
+      "length": "7909598"
+    },
+    {
+      "file": "02-conte-ep03.mp4",
+      "status": 200,
+      "type": "video/mp4",
+      "length": "8662550"
+    },
+    {
+      "file": "02-conte-ep04.mp4",
+      "status": 200,
+      "type": "video/mp4",
+      "length": "8240657"
+    },
+    {
+      "file": "02-conte-ep05.mp4",
+      "status": 200,
+      "type": "video/mp4",
+      "length": "8714076"
+    }
+  ],
+  "posters": [
+    {
+      "file": "02-conte-ep01.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "file": "02-conte-ep02.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "file": "02-conte-ep03.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "file": "02-conte-ep04.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "file": "02-conte-ep05.png",
+      "status": 200,
+      "type": "image/png"
+    }
+  ],
+  "core": [
+    {
+      "path": "/app/index.html",
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "path": "/app/style.css",
+      "status": 200,
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "path": "/app/app.js",
+      "status": 200,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "path": "/app/data.js",
+      "status": 200,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "path": "/app/audio-map.js",
+      "status": 200,
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "path": "/app/manifest.webmanifest",
+      "status": 200,
+      "type": "application/manifest+json; charset=utf-8"
+    },
+    {
+      "path": "/app/icon-192.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "path": "/app/icon-512.png",
+      "status": 200,
+      "type": "image/png"
+    }
+  ],
+  "raw": {
+    "index": {
+      "status": 200,
+      "headers": {
+        "access-control-allow-origin": "*",
+        "age": "961",
+        "cache-control": "public, max-age=3600",
+        "connection": "close",
+        "content-disposition": "inline; filename=\"index.html\"",
+        "content-encoding": "br",
+        "content-security-policy": "default-src 'self'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'; form-action 'none'; img-src 'self' data:; media-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self'; manifest-src 'self'",
+        "content-type": "text/html; charset=utf-8",
+        "date": "Wed, 02 Dec 2026 15:28:21 GMT",
+        "etag": "W/\"d8eb4d3ced9d41917201624fd7881c68\"",
+        "last-modified": "Wed, 02 Dec 2026 15:12:19 GMT",
+        "permissions-policy": "geolocation=(), microphone=(), camera=(), payment=()",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "server": "Vercel",
+        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+        "x-content-type-options": "nosniff",
+        "x-vercel-cache": "HIT",
+        "x-vercel-id": "lhr1::lh75h-1796225301012-13a8e40d9662"
+      },
+      "url": "https://educci.vercel.app/app/index.html"
+    },
+    "appRoot": {
+      "status": 200,
+      "headers": {
+        "access-control-allow-origin": "*",
+        "age": "845",
+        "cache-control": "public, max-age=3600",
+        "connection": "close",
+        "content-disposition": "inline; filename=\"app\"",
+        "content-encoding": "br",
+        "content-security-policy": "default-src 'self'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'; form-action 'none'; img-src 'self' data:; media-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self'; manifest-src 'self'",
+        "content-type": "text/html; charset=utf-8",
+        "date": "Wed, 02 Dec 2026 15:28:21 GMT",
+        "etag": "W/\"d8eb4d3ced9d41917201624fd7881c68\"",
+        "last-modified": "Wed, 02 Dec 2026 15:14:16 GMT",
+        "permissions-policy": "geolocation=(), microphone=(), camera=(), payment=()",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "server": "Vercel",
+        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+        "x-content-type-options": "nosniff",
+        "x-vercel-cache": "HIT",
+        "x-vercel-id": "lhr1::lfwdw-1796225301404-ba1a8509f445"
+      },
+      "url": "https://educci.vercel.app/app/"
+    },
+    "sw": {
+      "status": 200,
+      "headers": {
+        "access-control-allow-origin": "*",
+        "age": "845",
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "connection": "close",
+        "content-disposition": "inline; filename=\"sw.js\"",
+        "content-encoding": "br",
+        "content-security-policy": "default-src 'self'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'; form-action 'none'; img-src 'self' data:; media-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self'; manifest-src 'self'",
+        "content-type": "application/javascript; charset=utf-8",
+        "date": "Wed, 02 Dec 2026 15:28:21 GMT",
+        "etag": "W/\"c4c41b44ed7f6475546d8322630fd19e\"",
+        "last-modified": "Wed, 02 Dec 2026 15:14:16 GMT",
+        "permissions-policy": "geolocation=(), microphone=(), camera=(), payment=()",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "server": "Vercel",
+        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+        "x-content-type-options": "nosniff",
+        "x-vercel-cache": "HIT",
+        "x-vercel-id": "lhr1::nnzln-1796225301771-9748b6a5f1fa"
+      },
+      "url": "https://educci.vercel.app/app/sw.js"
+    },
+    "registerSw": {
+      "status": 200,
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-origin": "*",
+        "age": "0",
+        "cache-control": "no-cache",
+        "connection": "close",
+        "content-disposition": "inline; filename=\"register-sw.js\"",
+        "content-length": "541",
+        "content-security-policy": "default-src 'self'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'; form-action 'none'; img-src 'self' data:; media-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self'; manifest-src 'self'",
+        "content-type": "application/javascript; charset=utf-8",
+        "date": "Wed, 02 Dec 2026 15:28:22 GMT",
+        "etag": "\"320bddfaa60eb7de010c686cfafe2bfc\"",
+        "last-modified": "Wed, 02 Dec 2026 15:28:22 GMT",
+        "permissions-policy": "geolocation=(), microphone=(), camera=(), payment=()",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "server": "Vercel",
+        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+        "x-content-type-options": "nosniff",
+        "x-vercel-cache": "MISS",
+        "x-vercel-id": "lhr1::wrbk4-1796225302119-d3ea8c929606"
+      },
+      "url": "https://educci.vercel.app/app/register-sw.js"
+    },
+    "audioSample": {
+      "status": 200,
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-origin": "*",
+        "age": "846",
+        "cache-control": "public, max-age=31536000, immutable",
+        "connection": "close",
+        "content-disposition": "inline; filename=\"a-86f7e4.mp3\"",
+        "content-length": "9865",
+        "content-security-policy": "default-src 'self'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'; form-action 'none'; img-src 'self' data:; media-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self'; manifest-src 'self'",
+        "content-type": "audio/mpeg",
+        "date": "Wed, 02 Dec 2026 15:28:22 GMT",
+        "etag": "\"94ca6470ff2b619bf4c9088a2138a14e\"",
+        "last-modified": "Wed, 02 Dec 2026 15:14:16 GMT",
+        "permissions-policy": "geolocation=(), microphone=(), camera=(), payment=()",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "server": "Vercel",
+        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+        "x-content-type-options": "nosniff",
+        "x-vercel-cache": "HIT",
+        "x-vercel-id": "lhr1::vt6ck-1796225302818-7ac3a613a6b6"
+      },
+      "url": "https://educci.vercel.app/app/audio/a-86f7e4.mp3"
+    },
+    "videoSample": {
+      "status": 200,
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-origin": "*",
+        "age": "845",
+        "cache-control": "public, max-age=31536000, immutable",
+        "connection": "close",
+        "content-disposition": "inline; filename=\"02-conte-ep01.mp4\"",
+        "content-length": "7951373",
+        "content-security-policy": "default-src 'self'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'; form-action 'none'; img-src 'self' data:; media-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self'; manifest-src 'self'",
+        "content-type": "video/mp4",
+        "date": "Wed, 02 Dec 2026 15:28:23 GMT",
+        "etag": "\"c5a2a7d469baeb7a6dc596439236bc75\"",
+        "last-modified": "Wed, 02 Dec 2026 15:14:17 GMT",
+        "permissions-policy": "geolocation=(), microphone=(), camera=(), payment=()",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "server": "Vercel",
+        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+        "x-content-type-options": "nosniff",
+        "x-vercel-cache": "HIT",
+        "x-vercel-id": "lhr1::nnzln-1796225303204-2c2f6ea160e2"
+      },
+      "url": "https://educci.vercel.app/out/02-conte-ep01.mp4"
+    },
+    "posterSample": {
+      "status": 200,
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-origin": "*",
+        "age": "0",
+        "cache-control": "public, max-age=31536000, immutable",
+        "connection": "close",
+        "content-disposition": "inline; filename=\"02-conte-ep01.png\"",
+        "content-length": "1340786",
+        "content-security-policy": "default-src 'self'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'; form-action 'none'; img-src 'self' data:; media-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self'; manifest-src 'self'",
+        "content-type": "image/png",
+        "date": "Wed, 02 Dec 2026 15:28:23 GMT",
+        "etag": "\"f54c9fc1eda34c498fb947ca636251cd\"",
+        "last-modified": "Wed, 02 Dec 2026 15:28:23 GMT",
+        "permissions-policy": "geolocation=(), microphone=(), camera=(), payment=()",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "server": "Vercel",
+        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+        "x-content-type-options": "nosniff",
+        "x-vercel-cache": "MISS",
+        "x-vercel-id": "lhr1::wrbk4-1796225303580-786bae5040a4"
+      },
+      "url": "https://educci.vercel.app/out/posters/02-conte-ep01.png"
+    },
+    "manifest": {
+      "status": 200,
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-origin": "*",
+        "age": "845",
+        "cache-control": "public, max-age=3600",
+        "connection": "close",
+        "content-disposition": "inline; filename=\"manifest.webmanifest\"",
+        "content-length": "734",
+        "content-security-policy": "default-src 'self'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'; form-action 'none'; img-src 'self' data:; media-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self'; manifest-src 'self'",
+        "content-type": "application/manifest+json; charset=utf-8",
+        "date": "Wed, 02 Dec 2026 15:28:24 GMT",
+        "etag": "\"2ddf07f7bdbb0272e73ff081d245f3bb\"",
+        "last-modified": "Wed, 02 Dec 2026 15:14:18 GMT",
+        "permissions-policy": "geolocation=(), microphone=(), camera=(), payment=()",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "server": "Vercel",
+        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+        "x-content-type-options": "nosniff",
+        "x-vercel-cache": "HIT",
+        "x-vercel-id": "lhr1::6drps-1796225304273-fb320e6d4df5"
+      },
+      "url": "https://educci.vercel.app/app/manifest.webmanifest"
+    },
+    "missing": {
+      "status": 404,
+      "headers": {
+        "cache-control": "public, max-age=0, must-revalidate",
+        "connection": "close",
+        "content-length": "79",
+        "content-security-policy": "default-src 'self'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'; form-action 'none'; img-src 'self' data:; media-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self'; manifest-src 'self'",
+        "content-type": "text/plain; charset=utf-8",
+        "date": "Wed, 02 Dec 2026 15:28:24 GMT",
+        "permissions-policy": "geolocation=(), microphone=(), camera=(), payment=()",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "server": "Vercel",
+        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+        "x-content-type-options": "nosniff",
+        "x-vercel-error": "NOT_FOUND",
+        "x-vercel-id": "lhr1::m976z-1796225304673-cb28364f13e9"
+      },
+      "url": "https://educci.vercel.app/fichier-inexistant-audit-1796225303491.js"
+    }
+  }
+}

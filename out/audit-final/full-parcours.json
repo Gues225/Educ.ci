@@ -1,0 +1,738 @@
+{
+  "auditedAt": "2026-12-02T15:38:38.093Z",
+  "epreuves": [
+    {
+      "id": "1.1",
+      "outcomes": 6,
+      "title": "Épreuve réussie !",
+      "rewardText": "Épreuve réussie ! | Reconnaître les voyelles | ★★★ | 100 % de réussite — encore 4 épreuve(s) avant l'épisode. | Continuer",
+      "stars": 3,
+      "done": true,
+      "attempts": 1,
+      "lastScore": 100,
+      "durationSec": 6
+    },
+    {
+      "id": "1.2",
+      "outcomes": 6,
+      "title": "Épreuve réussie !",
+      "rewardText": "Épreuve réussie ! | Reconnaître les consonnes m, p, t, s | ★★★ | 100 % de réussite — encore 3 épreuve(s) avant l'épisode. | Continuer",
+      "stars": 3,
+      "done": true,
+      "attempts": 1,
+      "lastScore": 100,
+      "durationSec": 6
+    },
+    {
+      "id": "1.3",
+      "outcomes": 6,
+      "title": "Épreuve réussie !",
+      "rewardText": "Épreuve réussie ! | Former des syllabes | ★★★ | 100 % de réussite — encore 2 épreuve(s) avant l'épisode. | Continuer",
+      "stars": 3,
+      "done": true,
+      "attempts": 1,
+      "lastScore": 100,
+      "durationSec": 6
+    },
+    {
+      "id": "1.4",
+      "outcomes": 6,
+      "title": "Épreuve réussie !",
+      "rewardText": "Épreuve réussie ! | Lire des mots simples | ★★★ | 100 % de réussite — encore 1 épreuve(s) avant l'épisode. | Continuer",
+      "stars": 3,
+      "done": true,
+      "attempts": 1,
+      "lastScore": 100,
+      "durationSec": 6
+    },
+    {
+      "id": "1.5",
+      "outcomes": 6,
+      "title": "Obstacle franchi !",
+      "rewardText": "Obstacle franchi ! | Épisode 1 débloqué | Conte débloqué · épisode 1 sur 5 | « Ananzè partit. Ses huit pattes ne tremblaient pas. » | Voir mon carnet | Retour à la carte",
+      "stars": 3,
+      "done": true,
+      "attempts": 1,
+      "lastScore": 100,
+      "durationSec": 6
+    },
+    {
+      "id": "2.1",
+      "outcomes": 6,
+      "title": "Épreuve réussie !",
+      "rewardText": "Épreuve réussie ! | Reconnaître ou, on, an | ★★★ | 100 % de réussite — encore 4 épreuve(s) avant l'épisode. | Continuer",
+      "stars": 3,
+      "done": true,
+      "attempts": 1,
+      "lastScore": 100,
+      "durationSec": 6
+    },
+    {
+      "id": "2.2",
+      "outcomes": 6,
+      "title": "Épreuve réussie !",
+      "rewardText": "Épreuve réussie ! | Reconnaître oi, ai, eu | ★★★ | 100 % de réussite — encore 3 épreuve(s) avant l'épisode. | Continuer",
+      "stars": 3,
+      "done": true,
+      "attempts": 1,
+      "lastScore": 100,
+      "durationSec": 6
+    },
+    {
+      "id": "2.3",
+      "outcomes": 6,
+      "title": "Épreuve réussie !",
+      "rewardText": "Épreuve réussie ! | Reconnaître l, r, n, f | ★★★ | 100 % de réussite — encore 2 épreuve(s) avant l'épisode. | Continuer",
+      "stars": 3,
+      "done": true,
+      "attempts": 1,
+      "lastScore": 100,
+      "durationSec": 6
+    },
+    {
+      "id": "2.4",
+      "outcomes": 6,
+      "title": "Épreuve réussie !",
+      "rewardText": "Épreuve réussie ! | Lire des mots avec voyelles composées | ★★★ | 100 % de réussite — encore 1 épreuve(s) avant l'épisode. | Continuer",
+      "stars": 3,
+      "done": true,
+      "attempts": 1,
+      "lastScore": 100,
+      "durationSec": 6
+    },
+    {
+      "id": "2.5",
+      "outcomes": 6,
+      "title": "Obstacle franchi !",
+      "rewardText": "Obstacle franchi ! | Épisode 2 débloqué | Conte débloqué · épisode 2 sur 5 | « Ananzè tissa un fil d'argent et marcha sur l'eau. » | Voir mon carnet | Retour à la carte",
+      "stars": 3,
+      "done": true,
+      "attempts": 1,
+      "lastScore": 100,
+      "durationSec": 6
+    },
+    {
+      "id": "3.1",
+      "outcomes": 6,
+      "title": "Épreuve réussie !",
+      "rewardText": "Épreuve réussie ! | Reconnaître am, ap, at | ★★★ | 100 % de réussite — encore 4 épreuve(s) avant l'épisode. | Continuer",
+      "stars": 3,
+      "done": true,
+      "attempts": 1,
+      "lastScore": 100,
+      "durationSec": 6
+    },
+    {
+      "id": "3.2",
+      "outcomes": 6,
+      "title": "Épreuve réussie !",
+      "rewardText": "Épreuve réussie ! | Reconnaître an, al, ar | ★★★ | 100 % de réussite — encore 3 épreuve(s) avant l'épisode. | Continuer",
+      "stars": 3,
+      "done": true,
+      "attempts": 1,
+      "lastScore": 100,
+      "durationSec": 6
+    },
+    {
+      "id": "3.3",
+      "outcomes": 6,
+      "title": "Épreuve réussie !",
+      "rewardText": "Épreuve réussie ! | Lire des mots de 3 syllabes | ★★★ | 100 % de réussite — encore 2 épreuve(s) avant l'épisode. | Continuer",
+      "stars": 3,
+      "done": true,
+      "attempts": 1,
+      "lastScore": 100,
+      "durationSec": 6
+    },
+    {
+      "id": "3.4",
+      "outcomes": 6,
+      "title": "Épreuve réussie !",
+      "rewardText": "Épreuve réussie ! | Lire des phrases courtes | ★★★ | 100 % de réussite — encore 1 épreuve(s) avant l'épisode. | Continuer",
+      "stars": 3,
+      "done": true,
+      "attempts": 1,
+      "lastScore": 100,
+      "durationSec": 6
+    },
+    {
+      "id": "3.5",
+      "outcomes": 6,
+      "title": "Obstacle franchi !",
+      "rewardText": "Obstacle franchi ! | Épisode 3 débloqué | Conte débloqué · épisode 3 sur 5 | « Le génie sourit : « Tu es différente des autres. » » | Voir mon carnet | Retour à la carte",
+      "stars": 3,
+      "done": true,
+      "attempts": 1,
+      "lastScore": 100,
+      "durationSec": 6
+    },
+    {
+      "id": "4.1",
+      "outcomes": 6,
+      "title": "Épreuve réussie !",
+      "rewardText": "Épreuve réussie ! | Reconnaître le digramme ch | ★★★ | 100 % de réussite — encore 4 épreuve(s) avant l'épisode. | Continuer",
+      "stars": 3,
+      "done": true,
+      "attempts": 1,
+      "lastScore": 100,
+      "durationSec": 6
+    },
+    {
+      "id": "4.2",
+      "outcomes": 6,
+      "title": "Épreuve réussie !",
+      "rewardText": "Épreuve réussie ! | Reconnaître le digramme gn | ★★★ | 100 % de réussite — encore 3 épreuve(s) avant l'épisode. | Continuer",
+      "stars": 3,
+      "done": true,
+      "attempts": 1,
+      "lastScore": 100,
+      "durationSec": 6
+    },
+    {
+      "id": "4.3",
+      "outcomes": 6,
+      "title": "Épreuve réussie !",
+      "rewardText": "Épreuve réussie ! | Lire des mots avec digrammes | ★★★ | 100 % de réussite — encore 2 épreuve(s) avant l'épisode. | Continuer",
+      "stars": 3,
+      "done": true,
+      "attempts": 1,
+      "lastScore": 100,
+      "durationSec": 6
+    },
+    {
+      "id": "4.4",
+      "outcomes": 6,
+      "title": "Épreuve réussie !",
+      "rewardText": "Épreuve réussie ! | Lire des phrases avec digrammes | ★★★ | 100 % de réussite — encore 1 épreuve(s) avant l'épisode. | Continuer",
+      "stars": 3,
+      "done": true,
+      "attempts": 1,
+      "lastScore": 100,
+      "durationSec": 6
+    },
+    {
+      "id": "4.5",
+      "outcomes": 6,
+      "title": "Obstacle franchi !",
+      "rewardText": "Obstacle franchi ! | Épisode 4 débloqué | Conte débloqué · épisode 4 sur 5 | « Le serpent se réveilla. Trop tard. » | Voir mon carnet | Retour à la carte",
+      "stars": 3,
+      "done": true,
+      "attempts": 1,
+      "lastScore": 100,
+      "durationSec": 6
+    },
+    {
+      "id": "5.1",
+      "outcomes": 6,
+      "title": "Épreuve réussie !",
+      "rewardText": "Épreuve réussie ! | Révision : voyelles et consonnes | ★★★ | 100 % de réussite — encore 4 épreuve(s) avant l'épisode. | Continuer",
+      "stars": 3,
+      "done": true,
+      "attempts": 1,
+      "lastScore": 100,
+      "durationSec": 6
+    },
+    {
+      "id": "5.2",
+      "outcomes": 6,
+      "title": "Épreuve réussie !",
+      "rewardText": "Épreuve réussie ! | Révision : syllabes | ★★★ | 100 % de réussite — encore 3 épreuve(s) avant l'épisode. | Continuer",
+      "stars": 3,
+      "done": true,
+      "attempts": 1,
+      "lastScore": 100,
+      "durationSec": 6
+    },
+    {
+      "id": "5.3",
+      "outcomes": 6,
+      "title": "Épreuve réussie !",
+      "rewardText": "Épreuve réussie ! | Révision : mots | ★★★ | 100 % de réussite — encore 2 épreuve(s) avant l'épisode. | Continuer",
+      "stars": 3,
+      "done": true,
+      "attempts": 1,
+      "lastScore": 100,
+      "durationSec": 6
+    },
+    {
+      "id": "5.4",
+      "outcomes": 6,
+      "title": "Épreuve réussie !",
+      "rewardText": "Épreuve réussie ! | Lire des phrases | ★★★ | 100 % de réussite — encore 1 épreuve(s) avant l'épisode. | Continuer",
+      "stars": 3,
+      "done": true,
+      "attempts": 1,
+      "lastScore": 100,
+      "durationSec": 6
+    },
+    {
+      "id": "5.5",
+      "outcomes": 6,
+      "title": "Obstacle franchi !",
+      "rewardText": "Obstacle franchi ! | Épisode 5 débloqué | Conte débloqué · épisode 5 sur 5 | « Ananzè sourit. Elle n'avait plus faim. » | Voir mon carnet | Retour à la carte",
+      "stars": 3,
+      "done": true,
+      "attempts": 1,
+      "lastScore": 100,
+      "durationSec": 6
+    }
+  ],
+  "obstacles": [
+    {
+      "obstacle": 1,
+      "done": true,
+      "nextUnlocked": true,
+      "reward": {
+        "obstacle": 1,
+        "videoBefore": {
+          "src": "../out/02-conte-ep01.mp4",
+          "duration": 30,
+          "readyState": 4,
+          "paused": false,
+          "currentTime": 0.085,
+          "error": null,
+          "controls": true,
+          "playsInline": true,
+          "width": 1920,
+          "height": 1080
+        },
+        "videoAfter": {
+          "currentTime": 1.549,
+          "paused": false,
+          "readyState": 4,
+          "error": null
+        },
+        "fragment": {
+          "text": "« Ananzè partit. Ses huit pattes ne tremblaient pas. »",
+          "img": {
+            "src": "../out/posters/02-conte-ep01.png",
+            "complete": true,
+            "naturalWidth": 1920,
+            "naturalHeight": 1080
+          }
+        },
+        "screenshot": "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\parcours-obstacle-1.png"
+      }
+    },
+    {
+      "obstacle": 2,
+      "done": true,
+      "nextUnlocked": true,
+      "reward": {
+        "obstacle": 2,
+        "videoBefore": {
+          "src": "../out/02-conte-ep02.mp4",
+          "duration": 30,
+          "readyState": 4,
+          "paused": false,
+          "currentTime": 0.0217,
+          "error": null,
+          "controls": true,
+          "playsInline": true,
+          "width": 1920,
+          "height": 1080
+        },
+        "videoAfter": {
+          "currentTime": 1.5648,
+          "paused": false,
+          "readyState": 4,
+          "error": null
+        },
+        "fragment": {
+          "text": "« Ananzè tissa un fil d'argent et marcha sur l'eau. »",
+          "img": {
+            "src": "../out/posters/02-conte-ep02.png",
+            "complete": true,
+            "naturalWidth": 1920,
+            "naturalHeight": 1080
+          }
+        },
+        "screenshot": "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\parcours-obstacle-2.png"
+      }
+    },
+    {
+      "obstacle": 3,
+      "done": true,
+      "nextUnlocked": true,
+      "reward": {
+        "obstacle": 3,
+        "videoBefore": {
+          "src": "../out/02-conte-ep03.mp4",
+          "duration": 30,
+          "readyState": 4,
+          "paused": false,
+          "currentTime": 0.0129,
+          "error": null,
+          "controls": true,
+          "playsInline": true,
+          "width": 1920,
+          "height": 1080
+        },
+        "videoAfter": {
+          "currentTime": 1.5255,
+          "paused": false,
+          "readyState": 4,
+          "error": null
+        },
+        "fragment": {
+          "text": "« Le génie sourit : « Tu es différente des autres. » »",
+          "img": {
+            "src": "../out/posters/02-conte-ep03.png",
+            "complete": true,
+            "naturalWidth": 1920,
+            "naturalHeight": 1080
+          }
+        },
+        "screenshot": "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\parcours-obstacle-3.png"
+      }
+    },
+    {
+      "obstacle": 4,
+      "done": true,
+      "nextUnlocked": true,
+      "reward": {
+        "obstacle": 4,
+        "videoBefore": {
+          "src": "../out/02-conte-ep04.mp4",
+          "duration": 30,
+          "readyState": 4,
+          "paused": false,
+          "currentTime": 0.0145,
+          "error": null,
+          "controls": true,
+          "playsInline": true,
+          "width": 1920,
+          "height": 1080
+        },
+        "videoAfter": {
+          "currentTime": 1.5216,
+          "paused": false,
+          "readyState": 4,
+          "error": null
+        },
+        "fragment": {
+          "text": "« Le serpent se réveilla. Trop tard. »",
+          "img": {
+            "src": "../out/posters/02-conte-ep04.png",
+            "complete": false,
+            "naturalWidth": 1920,
+            "naturalHeight": 1080
+          }
+        },
+        "screenshot": "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\parcours-obstacle-4.png"
+      }
+    },
+    {
+      "obstacle": 5,
+      "done": true,
+      "nextUnlocked": null,
+      "reward": {
+        "obstacle": 5,
+        "videoBefore": {
+          "src": "../out/02-conte-ep05.mp4",
+          "duration": 30,
+          "readyState": 4,
+          "paused": false,
+          "currentTime": 0.0108,
+          "error": null,
+          "controls": true,
+          "playsInline": true,
+          "width": 1920,
+          "height": 1080
+        },
+        "videoAfter": {
+          "currentTime": 1.5237,
+          "paused": false,
+          "readyState": 4,
+          "error": null
+        },
+        "fragment": {
+          "text": "« Ananzè sourit. Elle n'avait plus faim. »",
+          "img": {
+            "src": "../out/posters/02-conte-ep05.png",
+            "complete": true,
+            "naturalWidth": 1920,
+            "naturalHeight": 1080
+          }
+        },
+        "screenshot": "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\parcours-obstacle-5.png"
+      }
+    }
+  ],
+  "videos": [
+    {
+      "obstacle": 1,
+      "src": "../out/02-conte-ep01.mp4",
+      "duration": 30,
+      "readyState": 4,
+      "paused": false,
+      "currentTime": 0.085,
+      "error": null,
+      "controls": true,
+      "playsInline": true,
+      "width": 1920,
+      "height": 1080,
+      "playedTo": 1.549,
+      "pausedAfter": false
+    },
+    {
+      "obstacle": 2,
+      "src": "../out/02-conte-ep02.mp4",
+      "duration": 30,
+      "readyState": 4,
+      "paused": false,
+      "currentTime": 0.0217,
+      "error": null,
+      "controls": true,
+      "playsInline": true,
+      "width": 1920,
+      "height": 1080,
+      "playedTo": 1.5648,
+      "pausedAfter": false
+    },
+    {
+      "obstacle": 3,
+      "src": "../out/02-conte-ep03.mp4",
+      "duration": 30,
+      "readyState": 4,
+      "paused": false,
+      "currentTime": 0.0129,
+      "error": null,
+      "controls": true,
+      "playsInline": true,
+      "width": 1920,
+      "height": 1080,
+      "playedTo": 1.5255,
+      "pausedAfter": false
+    },
+    {
+      "obstacle": 4,
+      "src": "../out/02-conte-ep04.mp4",
+      "duration": 30,
+      "readyState": 4,
+      "paused": false,
+      "currentTime": 0.0145,
+      "error": null,
+      "controls": true,
+      "playsInline": true,
+      "width": 1920,
+      "height": 1080,
+      "playedTo": 1.5216,
+      "pausedAfter": false
+    },
+    {
+      "obstacle": 5,
+      "src": "../out/02-conte-ep05.mp4",
+      "duration": 30,
+      "readyState": 4,
+      "paused": false,
+      "currentTime": 0.0108,
+      "error": null,
+      "controls": true,
+      "playsInline": true,
+      "width": 1920,
+      "height": 1080,
+      "playedTo": 1.5237,
+      "pausedAfter": false
+    }
+  ],
+  "fragments": [
+    {
+      "obstacle": 1,
+      "text": "« Ananzè partit. Ses huit pattes ne tremblaient pas. »",
+      "img": {
+        "src": "../out/posters/02-conte-ep01.png",
+        "complete": true,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080
+      }
+    },
+    {
+      "obstacle": 2,
+      "text": "« Ananzè tissa un fil d'argent et marcha sur l'eau. »",
+      "img": {
+        "src": "../out/posters/02-conte-ep02.png",
+        "complete": true,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080
+      }
+    },
+    {
+      "obstacle": 3,
+      "text": "« Le génie sourit : « Tu es différente des autres. » »",
+      "img": {
+        "src": "../out/posters/02-conte-ep03.png",
+        "complete": true,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080
+      }
+    },
+    {
+      "obstacle": 4,
+      "text": "« Le serpent se réveilla. Trop tard. »",
+      "img": {
+        "src": "../out/posters/02-conte-ep04.png",
+        "complete": false,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080
+      }
+    },
+    {
+      "obstacle": 5,
+      "text": "« Ananzè sourit. Elle n'avait plus faim. »",
+      "img": {
+        "src": "../out/posters/02-conte-ep05.png",
+        "complete": true,
+        "naturalWidth": 1920,
+        "naturalHeight": 1080
+      }
+    }
+  ],
+  "errors": {},
+  "summary": {
+    "elapsedSec": 158,
+    "epreuvesJouees": 25,
+    "epreuvesParfaites": 25,
+    "epreuvesAnormales": [],
+    "totalStars": 75,
+    "topStars": "★ 75",
+    "obstaclesDone": 5,
+    "videos": [
+      {
+        "obstacle": 1,
+        "src": "../out/02-conte-ep01.mp4",
+        "duration": 30,
+        "playedTo": 1.549,
+        "error": null
+      },
+      {
+        "obstacle": 2,
+        "src": "../out/02-conte-ep02.mp4",
+        "duration": 30,
+        "playedTo": 1.5648,
+        "error": null
+      },
+      {
+        "obstacle": 3,
+        "src": "../out/02-conte-ep03.mp4",
+        "duration": 30,
+        "playedTo": 1.5255,
+        "error": null
+      },
+      {
+        "obstacle": 4,
+        "src": "../out/02-conte-ep04.mp4",
+        "duration": 30,
+        "playedTo": 1.5216,
+        "error": null
+      },
+      {
+        "obstacle": 5,
+        "src": "../out/02-conte-ep05.mp4",
+        "duration": 30,
+        "playedTo": 1.5237,
+        "error": null
+      }
+    ],
+    "fragments": [
+      {
+        "obstacle": 1,
+        "img": "../out/posters/02-conte-ep01.png",
+        "naturalWidth": 1920,
+        "text": "« Ananzè partit. Ses huit pattes ne tremblaient pas. »"
+      },
+      {
+        "obstacle": 2,
+        "img": "../out/posters/02-conte-ep02.png",
+        "naturalWidth": 1920,
+        "text": "« Ananzè tissa un fil d'argent et marcha sur l'eau. »"
+      },
+      {
+        "obstacle": 3,
+        "img": "../out/posters/02-conte-ep03.png",
+        "naturalWidth": 1920,
+        "text": "« Le génie sourit : « Tu es différente des autres. » »"
+      },
+      {
+        "obstacle": 4,
+        "img": "../out/posters/02-conte-ep04.png",
+        "naturalWidth": 1920,
+        "text": "« Le serpent se réveilla. Trop tard. »"
+      },
+      {
+        "obstacle": 5,
+        "img": "../out/posters/02-conte-ep05.png",
+        "naturalWidth": 1920,
+        "text": "« Ananzè sourit. Elle n'avait plus faim. »"
+      }
+    ],
+    "parentText": "Obstacle 1 — Les premières syllabes | Épreuves terminées | 5/5 | Étoiles | 15 / 15 | Obstacle franchi | Oui | Épisode débloqué | Oui | Obstacle 2 — Les voyelles composées | Épreuves terminées | 5/5 | Étoiles | 15 / 15 | Obstacle franchi | Oui | Épisode débloqué | Oui | Obstacle 3 — Les syllabes inverses | Épreuves terminées | 5/5 | Étoiles | 15 / 15 | Obstacle franchi | Oui | Épisode débloqué | Oui | Obstacle 4 — Les digrammes | Épreuves terminées | 5/5 | Étoiles | 15 / 15 | Obstacle franchi | Oui | Épisode débloqué | Oui | Obstacle 5 — Synthèse du CP1 | Épreuves terminées | 5/5 | Étoiles | 15 / 15 | Obstacle franchi | Oui | Épisode débloqué | Oui | Total | Étoiles totales | 75 | Obstacles franchis | 5/5 | Épreuves jouées | 25 | Temps de jeu cumulé | 3 min | Sessions ouvertes | 1 | Exporter les données (JSON) | Réinitialiser la progression (test) | Educ.ci 1.1.0 · données stockées uniquement sur cet appareil",
+    "carnetText": "ÉPISODE 1 SUR 5 · LE DÉPART | « Ananzè partit. Ses huit pattes ne tremblaient pas. » | ÉPISODE 2 SUR 5 · LA RIVIÈRE | « Ananzè tissa un fil d'argent et marcha sur l'eau. » | ÉPISODE 3 SUR 5 · LE GÉNIE | « Le génie sourit : « Tu es différente des autres. » » | ÉPISODE 4 SUR 5 · LE SERPENT | « Le serpent se réveilla. Trop tard. » | ÉPISODE 5 SUR 5 · LE TAMBOUR | « Ananzè sourit. Elle n'avait plus faim. » | 5 fragments sur 5",
+    "reload": {
+      "topStars": "★ 75",
+      "stars": 75,
+      "obstaclesDone": 5
+    },
+    "swInfo": {
+      "hasRegistration": true,
+      "scope": "https://educci.vercel.app/app/",
+      "controller": true,
+      "keys": [
+        "educ-core-v5",
+        "educ-media-v1"
+      ],
+      "counts": {
+        "educ-core-v5": 62,
+        "educ-media-v1": 6
+      },
+      "hasAudio": 47,
+      "hasVideos": 6,
+      "videoEntries": [
+        "/out/01-pitch.mp4",
+        "/out/02-conte-ep01.mp4",
+        "/out/02-conte-ep04.mp4",
+        "/out/02-conte-ep02.mp4",
+        "/out/02-conte-ep05.mp4",
+        "/out/02-conte-ep03.mp4"
+      ]
+    },
+    "offline": {
+      "reloadOk": true,
+      "stars": "★ 75",
+      "total": 75,
+      "index": 0,
+      "audioStatus": {
+        "status": 200,
+        "type": "audio/mpeg",
+        "size": 9865
+      },
+      "videoStatus": {
+        "status": 200,
+        "type": "video/mp4",
+        "size": 7951373
+      },
+      "afterAnswer": {
+        "index": 1,
+        "results": 1
+      },
+      "screenshot": "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\offline-carte-75.png",
+      "errors": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "failedRequests": [],
+        "badResponses": []
+      }
+    },
+    "screenshots": [
+      "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\parcours-parent-75.png",
+      "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\parcours-carnet-75.png",
+      "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\parcours-reload-75.png"
+    ],
+    "errors": {
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "badResponses": []
+    }
+  }
+}

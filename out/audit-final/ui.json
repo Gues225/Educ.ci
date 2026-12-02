@@ -1,0 +1,2540 @@
+{
+  "auditedAt": "2026-12-02T15:33:49.699Z",
+  "url": "https://educci.vercel.app/app/index.html",
+  "viewports": {
+    "320": {
+      "viewport": {
+        "w": 320,
+        "h": 568,
+        "mobile": true
+      },
+      "screens": {
+        "map": {
+          "overflow": {
+            "innerWidth": 320,
+            "docScrollWidth": 320,
+            "bodyScrollWidth": 320,
+            "activeView": "viewMap",
+            "activeViewScrollWidth": 320,
+            "offenders": []
+          },
+          "targets": {
+            ".back": [],
+            ".epreuve button": [],
+            ".pair-item": [],
+            ".chip": [],
+            ".opt": [],
+            ".audio-btn": [],
+            ".trace-canvas": [],
+            ".submit": [],
+            ".ghost-btn": []
+          },
+          "contrasts": {
+            ".topbar .stars": {
+              "ratio": 4.53,
+              "required": 4.5,
+              "pass": true,
+              "color": "rgb(190, 67, 38)",
+              "background": "rgb(246, 238, 224)",
+              "fontSize": "14px",
+              "fontWeight": 700,
+              "opacity": 1,
+              "large": false
+            },
+            ".village:not(.locked) .sub": {
+              "ratio": 6.44,
+              "required": 4.5,
+              "pass": true,
+              "color": "rgba(23, 18, 15, 0.68)",
+              "background": "rgb(255, 255, 255)",
+              "fontSize": "12px",
+              "fontWeight": 400,
+              "opacity": 1,
+              "large": false
+            },
+            ".village:not(.locked) .badge": {
+              "ratio": 9.47,
+              "required": 4.5,
+              "pass": true,
+              "color": "rgb(23, 18, 15)",
+              "background": "rgb(227, 178, 60)",
+              "fontSize": "12px",
+              "fontWeight": 700,
+              "opacity": 1,
+              "large": false
+            },
+            ".village.locked .sub": {
+              "ratio": 2.01,
+              "required": 4.5,
+              "pass": false,
+              "color": "rgba(23, 18, 15, 0.68)",
+              "background": "rgb(255, 255, 255)",
+              "fontSize": "12px",
+              "fontWeight": 400,
+              "opacity": 0.45,
+              "large": false
+            },
+            ".village.locked .name": {
+              "ratio": 3.01,
+              "required": 4.5,
+              "pass": false,
+              "color": "rgb(23, 18, 15)",
+              "background": "rgb(255, 255, 255)",
+              "fontSize": "16px",
+              "fontWeight": 700,
+              "opacity": 0.45,
+              "large": false
+            }
+          },
+          "structure": {
+            "villages": 9,
+            "playableCount": 1,
+            "role": "button",
+            "tabIndex": 0,
+            "ariaLabel": "CP1 — Les premières syllabes. 0 étoiles. Ouvrir le sentier.",
+            "badge": "0★"
+          }
+        },
+        "obstacle": {
+          "overflow": {
+            "innerWidth": 320,
+            "docScrollWidth": 320,
+            "bodyScrollWidth": 320,
+            "activeView": "viewObstacle",
+            "activeViewScrollWidth": 320,
+            "offenders": []
+          },
+          "targets": {
+            ".back": [
+              {
+                "text": "← Carte",
+                "w": 71.2,
+                "h": 48,
+                "disabled": false,
+                "tag": "BUTTON",
+                "cls": "back"
+              }
+            ],
+            ".epreuve button": [
+              {
+                "text": "Jouer",
+                "w": 69.8,
+                "h": 48,
+                "disabled": false,
+                "tag": "BUTTON",
+                "cls": ""
+              }
+            ],
+            ".pair-item": [],
+            ".chip": [],
+            ".opt": [],
+            ".audio-btn": [],
+            ".trace-canvas": [],
+            ".submit": [],
+            ".ghost-btn": []
+          },
+          "contrasts": {
+            ".topbar .stars": {
+              "ratio": 4.53,
+              "required": 4.5,
+              "pass": true,
+              "color": "rgb(190, 67, 38)",
+              "background": "rgb(246, 238, 224)",
+              "fontSize": "14px",
+              "fontWeight": 700,
+              "opacity": 1,
+              "large": false
+            },
+            ".village:not(.locked) .sub": {
+              "ratio": 6.44,
+              "required": 4.5,
+              "pass": true,
+              "color": "rgba(23, 18, 15, 0.68)",
+              "background": "rgb(255, 255, 255)",
+              "fontSize": "12px",
+              "fontWeight": 400,
+              "opacity": 1,
+              "large": false
+            },
+            ".village:not(.locked) .badge": {
+              "ratio": 9.47,
+              "required": 4.5,
+              "pass": true,
+              "color": "rgb(23, 18, 15)",
+              "background": "rgb(227, 178, 60)",
+              "fontSize": "12px",
+              "fontWeight": 700,
+              "opacity": 1,
+              "large": false
+            },
+            ".village.locked .sub": {
+              "ratio": 2.01,
+              "required": 4.5,
+              "pass": false,
+              "color": "rgba(23, 18, 15, 0.68)",
+              "background": "rgb(255, 255, 255)",
+              "fontSize": "12px",
+              "fontWeight": 400,
+              "opacity": 0.45,
+              "large": false
+            },
+            ".village.locked .name": {
+              "ratio": 3.01,
+              "required": 4.5,
+              "pass": false,
+              "color": "rgb(23, 18, 15)",
+              "background": "rgb(255, 255, 255)",
+              "fontSize": "16px",
+              "fontWeight": 700,
+              "opacity": 0.45,
+              "large": false
+            }
+          }
+        },
+        "qcm": {
+          "overflow": {
+            "innerWidth": 320,
+            "docScrollWidth": 320,
+            "bodyScrollWidth": 320,
+            "activeView": "viewExercise",
+            "activeViewScrollWidth": 320,
+            "offenders": []
+          },
+          "targets": {
+            ".back": [
+              {
+                "text": "← Épreuve",
+                "w": 88.7,
+                "h": 48,
+                "disabled": false,
+                "tag": "BUTTON",
+                "cls": "back"
+              }
+            ],
+            ".epreuve button": [],
+            ".pair-item": [],
+            ".chip": [],
+            ".opt": [
+              {
+                "text": "a",
+                "w": 119,
+                "h": 56,
+                "disabled": false,
+                "tag": "BUTTON",
+                "cls": "opt"
+              },
+              {
+                "text": "i",
+                "w": 119,
+                "h": 56,
+                "disabled": false,
+                "tag": "BUTTON",
+                "cls": "opt"
+              },
+              {
+                "text": "u",
+                "w": 119,
+                "h": 56,
+                "disabled": false,
+                "tag": "BUTTON",
+                "cls": "opt"
+              },
+              {
+                "text": "o",
+                "w": 119,
+                "h": 56,
+                "disabled": false,
+                "tag": "BUTTON",
+                "cls": "opt"
+              }
+            ],
+            ".audio-btn": [
+              {
+                "text": "🔊",
+                "w": 64,
+                "h": 64,
+                "disabled": false,
+                "tag": "BUTTON",
+                "cls": "audio-btn"
+              }
+            ],
+            ".trace-canvas": [],
+            ".submit": [],
+            ".ghost-btn": []
+          },
+          "contrasts": {
+            ".topbar .stars": {
+              "ratio": 4.53,
+              "required": 4.5,
+              "pass": true,
+              "color": "rgb(190, 67, 38)",
+              "background": "rgb(246, 238, 224)",
+              "fontSize": "14px",
+              "fontWeight": 700,
+              "opacity": 1,
+              "large": false
+            },
+            ".village:not(.locked) .sub": {
+              "ratio": 6.44,
+              "required": 4.5,
+              "pass": true,
+              "color": "rgba(23, 18, 15, 0.68)",
+              "background": "rgb(255, 255, 255)",
+              "fontSize": "12px",
+              "fontWeight": 400,
+              "opacity": 1,
+              "large": false
+            },
+            ".village:not(.locked) .badge": {
+              "ratio": 9.47,
+              "required": 4.5,
+              "pass": true,
+              "color": "rgb(23, 18, 15)",
+              "background": "rgb(227, 178, 60)",
+              "fontSize": "12px",
+              "fontWeight": 700,
+              "opacity": 1,
+              "large": false
+            },
+            ".village.locked .sub": {
+              "ratio": 2.01,
+              "required": 4.5,
+              "pass": false,
+              "color": "rgba(23, 18, 15, 0.68)",
+              "background": "rgb(255, 255, 255)",
+              "fontSize": "12px",
+              "fontWeight": 400,
+              "opacity": 0.45,
+              "large": false
+            },
+            ".village.locked .name": {
+              "ratio": 3.01,
+              "required": 4.5,
+              "pass": false,
+              "color": "rgb(23, 18, 15)",
+              "background": "rgb(255, 255, 255)",
+              "fontSize": "16px",
+              "fontWeight": 700,
+              "opacity": 0.45,
+              "large": false
+            }
+          },
+          "audioLabel": "Écouter le son",
+          "audioAria": "Écouter le son"
+        },
+        "pairing": {
+          "overflow": {
+            "innerWidth": 320,
+            "docScrollWidth": 320,
+            "bodyScrollWidth": 320,
+            "activeView": "viewExercise",
+            "activeViewScrollWidth": 320,
+            "offenders": []
+          },
+          "targets": {
+            ".back": [
+              {
+                "text": "← Épreuve",
+                "w": 88.7,
+                "h": 48,
+                "disabled": false,
+                "tag": "BUTTON",
+                "cls": "back"
+              }
+            ],
+            ".epreuve button": [],
+            ".pair-item": [
+              {
+                "text": "son /a/",
+                "w": 119,
+                "h": 48,
+                "disabled": false,
+                "tag": "BUTTON",
+                "cls": "pair-item"
+              },
+              {
+                "text": "son /i/",
+                "w": 119,
+                "h": 48,
+                "disabled": false,
+                "tag": "BUTTON",
+                "cls": "pair-item"
+              },
+              {
+                "text": "son /u/",
+                "w": 119,
+                "h": 48,
+                "disabled": false,
+                "tag": "BUTTON",
+                "cls": "pair-item"
+              },
+              {
+                "text": "son /o/",
+                "w": 119,
+                "h": 48,
+                "disabled": false,
+                "tag": "BUTTON",
+                "cls": "pair-item"
+              },
+              {
+                "text": "i",
+                "w": 119,
+                "h": 48,
+                "disabled": false,
+                "tag": "BUTTON",
+                "cls": "pair-item"
+              },
+              {
+                "text": "a",
+                "w": 119,
+                "h": 48,
+                "disabled": false,
+                "tag": "BUTTON",
+                "cls": "pair-item"
+              },
+              {
+                "text": "u",
+                "w": 119,
+                "h": 48,
+                "disabled": false,
+                "tag": "BUTTON",
+                "cls": "pair-item"
+              },
+              {
+                "text": "o",
+                "w": 119,
+                "h": 48,
+                "disabled": false,
+                "tag": "BUTTON",
+                "cls": "pair-item"
+              }
+            ],
+            ".chip": [],
+            ".opt": [],
+            ".audio-btn": [],
+            ".trace-canvas": [],
+            ".submit": [],
+            ".ghost-btn": []
+          },
+          "contrasts": {
+            ".topbar .stars": {
+              "ratio": 4.53,
+              "required": 4.5,
+              "pass": true,
+              "color": "rgb(190, 67, 38)",
+              "background": "rgb(246, 238, 224)",
+              "fontSize": "14px",
+              "fontWeight": 700,
+              "opacity": 1,
+              "large": false
+            },
+            ".village:not(.locked) .sub": {
+              "ratio": 6.44,
+              "required": 4.5,
+              "pass": true,
+              "color": "rgba(23, 18, 15, 0.68)",
+              "background": "rgb(255, 255, 255)",
+              "fontSize": "12px",
+              "fontWeight": 400,
+              "opacity": 1,
+              "large": false
+            },
+            ".village:not(.locked) .badge": {
+              "ratio": 9.47,
+              "required": 4.5,
+              "pass": true,
+              "color": "rgb(23, 18, 15)",
+              "background": "rgb(227, 178, 60)",
+              "fontSize": "12px",
+              "fontWeight": 700,
+              "opacity": 1,
+              "large": false
+            },
+            ".village.locked .sub": {
+              "ratio": 2.01,
+              "required": 4.5,
+              "pass": false,
+              "color": "rgba(23, 18, 15, 0.68)",
+              "background": "rgb(255, 255, 255)",
+              "fontSize": "12px",
+              "fontWeight": 400,
+              "opacity": 0.45,
+              "large": false
+            },
+            ".village.locked .name": {
+              "ratio": 3.01,
+              "required": 4.5,
+              "pass": false,
+              "color": "rgb(23, 18, 15)",
+              "background": "rgb(255, 255, 255)",
+              "fontSize": "16px",
+              "fontWeight": 700,
+              "opacity": 0.45,
+              "large": false
+            }
+          }
+        },
+        "drag": {
+          "overflow": {
+            "innerWidth": 320,
+            "docScrollWidth": 320,
+            "bodyScrollWidth": 320,
+            "activeView": "viewExercise",
+            "activeViewScrollWidth": 320,
+            "offenders": []
+          },
+          "targets": {
+            ".back": [
+              {
+                "text": "← Épreuve",
+                "w": 88.7,
+                "h": 48,
+                "disabled": false,
+                "tag": "BUTTON",
+                "cls": "back"
+              }
+            ],
+            ".epreuve button": [],
+            ".pair-item": [],
+            ".chip": [
+              {
+                "text": "s",
+                "w": 35.9,
+                "h": 48,
+                "disabled": false,
+                "tag": "BUTTON",
+                "cls": "chip"
+              },
+              {
+                "text": "i",
+                "w": 33.1,
+                "h": 48,
+                "disabled": false,
+                "tag": "BUTTON",
+                "cls": "chip"
+              }
+            ],
+            ".opt": [],
+            ".audio-btn": [],
+            ".trace-canvas": [],
+            ".submit": [],
+            ".ghost-btn": [
+              {
+                "text": "Recommencer",
+                "w": 129.2,
+                "h": 48,
+                "disabled": false,
+                "tag": "BUTTON",
+                "cls": "ghost-btn"
+              }
+            ]
+          },
+          "contrasts": {
+            ".topbar .stars": {
+              "ratio": 4.53,
+              "required": 4.5,
+              "pass": true,
+              "color": "rgb(190, 67, 38)",
+              "background": "rgb(246, 238, 224)",
+              "fontSize": "14px",
+              "fontWeight": 700,
+              "opacity": 1,
+              "large": false
+            },
+            ".village:not(.locked) .sub": {
+              "ratio": 6.44,
+              "required": 4.5,
+              "pass": true,
+              "color": "rgba(23, 18, 15, 0.68)",
+              "background": "rgb(255, 255, 255)",
+              "fontSize": "12px",
+              "fontWeight": 400,
+              "opacity": 1,
+              "large": false
+            },
+            ".village:not(.locked) .badge": {
+              "ratio": 9.47,
+              "required": 4.5,
+              "pass": true,
+              "color": "rgb(23, 18, 15)",
+              "background": "rgb(227, 178, 60)",
+              "fontSize": "12px",
+              "fontWeight": 700,
+              "opacity": 1,
+              "large": false
+            },
+            ".village.locked .sub": {
+              "ratio": 2.01,
+              "required": 4.5,
+              "pass": false,
+              "color": "rgba(23, 18, 15, 0.68)",
+              "background": "rgb(255, 255, 255)",
+              "fontSize": "12px",
+              "fontWeight": 400,
+              "opacity": 0.45,
+              "large": false
+            },
+            ".village.locked .name": {
+              "ratio": 3.01,
+              "required": 4.5,
+              "pass": false,
+              "color": "rgb(23, 18, 15)",
+              "background": "rgb(255, 255, 255)",
+              "fontSize": "16px",
+              "fontWeight": 700,
+              "opacity": 0.45,
+              "large": false
+            }
+          }
+        },
+        "trace": {
+          "overflow": {
+            "innerWidth": 320,
+            "docScrollWidth": 320,
+            "bodyScrollWidth": 320,
+            "activeView": "viewExercise",
+            "activeViewScrollWidth": 320,
+            "offenders": []
+          },
+          "targets": {
+            ".back": [
+              {
+                "text": "← Épreuve",
+                "w": 88.7,
+                "h": 48,
+                "disabled": false,
+                "tag": "BUTTON",
+                "cls": "back"
+              }
+            ],
+            ".epreuve button": [],
+            ".pair-item": [],
+            ".chip": [],
+            ".opt": [],
+            ".audio-btn": [],
+            ".trace-canvas": [
+              {
+                "text": "",
+                "w": 248,
+                "h": 170,
+                "disabled": false,
+                "tag": "CANVAS",
+                "cls": "trace-canvas"
+              }
+            ],
+            ".submit": [
+              {
+                "text": "J'ai tracé ✓",
+                "w": 156.4,
+                "h": 49,
+                "disabled": true,
+                "tag": "BUTTON",
+                "cls": "submit"
+              }
+            ],
+            ".ghost-btn": [
+              {
+                "text": "Effacer",
+                "w": 81.6,
+                "h": 49,
+                "disabled": false,
+                "tag": "BUTTON",
+                "cls": "ghost-btn"
+              }
+            ]
+          },
+          "contrasts": {
+            ".topbar .stars": {
+              "ratio": 4.53,
+              "required": 4.5,
+              "pass": true,
+              "color": "rgb(190, 67, 38)",
+              "background": "rgb(246, 238, 224)",
+              "fontSize": "14px",
+              "fontWeight": 700,
+              "opacity": 1,
+              "large": false
+            },
+            ".village:not(.locked) .sub": {
+              "ratio": 6.44,
+              "required": 4.5,
+              "pass": true,
+              "color": "rgba(23, 18, 15, 0.68)",
+              "background": "rgb(255, 255, 255)",
+              "fontSize": "12px",
+              "fontWeight": 400,
+              "opacity": 1,
+              "large": false
+            },
+            ".village:not(.locked) .badge": {
+              "ratio": 9.47,
+              "required": 4.5,
+              "pass": true,
+              "color": "rgb(23, 18, 15)",
+              "background": "rgb(227, 178, 60)",
+              "fontSize": "12px",
+              "fontWeight": 700,
+              "opacity": 1,
+              "large": false
+            },
+            ".village.locked .sub": {
+              "ratio": 2.01,
+              "required": 4.5,
+              "pass": false,
+              "color": "rgba(23, 18, 15, 0.68)",
+              "background": "rgb(255, 255, 255)",
+              "fontSize": "12px",
+              "fontWeight": 400,
+              "opacity": 0.45,
+              "large": false
+            },
+            ".village.locked .name": {
+              "ratio": 3.01,
+              "required": 4.5,
+              "pass": false,
+              "color": "rgb(23, 18, 15)",
+              "background": "rgb(255, 255, 255)",
+              "fontSize": "16px",
+              "fontWeight": 700,
+              "opacity": 0.45,
+              "large": false
+            }
+          }
+        },
+        "saisie": {
+          "overflow": {
+            "innerWidth": 320,
+            "docScrollWidth": 320,
+            "bodyScrollWidth": 320,
+            "activeView": "viewExercise",
+            "activeViewScrollWidth": 320,
+            "offenders": []
+          },
+          "targets": {
+            ".back": [
+              {
+                "text": "← Épreuve",
+                "w": 88.7,
+                "h": 48,
+                "disabled": false,
+                "tag": "BUTTON",
+                "cls": "back"
+              }
+            ],
+            ".epreuve button": [],
+            ".pair-item": [],
+            ".chip": [],
+            ".opt": [],
+            ".audio-btn": [
+              {
+                "text": "🔊",
+                "w": 64,
+                "h": 64,
+                "disabled": false,
+                "tag": "BUTTON",
+                "cls": "audio-btn"
+              }
+            ],
+            ".trace-canvas": [],
+            ".submit": [
+              {
+                "text": "Valider",
+                "w": 248,
+                "h": 49,
+                "disabled": false,
+                "tag": "BUTTON",
+                "cls": "submit"
+              }
+            ],
+            ".ghost-btn": []
+          },
+          "contrasts": {
+            ".topbar .stars": {
+              "ratio": 4.53,
+              "required": 4.5,
+              "pass": true,
+              "color": "rgb(190, 67, 38)",
+              "background": "rgb(246, 238, 224)",
+              "fontSize": "14px",
+              "fontWeight": 700,
+              "opacity": 1,
+              "large": false
+            },
+            ".village:not(.locked) .sub": {
+              "ratio": 6.44,
+              "required": 4.5,
+              "pass": true,
+              "color": "rgba(23, 18, 15, 0.68)",
+              "background": "rgb(255, 255, 255)",
+              "fontSize": "12px",
+              "fontWeight": 400,
+              "opacity": 1,
+              "large": false
+            },
+            ".village:not(.locked) .badge": {
+              "ratio": 9.47,
+              "required": 4.5,
+              "pass": true,
+              "color": "rgb(23, 18, 15)",
+              "background": "rgb(227, 178, 60)",
+              "fontSize": "12px",
+              "fontWeight": 700,
+              "opacity": 1,
+              "large": false
+            },
+            ".village.locked .sub": {
+              "ratio": 2.01,
+              "required": 4.5,
+              "pass": false,
+              "color": "rgba(23, 18, 15, 0.68)",
+              "background": "rgb(255, 255, 255)",
+              "fontSize": "12px",
+              "fontWeight": 400,
+              "opacity": 0.45,
+              "large": false
+            },
+            ".village.locked .name": {
+              "ratio": 3.01,
+              "required": 4.5,
+              "pass": false,
+              "color": "rgb(23, 18, 15)",
+              "background": "rgb(255, 255, 255)",
+              "fontSize": "16px",
+              "fontWeight": 700,
+              "opacity": 0.45,
+              "large": false
+            }
+          }
+        },
+        "reward": {
+          "overflow": {
+            "innerWidth": 320,
+            "docScrollWidth": 320,
+            "bodyScrollWidth": 320,
+            "activeView": "viewReward",
+            "activeViewScrollWidth": 320,
+            "offenders": []
+          },
+          "targets": {
+            ".back": [],
+            ".epreuve button": [],
+            ".pair-item": [],
+            ".chip": [],
+            ".opt": [],
+            ".audio-btn": [],
+            ".trace-canvas": [],
+            ".submit": [],
+            ".ghost-btn": []
+          },
+          "contrasts": {
+            ".topbar .stars": {
+              "ratio": 4.53,
+              "required": 4.5,
+              "pass": true,
+              "color": "rgb(190, 67, 38)",
+              "background": "rgb(246, 238, 224)",
+              "fontSize": "14px",
+              "fontWeight": 700,
+              "opacity": 1,
+              "large": false
+            },
+            ".village:not(.locked) .sub": {
+              "ratio": 6.44,
+              "required": 4.5,
+              "pass": true,
+              "color": "rgba(23, 18, 15, 0.68)",
+              "background": "rgb(255, 255, 255)",
+              "fontSize": "12px",
+              "fontWeight": 400,
+              "opacity": 1,
+              "large": false
+            },
+            ".village:not(.locked) .badge": {
+              "ratio": 9.47,
+              "required": 4.5,
+              "pass": true,
+              "color": "rgb(23, 18, 15)",
+              "background": "rgb(227, 178, 60)",
+              "fontSize": "12px",
+              "fontWeight": 700,
+              "opacity": 1,
+              "large": false
+            },
+            ".village.locked .sub": {
+              "ratio": 2.01,
+              "required": 4.5,
+              "pass": false,
+              "color": "rgba(23, 18, 15, 0.68)",
+              "background": "rgb(255, 255, 255)",
+              "fontSize": "12px",
+              "fontWeight": 400,
+              "opacity": 0.45,
+              "large": false
+            },
+            ".village.locked .name": {
+              "ratio": 3.01,
+              "required": 4.5,
+              "pass": false,
+              "color": "rgb(23, 18, 15)",
+              "background": "rgb(255, 255, 255)",
+              "fontSize": "16px",
+              "fontWeight": 700,
+              "opacity": 0.45,
+              "large": false
+            }
+          }
+        },
+        "carnet": {
+          "overflow": {
+            "innerWidth": 320,
+            "docScrollWidth": 320,
+            "bodyScrollWidth": 320,
+            "activeView": "viewCarnet",
+            "activeViewScrollWidth": 320,
+            "offenders": []
+          },
+          "targets": {
+            ".back": [],
+            ".epreuve button": [],
+            ".pair-item": [],
+            ".chip": [],
+            ".opt": [],
+            ".audio-btn": [],
+            ".trace-canvas": [],
+            ".submit": [],
+            ".ghost-btn": []
+          },
+          "contrasts": {
+            ".topbar .stars": {
+              "ratio": 4.53,
+              "required": 4.5,
+              "pass": true,
+              "color": "rgb(190, 67, 38)",
+              "background": "rgb(246, 238, 224)",
+              "fontSize": "14px",
+              "fontWeight": 700,
+              "opacity": 1,
+              "large": false
+            },
+            ".village:not(.locked) .sub": {
+              "ratio": 6.44,
+              "required": 4.5,
+              "pass": true,
+              "color": "rgba(23, 18, 15, 0.68)",
+              "background": "rgb(255, 255, 255)",
+              "fontSize": "12px",
+              "fontWeight": 400,
+              "opacity": 1,
+              "large": false
+            },
+            ".village:not(.locked) .badge": {
+              "ratio": 9.47,
+              "required": 4.5,
+              "pass": true,
+              "color": "rgb(23, 18, 15)",
+              "background": "rgb(227, 178, 60)",
+              "fontSize": "12px",
+              "fontWeight": 700,
+              "opacity": 1,
+              "large": false
+            },
+            ".village.locked .sub": {
+              "ratio": 2.01,
+              "required": 4.5,
+              "pass": false,
+              "color": "rgba(23, 18, 15, 0.68)",
+              "background": "rgb(255, 255, 255)",
+              "fontSize": "12px",
+              "fontWeight": 400,
+              "opacity": 0.45,
+              "large": false
+            },
+            ".village.locked .name": {
+              "ratio": 3.01,
+              "required": 4.5,
+              "pass": false,
+              "color": "rgb(23, 18, 15)",
+              "background": "rgb(255, 255, 255)",
+              "fontSize": "16px",
+              "fontWeight": 700,
+              "opacity": 0.45,
+              "large": false
+            }
+          }
+        },
+        "parent": {
+          "overflow": {
+            "innerWidth": 320,
+            "docScrollWidth": 320,
+            "bodyScrollWidth": 320,
+            "activeView": "viewParent",
+            "activeViewScrollWidth": 320,
+            "offenders": []
+          },
+          "targets": {
+            ".back": [],
+            ".epreuve button": [],
+            ".pair-item": [],
+            ".chip": [],
+            ".opt": [],
+            ".audio-btn": [],
+            ".trace-canvas": [],
+            ".submit": [],
+            ".ghost-btn": []
+          },
+          "contrasts": {
+            ".topbar .stars": {
+              "ratio": 4.53,
+              "required": 4.5,
+              "pass": true,
+              "color": "rgb(190, 67, 38)",
+              "background": "rgb(246, 238, 224)",
+              "fontSize": "14px",
+              "fontWeight": 700,
+              "opacity": 1,
+              "large": false
+            },
+            ".village:not(.locked) .sub": {
+              "ratio": 6.44,
+              "required": 4.5,
+              "pass": true,
+              "color": "rgba(23, 18, 15, 0.68)",
+              "background": "rgb(255, 255, 255)",
+              "fontSize": "12px",
+              "fontWeight": 400,
+              "opacity": 1,
+              "large": false
+            },
+            ".village:not(.locked) .badge": {
+              "ratio": 9.47,
+              "required": 4.5,
+              "pass": true,
+              "color": "rgb(23, 18, 15)",
+              "background": "rgb(227, 178, 60)",
+              "fontSize": "12px",
+              "fontWeight": 700,
+              "opacity": 1,
+              "large": false
+            },
+            ".village.locked .sub": {
+              "ratio": 2.01,
+              "required": 4.5,
+              "pass": false,
+              "color": "rgba(23, 18, 15, 0.68)",
+              "background": "rgb(255, 255, 255)",
+              "fontSize": "12px",
+              "fontWeight": 400,
+              "opacity": 0.45,
+              "large": false
+            },
+            ".village.locked .name": {
+              "ratio": 3.01,
+              "required": 4.5,
+              "pass": false,
+              "color": "rgb(23, 18, 15)",
+              "background": "rgb(255, 255, 255)",
+              "fontSize": "16px",
+              "fontWeight": 700,
+              "opacity": 0.45,
+              "large": false
+            }
+          }
+        }
+      },
+      "errors": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "failedRequests": [],
+        "badResponses": []
+      }
+    },
+    "390": {
+      "viewport": {
+        "w": 390,
+        "h": 844,
+        "mobile": true
+      },
+      "screens": {
+        "map": {
+          "overflow": {
+            "innerWidth": 390,
+            "docScrollWidth": 390,
+            "bodyScrollWidth": 390,
+            "activeView": "viewMap",
+            "activeViewScrollWidth": 390,
+            "offenders": []
+          },
+          "targets": {
+            ".back": [],
+            ".epreuve button": [],
+            ".pair-item": [],
+            ".chip": [],
+            ".opt": [],
+            ".audio-btn": [],
+            ".trace-canvas": [],
+            ".submit": [],
+            ".ghost-btn": []
+          },
+          "contrasts": {
+            ".topbar .stars": {
+              "ratio": 4.53,
+              "required": 4.5,
+              "pass": true,
+              "color": "rgb(190, 67, 38)",
+              "background": "rgb(246, 238, 224)",
+              "fontSize": "14px",
+              "fontWeight": 700,
+              "opacity": 1,
+              "large": false
+            },
+            ".village:not(.locked) .sub": {
+              "ratio": 6.44,
+              "required": 4.5,
+              "pass": true,
+              "color": "rgba(23, 18, 15, 0.68)",
+              "background": "rgb(255, 255, 255)",
+              "fontSize": "12px",
+              "fontWeight": 400,
+              "opacity": 1,
+              "large": false
+            },
+            ".village:not(.locked) .badge": {
+              "ratio": 9.47,
+              "required": 4.5,
+              "pass": true,
+              "color": "rgb(23, 18, 15)",
+              "background": "rgb(227, 178, 60)",
+              "fontSize": "12px",
+              "fontWeight": 700,
+              "opacity": 1,
+              "large": false
+            },
+            ".village.locked .sub": {
+              "ratio": 2.01,
+              "required": 4.5,
+              "pass": false,
+              "color": "rgba(23, 18, 15, 0.68)",
+              "background": "rgb(255, 255, 255)",
+              "fontSize": "12px",
+              "fontWeight": 400,
+              "opacity": 0.45,
+              "large": false
+            },
+            ".village.locked .name": {
+              "ratio": 3.01,
+              "required": 4.5,
+              "pass": false,
+              "color": "rgb(23, 18, 15)",
+              "background": "rgb(255, 255, 255)",
+              "fontSize": "16px",
+              "fontWeight": 700,
+              "opacity": 0.45,
+              "large": false
+            }
+          },
+          "structure": {
+            "villages": 9,
+            "playableCount": 1,
+            "role": "button",
+            "tabIndex": 0,
+            "ariaLabel": "CP1 — Les premières syllabes. 0 étoiles. Ouvrir le sentier.",
+            "badge": "0★"
+          }
+        },
+        "obstacle": {
+          "overflow": {
+            "innerWidth": 390,
+            "docScrollWidth": 390,
+            "bodyScrollWidth": 390,
+            "activeView": "viewObstacle",
+            "activeViewScrollWidth": 390,
+            "offenders": []
+          },
+          "targets": {
+            ".back": [
+              {
+                "text": "← Carte",
+                "w": 71.2,
+                "h": 48,
+                "disabled": false,
+                "tag": "BUTTON",
+                "cls": "back"
+              }
+            ],
+            ".epreuve button": [
+              {
+                "text": "Jouer",
+                "w": 69.8,
+                "h": 48,
+                "disabled": false,
+                "tag": "BUTTON",
+                "cls": ""
+              }
+            ],
+            ".pair-item": [],
+            ".chip": [],
+            ".opt": [],
+            ".audio-btn": [],
+            ".trace-canvas": [],
+            ".submit": [],
+            ".ghost-btn": []
+          },
+          "contrasts": {
+            ".topbar .stars": {
+              "ratio": 4.53,
+              "required": 4.5,
+              "pass": true,
+              "color": "rgb(190, 67, 38)",
+              "background": "rgb(246, 238, 224)",
+              "fontSize": "14px",
+              "fontWeight": 700,
+              "opacity": 1,
+              "large": false
+            },
+            ".village:not(.locked) .sub": {
+              "ratio": 6.44,
+              "required": 4.5,
+              "pass": true,
+              "color": "rgba(23, 18, 15, 0.68)",
+              "background": "rgb(255, 255, 255)",
+              "fontSize": "12px",
+              "fontWeight": 400,
+              "opacity": 1,
+              "large": false
+            },
+            ".village:not(.locked) .badge": {
+              "ratio": 9.47,
+              "required": 4.5,
+              "pass": true,
+              "color": "rgb(23, 18, 15)",
+              "background": "rgb(227, 178, 60)",
+              "fontSize": "12px",
+              "fontWeight": 700,
+              "opacity": 1,
+              "large": false
+            },
+            ".village.locked .sub": {
+              "ratio": 2.01,
+              "required": 4.5,
+              "pass": false,
+              "color": "rgba(23, 18, 15, 0.68)",
+              "background": "rgb(255, 255, 255)",
+              "fontSize": "12px",
+              "fontWeight": 400,
+              "opacity": 0.45,
+              "large": false
+            },
+            ".village.locked .name": {
+              "ratio": 3.01,
+              "required": 4.5,
+              "pass": false,
+              "color": "rgb(23, 18, 15)",
+              "background": "rgb(255, 255, 255)",
+              "fontSize": "16px",
+              "fontWeight": 700,
+              "opacity": 0.45,
+              "large": false
+            }
+          }
+        },
+        "qcm": {
+          "overflow": {
+            "innerWidth": 390,
+            "docScrollWidth": 390,
+            "bodyScrollWidth": 390,
+            "activeView": "viewExercise",
+            "activeViewScrollWidth": 390,
+            "offenders": []
+          },
+          "targets": {
+            ".back": [
+              {
+                "text": "← Épreuve",
+                "w": 88.7,
+                "h": 48,
+                "disabled": false,
+                "tag": "BUTTON",
+                "cls": "back"
+              }
+            ],
+            ".epreuve button": [],
+            ".pair-item": [],
+            ".chip": [],
+            ".opt": [
+              {
+                "text": "a",
+                "w": 148,
+                "h": 56,
+                "disabled": false,
+                "tag": "BUTTON",
+                "cls": "opt"
+              },
+              {
+                "text": "i",
+                "w": 148,
+                "h": 56,
+                "disabled": false,
+                "tag": "BUTTON",
+                "cls": "opt"
+              },
+              {
+                "text": "u",
+                "w": 148,
+                "h": 56,
+                "disabled": false,
+                "tag": "BUTTON",
+                "cls": "opt"
+              },
+              {
+                "text": "o",
+                "w": 148,
+                "h": 56,
+                "disabled": false,
+                "tag": "BUTTON",
+                "cls": "opt"
+              }
+            ],
+            ".audio-btn": [
+              {
+                "text": "🔊",
+                "w": 64,
+                "h": 64,
+                "disabled": false,
+                "tag": "BUTTON",
+                "cls": "audio-btn"
+              }
+            ],
+            ".trace-canvas": [],
+            ".submit": [],
+            ".ghost-btn": []
+          },
+          "contrasts": {
+            ".topbar .stars": {
+              "ratio": 4.53,
+              "required": 4.5,
+              "pass": true,
+              "color": "rgb(190, 67, 38)",
+              "background": "rgb(246, 238, 224)",
+              "fontSize": "14px",
+              "fontWeight": 700,
+              "opacity": 1,
+              "large": false
+            },
+            ".village:not(.locked) .sub": {
+              "ratio": 6.44,
+              "required": 4.5,
+              "pass": true,
+              "color": "rgba(23, 18, 15, 0.68)",
+              "background": "rgb(255, 255, 255)",
+              "fontSize": "12px",
+              "fontWeight": 400,
+              "opacity": 1,
+              "large": false
+            },
+            ".village:not(.locked) .badge": {
+              "ratio": 9.47,
+              "required": 4.5,
+              "pass": true,
+              "color": "rgb(23, 18, 15)",
+              "background": "rgb(227, 178, 60)",
+              "fontSize": "12px",
+              "fontWeight": 700,
+              "opacity": 1,
+              "large": false
+            },
+            ".village.locked .sub": {
+              "ratio": 2.01,
+              "required": 4.5,
+              "pass": false,
+              "color": "rgba(23, 18, 15, 0.68)",
+              "background": "rgb(255, 255, 255)",
+              "fontSize": "12px",
+              "fontWeight": 400,
+              "opacity": 0.45,
+              "large": false
+            },
+            ".village.locked .name": {
+              "ratio": 3.01,
+              "required": 4.5,
+              "pass": false,
+              "color": "rgb(23, 18, 15)",
+              "background": "rgb(255, 255, 255)",
+              "fontSize": "16px",
+              "fontWeight": 700,
+              "opacity": 0.45,
+              "large": false
+            }
+          },
+          "audioLabel": "Écouter le son",
+          "audioAria": "Écouter le son"
+        },
+        "pairing": {
+          "overflow": {
+            "innerWidth": 390,
+            "docScrollWidth": 390,
+            "bodyScrollWidth": 390,
+            "activeView": "viewExercise",
+            "activeViewScrollWidth": 390,
+            "offenders": []
+          },
+          "targets": {
+            ".back": [
+              {
+                "text": "← Épreuve",
+                "w": 88.7,
+                "h": 48,
+                "disabled": false,
+                "tag": "BUTTON",
+                "cls": "back"
+              }
+            ],
+            ".epreuve button": [],
+            ".pair-item": [
+              {
+                "text": "son /a/",
+                "w": 148,
+                "h": 48,
+                "disabled": false,
+                "tag": "BUTTON",
+                "cls": "pair-item"
+              },
+              {
+                "text": "son /i/",
+                "w": 148,
+                "h": 48,
+                "disabled": false,
+                "tag": "BUTTON",
+                "cls": "pair-item"
+              },
+              {
+                "text": "son /u/",
+                "w": 148,
+                "h": 48,
+                "disabled": false,
+                "tag": "BUTTON",
+                "cls": "pair-item"
+              },
+              {
+                "text": "son /o/",
+                "w": 148,
+                "h": 48,
+                "disabled": false,
+                "tag": "BUTTON",
+                "cls": "pair-item"
+              },
+              {
+                "text": "o",
+                "w": 148,
+                "h": 48,
+                "disabled": false,
+                "tag": "BUTTON",
+                "cls": "pair-item"
+              },
+              {
+                "text": "a",
+                "w": 148,
+                "h": 48,
+                "disabled": false,
+                "tag": "BUTTON",
+                "cls": "pair-item"
+              },
+              {
+                "text": "u",
+                "w": 148,
+                "h": 48,
+                "disabled": false,
+                "tag": "BUTTON",
+                "cls": "pair-item"
+              },
+              {
+                "text": "i",
+                "w": 148,
+                "h": 48,
+                "disabled": false,
+                "tag": "BUTTON",
+                "cls": "pair-item"
+              }
+            ],
+            ".chip": [],
+            ".opt": [],
+            ".audio-btn": [],
+            ".trace-canvas": [],
+            ".submit": [],
+            ".ghost-btn": []
+          },
+          "contrasts": {
+            ".topbar .stars": {
+              "ratio": 4.53,
+              "required": 4.5,
+              "pass": true,
+              "color": "rgb(190, 67, 38)",
+              "background": "rgb(246, 238, 224)",
+              "fontSize": "14px",
+              "fontWeight": 700,
+              "opacity": 1,
+              "large": false
+            },
+            ".village:not(.locked) .sub": {
+              "ratio": 6.44,
+              "required": 4.5,
+              "pass": true,
+              "color": "rgba(23, 18, 15, 0.68)",
+              "background": "rgb(255, 255, 255)",
+              "fontSize": "12px",
+              "fontWeight": 400,
+              "opacity": 1,
+              "large": false
+            },
+            ".village:not(.locked) .badge": {
+              "ratio": 9.47,
+              "required": 4.5,
+              "pass": true,
+              "color": "rgb(23, 18, 15)",
+              "background": "rgb(227, 178, 60)",
+              "fontSize": "12px",
+              "fontWeight": 700,
+              "opacity": 1,
+              "large": false
+            },
+            ".village.locked .sub": {
+              "ratio": 2.01,
+              "required": 4.5,
+              "pass": false,
+              "color": "rgba(23, 18, 15, 0.68)",
+              "background": "rgb(255, 255, 255)",
+              "fontSize": "12px",
+              "fontWeight": 400,
+              "opacity": 0.45,
+              "large": false
+            },
+            ".village.locked .name": {
+              "ratio": 3.01,
+              "required": 4.5,
+              "pass": false,
+              "color": "rgb(23, 18, 15)",
+              "background": "rgb(255, 255, 255)",
+              "fontSize": "16px",
+              "fontWeight": 700,
+              "opacity": 0.45,
+              "large": false
+            }
+          }
+        },
+        "drag": {
+          "overflow": {
+            "innerWidth": 390,
+            "docScrollWidth": 390,
+            "bodyScrollWidth": 390,
+            "activeView": "viewExercise",
+            "activeViewScrollWidth": 390,
+            "offenders": []
+          },
+          "targets": {
+            ".back": [
+              {
+                "text": "← Épreuve",
+                "w": 88.7,
+                "h": 48,
+                "disabled": false,
+                "tag": "BUTTON",
+                "cls": "back"
+              }
+            ],
+            ".epreuve button": [],
+            ".pair-item": [],
+            ".chip": [
+              {
+                "text": "i",
+                "w": 33.1,
+                "h": 48,
+                "disabled": false,
+                "tag": "BUTTON",
+                "cls": "chip"
+              },
+              {
+                "text": "s",
+                "w": 35.9,
+                "h": 48,
+                "disabled": false,
+                "tag": "BUTTON",
+                "cls": "chip"
+              }
+            ],
+            ".opt": [],
+            ".audio-btn": [],
+            ".trace-canvas": [],
+            ".submit": [],
+            ".ghost-btn": [
+              {
+                "text": "Recommencer",
+                "w": 129.2,
+                "h": 48,
+                "disabled": false,
+                "tag": "BUTTON",
+                "cls": "ghost-btn"
+              }
+            ]
+          },
+          "contrasts": {
+            ".topbar .stars": {
+              "ratio": 4.53,
+              "required": 4.5,
+              "pass": true,
+              "color": "rgb(190, 67, 38)",
+              "background": "rgb(246, 238, 224)",
+              "fontSize": "14px",
+              "fontWeight": 700,
+              "opacity": 1,
+              "large": false
+            },
+            ".village:not(.locked) .sub": {
+              "ratio": 6.44,
+              "required": 4.5,
+              "pass": true,
+              "color": "rgba(23, 18, 15, 0.68)",
+              "background": "rgb(255, 255, 255)",
+              "fontSize": "12px",
+              "fontWeight": 400,
+              "opacity": 1,
+              "large": false
+            },
+            ".village:not(.locked) .badge": {
+              "ratio": 9.47,
+              "required": 4.5,
+              "pass": true,
+              "color": "rgb(23, 18, 15)",
+              "background": "rgb(227, 178, 60)",
+              "fontSize": "12px",
+              "fontWeight": 700,
+              "opacity": 1,
+              "large": false
+            },
+            ".village.locked .sub": {
+              "ratio": 2.01,
+              "required": 4.5,
+              "pass": false,
+              "color": "rgba(23, 18, 15, 0.68)",
+              "background": "rgb(255, 255, 255)",
+              "fontSize": "12px",
+              "fontWeight": 400,
+              "opacity": 0.45,
+              "large": false
+            },
+            ".village.locked .name": {
+              "ratio": 3.01,
+              "required": 4.5,
+              "pass": false,
+              "color": "rgb(23, 18, 15)",
+              "background": "rgb(255, 255, 255)",
+              "fontSize": "16px",
+              "fontWeight": 700,
+              "opacity": 0.45,
+              "large": false
+            }
+          }
+        },
+        "trace": {
+          "overflow": {
+            "innerWidth": 390,
+            "docScrollWidth": 390,
+            "bodyScrollWidth": 390,
+            "activeView": "viewExercise",
+            "activeViewScrollWidth": 390,
+            "offenders": []
+          },
+          "targets": {
+            ".back": [
+              {
+                "text": "← Épreuve",
+                "w": 88.7,
+                "h": 48,
+                "disabled": false,
+                "tag": "BUTTON",
+                "cls": "back"
+              }
+            ],
+            ".epreuve button": [],
+            ".pair-item": [],
+            ".chip": [],
+            ".opt": [],
+            ".audio-btn": [],
+            ".trace-canvas": [
+              {
+                "text": "",
+                "w": 306,
+                "h": 170,
+                "disabled": false,
+                "tag": "CANVAS",
+                "cls": "trace-canvas"
+              }
+            ],
+            ".submit": [
+              {
+                "text": "J'ai tracé ✓",
+                "w": 214.4,
+                "h": 49,
+                "disabled": true,
+                "tag": "BUTTON",
+                "cls": "submit"
+              }
+            ],
+            ".ghost-btn": [
+              {
+                "text": "Effacer",
+                "w": 81.6,
+                "h": 49,
+                "disabled": false,
+                "tag": "BUTTON",
+                "cls": "ghost-btn"
+              }
+            ]
+          },
+          "contrasts": {
+            ".topbar .stars": {
+              "ratio": 4.53,
+              "required": 4.5,
+              "pass": true,
+              "color": "rgb(190, 67, 38)",
+              "background": "rgb(246, 238, 224)",
+              "fontSize": "14px",
+              "fontWeight": 700,
+              "opacity": 1,
+              "large": false
+            },
+            ".village:not(.locked) .sub": {
+              "ratio": 6.44,
+              "required": 4.5,
+              "pass": true,
+              "color": "rgba(23, 18, 15, 0.68)",
+              "background": "rgb(255, 255, 255)",
+              "fontSize": "12px",
+              "fontWeight": 400,
+              "opacity": 1,
+              "large": false
+            },
+            ".village:not(.locked) .badge": {
+              "ratio": 9.47,
+              "required": 4.5,
+              "pass": true,
+              "color": "rgb(23, 18, 15)",
+              "background": "rgb(227, 178, 60)",
+              "fontSize": "12px",
+              "fontWeight": 700,
+              "opacity": 1,
+              "large": false
+            },
+            ".village.locked .sub": {
+              "ratio": 2.01,
+              "required": 4.5,
+              "pass": false,
+              "color": "rgba(23, 18, 15, 0.68)",
+              "background": "rgb(255, 255, 255)",
+              "fontSize": "12px",
+              "fontWeight": 400,
+              "opacity": 0.45,
+              "large": false
+            },
+            ".village.locked .name": {
+              "ratio": 3.01,
+              "required": 4.5,
+              "pass": false,
+              "color": "rgb(23, 18, 15)",
+              "background": "rgb(255, 255, 255)",
+              "fontSize": "16px",
+              "fontWeight": 700,
+              "opacity": 0.45,
+              "large": false
+            }
+          }
+        },
+        "saisie": {
+          "overflow": {
+            "innerWidth": 390,
+            "docScrollWidth": 390,
+            "bodyScrollWidth": 390,
+            "activeView": "viewExercise",
+            "activeViewScrollWidth": 390,
+            "offenders": []
+          },
+          "targets": {
+            ".back": [
+              {
+                "text": "← Épreuve",
+                "w": 88.7,
+                "h": 48,
+                "disabled": false,
+                "tag": "BUTTON",
+                "cls": "back"
+              }
+            ],
+            ".epreuve button": [],
+            ".pair-item": [],
+            ".chip": [],
+            ".opt": [],
+            ".audio-btn": [
+              {
+                "text": "🔊",
+                "w": 64,
+                "h": 64,
+                "disabled": false,
+                "tag": "BUTTON",
+                "cls": "audio-btn"
+              }
+            ],
+            ".trace-canvas": [],
+            ".submit": [
+              {
+                "text": "Valider",
+                "w": 306,
+                "h": 49,
+                "disabled": false,
+                "tag": "BUTTON",
+                "cls": "submit"
+              }
+            ],
+            ".ghost-btn": []
+          },
+          "contrasts": {
+            ".topbar .stars": {
+              "ratio": 4.53,
+              "required": 4.5,
+              "pass": true,
+              "color": "rgb(190, 67, 38)",
+              "background": "rgb(246, 238, 224)",
+              "fontSize": "14px",
+              "fontWeight": 700,
+              "opacity": 1,
+              "large": false
+            },
+            ".village:not(.locked) .sub": {
+              "ratio": 6.44,
+              "required": 4.5,
+              "pass": true,
+              "color": "rgba(23, 18, 15, 0.68)",
+              "background": "rgb(255, 255, 255)",
+              "fontSize": "12px",
+              "fontWeight": 400,
+              "opacity": 1,
+              "large": false
+            },
+            ".village:not(.locked) .badge": {
+              "ratio": 9.47,
+              "required": 4.5,
+              "pass": true,
+              "color": "rgb(23, 18, 15)",
+              "background": "rgb(227, 178, 60)",
+              "fontSize": "12px",
+              "fontWeight": 700,
+              "opacity": 1,
+              "large": false
+            },
+            ".village.locked .sub": {
+              "ratio": 2.01,
+              "required": 4.5,
+              "pass": false,
+              "color": "rgba(23, 18, 15, 0.68)",
+              "background": "rgb(255, 255, 255)",
+              "fontSize": "12px",
+              "fontWeight": 400,
+              "opacity": 0.45,
+              "large": false
+            },
+            ".village.locked .name": {
+              "ratio": 3.01,
+              "required": 4.5,
+              "pass": false,
+              "color": "rgb(23, 18, 15)",
+              "background": "rgb(255, 255, 255)",
+              "fontSize": "16px",
+              "fontWeight": 700,
+              "opacity": 0.45,
+              "large": false
+            }
+          }
+        },
+        "reward": {
+          "overflow": {
+            "innerWidth": 390,
+            "docScrollWidth": 390,
+            "bodyScrollWidth": 390,
+            "activeView": "viewReward",
+            "activeViewScrollWidth": 390,
+            "offenders": []
+          },
+          "targets": {
+            ".back": [],
+            ".epreuve button": [],
+            ".pair-item": [],
+            ".chip": [],
+            ".opt": [],
+            ".audio-btn": [],
+            ".trace-canvas": [],
+            ".submit": [],
+            ".ghost-btn": []
+          },
+          "contrasts": {
+            ".topbar .stars": {
+              "ratio": 4.53,
+              "required": 4.5,
+              "pass": true,
+              "color": "rgb(190, 67, 38)",
+              "background": "rgb(246, 238, 224)",
+              "fontSize": "14px",
+              "fontWeight": 700,
+              "opacity": 1,
+              "large": false
+            },
+            ".village:not(.locked) .sub": {
+              "ratio": 6.44,
+              "required": 4.5,
+              "pass": true,
+              "color": "rgba(23, 18, 15, 0.68)",
+              "background": "rgb(255, 255, 255)",
+              "fontSize": "12px",
+              "fontWeight": 400,
+              "opacity": 1,
+              "large": false
+            },
+            ".village:not(.locked) .badge": {
+              "ratio": 9.47,
+              "required": 4.5,
+              "pass": true,
+              "color": "rgb(23, 18, 15)",
+              "background": "rgb(227, 178, 60)",
+              "fontSize": "12px",
+              "fontWeight": 700,
+              "opacity": 1,
+              "large": false
+            },
+            ".village.locked .sub": {
+              "ratio": 2.01,
+              "required": 4.5,
+              "pass": false,
+              "color": "rgba(23, 18, 15, 0.68)",
+              "background": "rgb(255, 255, 255)",
+              "fontSize": "12px",
+              "fontWeight": 400,
+              "opacity": 0.45,
+              "large": false
+            },
+            ".village.locked .name": {
+              "ratio": 3.01,
+              "required": 4.5,
+              "pass": false,
+              "color": "rgb(23, 18, 15)",
+              "background": "rgb(255, 255, 255)",
+              "fontSize": "16px",
+              "fontWeight": 700,
+              "opacity": 0.45,
+              "large": false
+            }
+          }
+        },
+        "carnet": {
+          "overflow": {
+            "innerWidth": 390,
+            "docScrollWidth": 390,
+            "bodyScrollWidth": 390,
+            "activeView": "viewCarnet",
+            "activeViewScrollWidth": 390,
+            "offenders": []
+          },
+          "targets": {
+            ".back": [],
+            ".epreuve button": [],
+            ".pair-item": [],
+            ".chip": [],
+            ".opt": [],
+            ".audio-btn": [],
+            ".trace-canvas": [],
+            ".submit": [],
+            ".ghost-btn": []
+          },
+          "contrasts": {
+            ".topbar .stars": {
+              "ratio": 4.53,
+              "required": 4.5,
+              "pass": true,
+              "color": "rgb(190, 67, 38)",
+              "background": "rgb(246, 238, 224)",
+              "fontSize": "14px",
+              "fontWeight": 700,
+              "opacity": 1,
+              "large": false
+            },
+            ".village:not(.locked) .sub": {
+              "ratio": 6.44,
+              "required": 4.5,
+              "pass": true,
+              "color": "rgba(23, 18, 15, 0.68)",
+              "background": "rgb(255, 255, 255)",
+              "fontSize": "12px",
+              "fontWeight": 400,
+              "opacity": 1,
+              "large": false
+            },
+            ".village:not(.locked) .badge": {
+              "ratio": 9.47,
+              "required": 4.5,
+              "pass": true,
+              "color": "rgb(23, 18, 15)",
+              "background": "rgb(227, 178, 60)",
+              "fontSize": "12px",
+              "fontWeight": 700,
+              "opacity": 1,
+              "large": false
+            },
+            ".village.locked .sub": {
+              "ratio": 2.01,
+              "required": 4.5,
+              "pass": false,
+              "color": "rgba(23, 18, 15, 0.68)",
+              "background": "rgb(255, 255, 255)",
+              "fontSize": "12px",
+              "fontWeight": 400,
+              "opacity": 0.45,
+              "large": false
+            },
+            ".village.locked .name": {
+              "ratio": 3.01,
+              "required": 4.5,
+              "pass": false,
+              "color": "rgb(23, 18, 15)",
+              "background": "rgb(255, 255, 255)",
+              "fontSize": "16px",
+              "fontWeight": 700,
+              "opacity": 0.45,
+              "large": false
+            }
+          }
+        },
+        "parent": {
+          "overflow": {
+            "innerWidth": 390,
+            "docScrollWidth": 390,
+            "bodyScrollWidth": 390,
+            "activeView": "viewParent",
+            "activeViewScrollWidth": 390,
+            "offenders": []
+          },
+          "targets": {
+            ".back": [],
+            ".epreuve button": [],
+            ".pair-item": [],
+            ".chip": [],
+            ".opt": [],
+            ".audio-btn": [],
+            ".trace-canvas": [],
+            ".submit": [],
+            ".ghost-btn": []
+          },
+          "contrasts": {
+            ".topbar .stars": {
+              "ratio": 4.53,
+              "required": 4.5,
+              "pass": true,
+              "color": "rgb(190, 67, 38)",
+              "background": "rgb(246, 238, 224)",
+              "fontSize": "14px",
+              "fontWeight": 700,
+              "opacity": 1,
+              "large": false
+            },
+            ".village:not(.locked) .sub": {
+              "ratio": 6.44,
+              "required": 4.5,
+              "pass": true,
+              "color": "rgba(23, 18, 15, 0.68)",
+              "background": "rgb(255, 255, 255)",
+              "fontSize": "12px",
+              "fontWeight": 400,
+              "opacity": 1,
+              "large": false
+            },
+            ".village:not(.locked) .badge": {
+              "ratio": 9.47,
+              "required": 4.5,
+              "pass": true,
+              "color": "rgb(23, 18, 15)",
+              "background": "rgb(227, 178, 60)",
+              "fontSize": "12px",
+              "fontWeight": 700,
+              "opacity": 1,
+              "large": false
+            },
+            ".village.locked .sub": {
+              "ratio": 2.01,
+              "required": 4.5,
+              "pass": false,
+              "color": "rgba(23, 18, 15, 0.68)",
+              "background": "rgb(255, 255, 255)",
+              "fontSize": "12px",
+              "fontWeight": 400,
+              "opacity": 0.45,
+              "large": false
+            },
+            ".village.locked .name": {
+              "ratio": 3.01,
+              "required": 4.5,
+              "pass": false,
+              "color": "rgb(23, 18, 15)",
+              "background": "rgb(255, 255, 255)",
+              "fontSize": "16px",
+              "fontWeight": 700,
+              "opacity": 0.45,
+              "large": false
+            }
+          }
+        }
+      },
+      "errors": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "failedRequests": [],
+        "badResponses": []
+      }
+    }
+  },
+  "keyboard": {
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    },
+    "firstTab": {
+      "tag": "DIV",
+      "cls": "village",
+      "role": "button",
+      "text": "📖\n      CP1Les premières syllabes\n     "
+    },
+    "tabStartsOnVillage": true,
+    "enterOpens": true,
+    "spaceOpens": true,
+    "focusStyle": {
+      "outlineStyle": "none",
+      "outlineWidth": "3px",
+      "outlineColor": "rgb(23, 18, 15)"
+    },
+    "screenshots": [
+      "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\keyboard-desktop-map-focus.png",
+      "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\keyboard-desktop-enter-obstacle.png",
+      "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\keyboard-desktop-space-obstacle.png"
+    ],
+    "errors": {
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "badResponses": []
+    }
+  },
+  "screenshots": [
+    "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\ui-320-map.png",
+    "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\ui-320-obstacle.png",
+    "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\ui-320-qcm.png",
+    "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\ui-320-pairing.png",
+    "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\ui-320-drag.png",
+    "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\ui-320-trace.png",
+    "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\ui-320-saisie.png",
+    "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\ui-320-reward.png",
+    "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\ui-320-carnet.png",
+    "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\ui-320-parent.png",
+    "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\ui-390-map.png",
+    "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\ui-390-obstacle.png",
+    "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\ui-390-qcm.png",
+    "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\ui-390-pairing.png",
+    "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\ui-390-drag.png",
+    "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\ui-390-trace.png",
+    "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\ui-390-saisie.png",
+    "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\ui-390-reward.png",
+    "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\ui-390-carnet.png",
+    "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\ui-390-parent.png"
+  ],
+  "touchSummary": {
+    ".pair-item": {
+      "count": 16,
+      "minW": 119,
+      "minH": 48,
+      "below48": [],
+      "samples": [
+        {
+          "vp": "320",
+          "screen": "pairing",
+          "text": "son /a/",
+          "w": 119,
+          "h": 48,
+          "disabled": false,
+          "tag": "BUTTON",
+          "cls": "pair-item"
+        },
+        {
+          "vp": "320",
+          "screen": "pairing",
+          "text": "son /i/",
+          "w": 119,
+          "h": 48,
+          "disabled": false,
+          "tag": "BUTTON",
+          "cls": "pair-item"
+        },
+        {
+          "vp": "320",
+          "screen": "pairing",
+          "text": "son /u/",
+          "w": 119,
+          "h": 48,
+          "disabled": false,
+          "tag": "BUTTON",
+          "cls": "pair-item"
+        },
+        {
+          "vp": "320",
+          "screen": "pairing",
+          "text": "son /o/",
+          "w": 119,
+          "h": 48,
+          "disabled": false,
+          "tag": "BUTTON",
+          "cls": "pair-item"
+        },
+        {
+          "vp": "320",
+          "screen": "pairing",
+          "text": "i",
+          "w": 119,
+          "h": 48,
+          "disabled": false,
+          "tag": "BUTTON",
+          "cls": "pair-item"
+        },
+        {
+          "vp": "320",
+          "screen": "pairing",
+          "text": "a",
+          "w": 119,
+          "h": 48,
+          "disabled": false,
+          "tag": "BUTTON",
+          "cls": "pair-item"
+        },
+        {
+          "vp": "320",
+          "screen": "pairing",
+          "text": "u",
+          "w": 119,
+          "h": 48,
+          "disabled": false,
+          "tag": "BUTTON",
+          "cls": "pair-item"
+        },
+        {
+          "vp": "320",
+          "screen": "pairing",
+          "text": "o",
+          "w": 119,
+          "h": 48,
+          "disabled": false,
+          "tag": "BUTTON",
+          "cls": "pair-item"
+        }
+      ]
+    },
+    ".chip": {
+      "count": 4,
+      "minW": 33.1,
+      "minH": 48,
+      "below48": [
+        {
+          "vp": "320",
+          "screen": "drag",
+          "text": "s",
+          "w": 35.9,
+          "h": 48,
+          "disabled": false,
+          "tag": "BUTTON",
+          "cls": "chip"
+        },
+        {
+          "vp": "320",
+          "screen": "drag",
+          "text": "i",
+          "w": 33.1,
+          "h": 48,
+          "disabled": false,
+          "tag": "BUTTON",
+          "cls": "chip"
+        },
+        {
+          "vp": "390",
+          "screen": "drag",
+          "text": "i",
+          "w": 33.1,
+          "h": 48,
+          "disabled": false,
+          "tag": "BUTTON",
+          "cls": "chip"
+        },
+        {
+          "vp": "390",
+          "screen": "drag",
+          "text": "s",
+          "w": 35.9,
+          "h": 48,
+          "disabled": false,
+          "tag": "BUTTON",
+          "cls": "chip"
+        }
+      ],
+      "samples": [
+        {
+          "vp": "320",
+          "screen": "drag",
+          "text": "s",
+          "w": 35.9,
+          "h": 48,
+          "disabled": false,
+          "tag": "BUTTON",
+          "cls": "chip"
+        },
+        {
+          "vp": "320",
+          "screen": "drag",
+          "text": "i",
+          "w": 33.1,
+          "h": 48,
+          "disabled": false,
+          "tag": "BUTTON",
+          "cls": "chip"
+        },
+        {
+          "vp": "390",
+          "screen": "drag",
+          "text": "i",
+          "w": 33.1,
+          "h": 48,
+          "disabled": false,
+          "tag": "BUTTON",
+          "cls": "chip"
+        },
+        {
+          "vp": "390",
+          "screen": "drag",
+          "text": "s",
+          "w": 35.9,
+          "h": 48,
+          "disabled": false,
+          "tag": "BUTTON",
+          "cls": "chip"
+        }
+      ]
+    },
+    ".back": {
+      "count": 12,
+      "minW": 71.2,
+      "minH": 48,
+      "below48": [],
+      "samples": [
+        {
+          "vp": "320",
+          "screen": "obstacle",
+          "text": "← Carte",
+          "w": 71.2,
+          "h": 48,
+          "disabled": false,
+          "tag": "BUTTON",
+          "cls": "back"
+        },
+        {
+          "vp": "320",
+          "screen": "qcm",
+          "text": "← Épreuve",
+          "w": 88.7,
+          "h": 48,
+          "disabled": false,
+          "tag": "BUTTON",
+          "cls": "back"
+        },
+        {
+          "vp": "320",
+          "screen": "pairing",
+          "text": "← Épreuve",
+          "w": 88.7,
+          "h": 48,
+          "disabled": false,
+          "tag": "BUTTON",
+          "cls": "back"
+        },
+        {
+          "vp": "320",
+          "screen": "drag",
+          "text": "← Épreuve",
+          "w": 88.7,
+          "h": 48,
+          "disabled": false,
+          "tag": "BUTTON",
+          "cls": "back"
+        },
+        {
+          "vp": "320",
+          "screen": "trace",
+          "text": "← Épreuve",
+          "w": 88.7,
+          "h": 48,
+          "disabled": false,
+          "tag": "BUTTON",
+          "cls": "back"
+        },
+        {
+          "vp": "320",
+          "screen": "saisie",
+          "text": "← Épreuve",
+          "w": 88.7,
+          "h": 48,
+          "disabled": false,
+          "tag": "BUTTON",
+          "cls": "back"
+        },
+        {
+          "vp": "390",
+          "screen": "obstacle",
+          "text": "← Carte",
+          "w": 71.2,
+          "h": 48,
+          "disabled": false,
+          "tag": "BUTTON",
+          "cls": "back"
+        },
+        {
+          "vp": "390",
+          "screen": "qcm",
+          "text": "← Épreuve",
+          "w": 88.7,
+          "h": 48,
+          "disabled": false,
+          "tag": "BUTTON",
+          "cls": "back"
+        }
+      ]
+    },
+    ".epreuve button": {
+      "count": 2,
+      "minW": 69.8,
+      "minH": 48,
+      "below48": [],
+      "samples": [
+        {
+          "vp": "320",
+          "screen": "obstacle",
+          "text": "Jouer",
+          "w": 69.8,
+          "h": 48,
+          "disabled": false,
+          "tag": "BUTTON",
+          "cls": ""
+        },
+        {
+          "vp": "390",
+          "screen": "obstacle",
+          "text": "Jouer",
+          "w": 69.8,
+          "h": 48,
+          "disabled": false,
+          "tag": "BUTTON",
+          "cls": ""
+        }
+      ]
+    }
+  },
+  "contrastSummary": {
+    "320": {
+      ".topbar .stars": {
+        "ratio": 4.53,
+        "required": 4.5,
+        "pass": true,
+        "color": "rgb(190, 67, 38)",
+        "background": "rgb(246, 238, 224)",
+        "fontSize": "14px",
+        "fontWeight": 700,
+        "opacity": 1,
+        "large": false
+      },
+      ".village:not(.locked) .sub": {
+        "ratio": 6.44,
+        "required": 4.5,
+        "pass": true,
+        "color": "rgba(23, 18, 15, 0.68)",
+        "background": "rgb(255, 255, 255)",
+        "fontSize": "12px",
+        "fontWeight": 400,
+        "opacity": 1,
+        "large": false
+      },
+      ".village:not(.locked) .badge": {
+        "ratio": 9.47,
+        "required": 4.5,
+        "pass": true,
+        "color": "rgb(23, 18, 15)",
+        "background": "rgb(227, 178, 60)",
+        "fontSize": "12px",
+        "fontWeight": 700,
+        "opacity": 1,
+        "large": false
+      },
+      ".village.locked .sub": {
+        "ratio": 2.01,
+        "required": 4.5,
+        "pass": false,
+        "color": "rgba(23, 18, 15, 0.68)",
+        "background": "rgb(255, 255, 255)",
+        "fontSize": "12px",
+        "fontWeight": 400,
+        "opacity": 0.45,
+        "large": false
+      }
+    },
+    "390": {
+      ".topbar .stars": {
+        "ratio": 4.53,
+        "required": 4.5,
+        "pass": true,
+        "color": "rgb(190, 67, 38)",
+        "background": "rgb(246, 238, 224)",
+        "fontSize": "14px",
+        "fontWeight": 700,
+        "opacity": 1,
+        "large": false
+      },
+      ".village:not(.locked) .sub": {
+        "ratio": 6.44,
+        "required": 4.5,
+        "pass": true,
+        "color": "rgba(23, 18, 15, 0.68)",
+        "background": "rgb(255, 255, 255)",
+        "fontSize": "12px",
+        "fontWeight": 400,
+        "opacity": 1,
+        "large": false
+      },
+      ".village:not(.locked) .badge": {
+        "ratio": 9.47,
+        "required": 4.5,
+        "pass": true,
+        "color": "rgb(23, 18, 15)",
+        "background": "rgb(227, 178, 60)",
+        "fontSize": "12px",
+        "fontWeight": 700,
+        "opacity": 1,
+        "large": false
+      },
+      ".village.locked .sub": {
+        "ratio": 2.01,
+        "required": 4.5,
+        "pass": false,
+        "color": "rgba(23, 18, 15, 0.68)",
+        "background": "rgb(255, 255, 255)",
+        "fontSize": "12px",
+        "fontWeight": 400,
+        "opacity": 0.45,
+        "large": false
+      }
+    }
+  }
+}

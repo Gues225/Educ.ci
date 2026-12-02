@@ -121,10 +121,11 @@ Sur un poste de développement (Chromium installé) :
 node tools/validate.mjs    # contenu, réponses, audio, livrables
 node motion/e2e.mjs        # 150 exercices, 5 récompenses, audio, hors-ligne, mobile 390x844
 node motion/qa-fixes.mjs   # seuil 4/6, échec sans étoile, libellés audio, clavier, cibles, quota
+node motion/regressions.mjs # double validation, appariement, Recommencer, carte 320 px
 node motion/shots.mjs      # captures de contrôle dans out/stills/
 ```
 
-`motion/e2e.mjs` doit afficher `SUCCÈS — parcours complet validé` : 150 exercices, 25 épreuves, 75 étoiles, 5 vidéos, 0 erreur console, audio et mode hors-ligne opérationnels. `motion/qa-fixes.mjs` doit afficher `OK — correctifs d'audit vérifiés`.
+`motion/e2e.mjs` doit afficher `SUCCÈS — parcours complet validé` : 150 exercices, 25 épreuves, 75 étoiles, 5 vidéos, 0 erreur console, audio et mode hors-ligne opérationnels. `motion/qa-fixes.mjs` doit afficher `OK — correctifs d'audit vérifiés` et `motion/regressions.mjs` `OK — non-régression des bugs P1/P2 vérifiée`.
 
 ## 10. Livrables de l'étape 3
 

@@ -1,0 +1,598 @@
+{
+  "auditedAt": "2026-12-02T15:54:46.427Z",
+  "url": "https://educci.vercel.app/app/index.html",
+  "productionIdentical": true,
+  "appVersion": "1.1.0",
+  "points": [
+    {
+      "id": 1,
+      "label": "0/6 et 3/6 échouent (seuil 4/6)",
+      "pass": true,
+      "evidence": [
+        "scoring.json",
+        "scoring-0sur6-presque.png",
+        "scoring-3sur6-presque.png"
+      ],
+      "detail": {
+        "zero": {
+          "title": "Presque !",
+          "score": 0,
+          "done": false
+        },
+        "trois": {
+          "title": "Presque !",
+          "score": 50,
+          "done": false
+        }
+      }
+    },
+    {
+      "id": 2,
+      "label": "4/6 = exactement 1★ et déblocage de 1.2",
+      "pass": true,
+      "evidence": [
+        "scoring.json",
+        "scoring-4sur6-1etoile.png",
+        "scoring-4sur6-deblocage.png",
+        "progression-ui.json",
+        "progression-4sur6-vers-1.2.png"
+      ],
+      "detail": {
+        "stars": 1,
+        "score": 67,
+        "unlocked": true,
+        "started": {
+          "epreuve": "1.2",
+          "index": 0,
+          "progress": "Exercice 1 / 6"
+        }
+      }
+    },
+    {
+      "id": 3,
+      "label": "5/6 = 2★",
+      "pass": true,
+      "evidence": [
+        "scoring.json",
+        "scoring-5sur6-2etoiles.png"
+      ],
+      "detail": {
+        "stars": 2,
+        "score": 83
+      }
+    },
+    {
+      "id": 4,
+      "label": "6/6 = 3★",
+      "pass": true,
+      "evidence": [
+        "scoring.json",
+        "scoring-6sur6-3etoiles.png"
+      ],
+      "detail": {
+        "stars": 3,
+        "score": 100
+      }
+    },
+    {
+      "id": 5,
+      "label": "Libellé audio générique sur les 38 qcm_audio",
+      "pass": true,
+      "evidence": [
+        "scoring.json",
+        "audio-label-generique.png"
+      ],
+      "detail": {
+        "total": 38,
+        "bad": 0,
+        "label": "Écouter le son",
+        "aria": "Écouter le son"
+      }
+    },
+    {
+      "id": 6,
+      "label": "Village ouvrable avec Entrée/Espace + tracé aux flèches",
+      "pass": true,
+      "evidence": [
+        "ui.json",
+        "keyboard-desktop-map-focus.png",
+        "keyboard-desktop-enter-obstacle.png",
+        "keyboard-desktop-space-obstacle.png",
+        "scoring.json",
+        "trace-clavier-avant-entree.png",
+        "trace-clavier-recompense.png"
+      ],
+      "detail": {
+        "enter": true,
+        "space": true,
+        "traceTabIndex": "0",
+        "arrowsEnableSubmit": true,
+        "enterSubmits": {
+          "resultsLength": 6,
+          "last": true
+        }
+      }
+    },
+    {
+      "id": 7,
+      "label": "Hauteurs de cibles et contrastes",
+      "pass": true,
+      "evidence": [
+        "targets-focus.json",
+        "ui.json",
+        "contrast.json",
+        "contrast-unlocked.json",
+        "map-fold-320.png",
+        "map-fold.json",
+        "contrast-carnet-1fragment.png"
+      ],
+      "detail": {
+        "heights": {
+          "learningTargets": 48,
+          "parentButtons": [
+            43,
+            41
+          ]
+        },
+        "widths": {
+          "chipsMin": 33.1,
+          "pairsMin": 119
+        },
+        "contrastActive": {
+          "topbarStars": 4.53,
+          "villageName": 18.59,
+          "villageSub": 6.44,
+          "badge": 9.47,
+          "options": 18.22,
+          "feedback": 6.33,
+          "carnetKickerUnlocked": 5.22
+        },
+        "contrastInactive": {
+          "villageName": 3.01,
+          "villageSub": 2.01,
+          "carnetKickerLocked": 3.21
+        },
+        "note": "Cibles actives ≥48 px de haut ; les jetons d’une lettre font 33–44 px de large (WCAG 2.2 2.5.8 OK à 24 px, recommandation 44 px non atteinte). Contrastes du texte actif conformes (≥4.5) ; seuls les libellés des cartes verrouillées descendent à 2.01–3.21."
+      }
+    },
+    {
+      "id": 8,
+      "label": "QuotaExceededError injectée sans crash + avertissement parent",
+      "pass": true,
+      "evidence": [
+        "quota.json",
+        "quota-avant-chargement-parent.png",
+        "quota-apres-chargement-parent.png"
+      ],
+      "detail": {
+        "avant": {
+          "noPageError": true,
+          "noConsoleError": true,
+          "sessionStars": "★ 1",
+          "warningShown": true,
+          "reloadStars": "★ 0"
+        },
+        "apres": {
+          "noPageError": true,
+          "noConsoleError": true,
+          "sessionStars": "★ 1",
+          "warningShown": true
+        }
+      }
+    }
+  ],
+  "extra": [
+    {
+      "id": "H",
+      "label": "En-têtes HTTP / cache / types / 404",
+      "pass": true,
+      "evidence": [
+        "headers.json"
+      ],
+      "detail": {
+        "checks": 25,
+        "pass": 25,
+        "fail": 0,
+        "csp": "default-src 'self'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'; form-action 'none'; img-src 'self' data:; media-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self'; manifest-src 'self'",
+        "hsts": "max-age=63072000; includeSubDomains; preload",
+        "nosniff": "nosniff",
+        "swCache": "no-cache, no-store, must-revalidate",
+        "audioCache": "public, max-age=31536000, immutable",
+        "videoCache": "public, max-age=31536000, immutable",
+        "missing404": 404
+      }
+    },
+    {
+      "id": "P",
+      "label": "Parcours complet 25 épreuves / 150 exercices → 75★",
+      "pass": true,
+      "evidence": [
+        "full-parcours.json",
+        "parcours-obstacle-1.png",
+        "parcours-obstacle-2.png",
+        "parcours-obstacle-3.png",
+        "parcours-obstacle-4.png",
+        "parcours-obstacle-5.png",
+        "parcours-parent-75.png",
+        "parcours-carnet-75.png",
+        "parcours-reload-75.png",
+        "offline-carte-75.png"
+      ],
+      "detail": {
+        "elapsedSec": 158,
+        "epreuves": 25,
+        "perfect": 25,
+        "stars": 75,
+        "top": "★ 75",
+        "obstacles": 5,
+        "videos": [
+          {
+            "obstacle": 1,
+            "src": "../out/02-conte-ep01.mp4",
+            "duration": 30,
+            "playedTo": 1.549,
+            "error": null
+          },
+          {
+            "obstacle": 2,
+            "src": "../out/02-conte-ep02.mp4",
+            "duration": 30,
+            "playedTo": 1.5648,
+            "error": null
+          },
+          {
+            "obstacle": 3,
+            "src": "../out/02-conte-ep03.mp4",
+            "duration": 30,
+            "playedTo": 1.5255,
+            "error": null
+          },
+          {
+            "obstacle": 4,
+            "src": "../out/02-conte-ep04.mp4",
+            "duration": 30,
+            "playedTo": 1.5216,
+            "error": null
+          },
+          {
+            "obstacle": 5,
+            "src": "../out/02-conte-ep05.mp4",
+            "duration": 30,
+            "playedTo": 1.5237,
+            "error": null
+          }
+        ],
+        "fragments": [
+          {
+            "obstacle": 1,
+            "img": "../out/posters/02-conte-ep01.png",
+            "naturalWidth": 1920,
+            "text": "« Ananzè partit. Ses huit pattes ne tremblaient pas. »"
+          },
+          {
+            "obstacle": 2,
+            "img": "../out/posters/02-conte-ep02.png",
+            "naturalWidth": 1920,
+            "text": "« Ananzè tissa un fil d'argent et marcha sur l'eau. »"
+          },
+          {
+            "obstacle": 3,
+            "img": "../out/posters/02-conte-ep03.png",
+            "naturalWidth": 1920,
+            "text": "« Le génie sourit : « Tu es différente des autres. » »"
+          },
+          {
+            "obstacle": 4,
+            "img": "../out/posters/02-conte-ep04.png",
+            "naturalWidth": 1920,
+            "text": "« Le serpent se réveilla. Trop tard. »"
+          },
+          {
+            "obstacle": 5,
+            "img": "../out/posters/02-conte-ep05.png",
+            "naturalWidth": 1920,
+            "text": "« Ananzè sourit. Elle n'avait plus faim. »"
+          }
+        ],
+        "reload": {
+          "topStars": "★ 75",
+          "stars": 75,
+          "obstaclesDone": 5
+        },
+        "sw": {
+          "keys": [
+            "educ-core-v5",
+            "educ-media-v1"
+          ],
+          "counts": {
+            "educ-core-v5": 62,
+            "educ-media-v1": 6
+          },
+          "audio": 47,
+          "videos": 6,
+          "controller": true
+        },
+        "offline": {
+          "reloadOk": true,
+          "stars": "★ 75",
+          "total": 75,
+          "index": 0,
+          "audioStatus": {
+            "status": 200,
+            "type": "audio/mpeg",
+            "size": 9865
+          },
+          "videoStatus": {
+            "status": 200,
+            "type": "video/mp4",
+            "size": 7951373
+          },
+          "afterAnswer": {
+            "index": 1,
+            "results": 1
+          },
+          "screenshot": "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\offline-carte-75.png",
+          "errors": {
+            "consoleErrors": [],
+            "pageErrors": [],
+            "failedRequests": [],
+            "badResponses": []
+          }
+        }
+      }
+    }
+  ],
+  "regressions": [
+    {
+      "label": "Débordement horizontal 320/390",
+      "pass": true,
+      "evidence": [
+        "ui.json",
+        "ui-320-map.png",
+        "ui-390-map.png"
+      ]
+    },
+    {
+      "label": "Erreurs console / page / 4xx-5xx",
+      "pass": true,
+      "evidence": [
+        "scoring.json",
+        "ui.json",
+        "quota.json",
+        "full-parcours.json",
+        "progression-ui.json"
+      ],
+      "detail": "aucune erreur console/page, aucune réponse ≥400 pendant tous les scénarios"
+    },
+    {
+      "label": "Service worker + caches",
+      "pass": true,
+      "evidence": [
+        "full-parcours.json"
+      ]
+    },
+    {
+      "label": "Mode hors-ligne (rechargement, audio, vidéo, exercice)",
+      "pass": true,
+      "evidence": [
+        "full-parcours.json",
+        "offline-carte-75.png"
+      ]
+    },
+    {
+      "label": "Persistance après rechargement",
+      "pass": true,
+      "evidence": [
+        "full-parcours.json",
+        "parcours-reload-75.png"
+      ]
+    },
+    {
+      "label": "Saisie majuscules + espaces",
+      "pass": true,
+      "evidence": [
+        "scoring.json",
+        "edge-saisie-majuscules.png"
+      ]
+    },
+    {
+      "label": "Abandon en cours via « ← Épreuve »",
+      "pass": true,
+      "evidence": [
+        "scoring.json",
+        "edge-retour-en-cours.png"
+      ]
+    },
+    {
+      "label": "Réessai après échec",
+      "pass": true,
+      "evidence": [
+        "scoring.json",
+        "edge-echec-reessayer.png",
+        "edge-reprise-reussie.png"
+      ]
+    },
+    {
+      "label": "Dernier exercice d’un obstacle + vidéo de récompense",
+      "pass": true,
+      "evidence": [
+        "full-parcours.json",
+        "parcours-obstacle-1.png",
+        "parcours-obstacle-5.png"
+      ]
+    },
+    {
+      "label": "Double validation (clic + Entrée / double Entrée)",
+      "pass": false,
+      "evidence": [
+        "double-submit.json",
+        "double-submit-saisie.png",
+        "double-submit-trace.png"
+      ],
+      "detail": "2 résultats enregistrés, exercice suivant sauté, 3★ avec 2/6 ; tracé : 2 tentatives et 2 entrées d’historique"
+    },
+    {
+      "label": "Appariement : mauvaises tentatives",
+      "pass": false,
+      "evidence": [
+        "pairing-bug.json",
+        "pairing-2-faux.png",
+        "pairing-5-faux.png"
+      ],
+      "detail": "2 faux → 1★ au lieu de 3★ ; 5 faux → « Presque ! » 55 % alors que les 6 exercices sont finalement réussis"
+    },
+    {
+      "label": "« Recommencer » d’un glisser-déposer",
+      "pass": false,
+      "evidence": [
+        "drag-restart.json",
+        "drag-recommencer.png"
+      ],
+      "detail": "le bouton vide la zone mais l’exercice avance quand même après 1,6 s"
+    },
+    {
+      "label": "Premier écran carte à 320×568",
+      "pass": false,
+      "evidence": [
+        "map-fold.json",
+        "map-fold-320.png"
+      ],
+      "detail": "le seul palier jouable (CP1) commence à 553 px, sous la barre de navigation (491 px) : trois cadenas seulement sont visibles"
+    }
+  ],
+  "errorCounts": {
+    "console": 0,
+    "page": 0,
+    "failed": 0,
+    "bad": 0
+  },
+  "anomalies": [
+    {
+      "severity": "P1",
+      "title": "Double validation : résultats dupliqués, exercice sauté, 3★ avec 2/6",
+      "files": [
+        "app/app.js:401",
+        "app/app.js:403",
+        "app/app.js:441-445",
+        "app/app.js:554-555",
+        "app/app.js:575",
+        "app/app.js:696-702",
+        "app/app.js:705-711"
+      ],
+      "evidence": [
+        "double-submit.json",
+        "double-submit-saisie.png",
+        "double-submit-trace.png",
+        "edge-double-validation.png"
+      ],
+      "impact": "Un double clic sur « Valider » (ou Entrée + clic) enregistre deux résultats et appelle deux fois nextOrFinish : le dernier exercice est sauté et l’épreuve est notée sur 2 réponses (3★). Le double Entrée sur le tracé crée 2 tentatives et 2 lignes d’historique.",
+      "fixHint": "Verrouiller la validation par exercice (flag answered/submitting) et ignorer les appels suivants de handleInput/handleTrace/nextOrFinish."
+    },
+    {
+      "severity": "P1",
+      "title": "Appariement : chaque erreur augmente le dénominateur et durcit le seuil",
+      "files": [
+        "app/app.js:625-629",
+        "app/app.js:708-711"
+      ],
+      "impact": "recordResult(false) est appelé à chaque mauvaise paire sans avancer. Le total devient 6 + nb_erreurs : 2 erreurs → 75 % et 1★ malgré 6 exercices réussis ; 5 erreurs → 55 % et échec (6 < 7) alors que l’enfant a fini tous les exercices.",
+      "evidence": [
+        "pairing-bug.json",
+        "pairing-2-faux.png",
+        "pairing-5-faux.png"
+      ],
+      "fixHint": "Ne pas compter les tentatives d’appariement dans results, ou compter une seule fois l’exercice à la fin ; calculer le seuil sur le nombre d’exercices de l’épreuve."
+    },
+    {
+      "severity": "P2",
+      "title": "Carte à 320×568 : aucun palier jouable visible au premier écran",
+      "files": [
+        "app/app.js:169-186",
+        "app/style.css:26-30"
+      ],
+      "impact": "Les trois premiers villages (Petite/Moyenne/Grande section) sont verrouillés ; CP1, seul jouable, commence à 553 px alors que la barre de navigation est à 491 px. L’enfant voit trois cadenas et doit deviner qu’il faut faire défiler.",
+      "evidence": [
+        "map-fold.json",
+        "map-fold-320.png",
+        "ui-320-map.png"
+      ],
+      "fixHint": "Placer CP1 en tête, ou ajouter un CTA « Commencer » visible, ou réduire la hauteur des cartes verrouillées à 320 px."
+    },
+    {
+      "severity": "P2",
+      "title": "« Recommencer » d’un glisser-déposer ne relance pas l’exercice",
+      "files": [
+        "app/app.js:676",
+        "app/app.js:686-689"
+      ],
+      "impact": "Après une mauvaise réponse, le bouton vide la zone de dépôt mais le nextOrFinish déjà planifié (1,6 s) avance quand même : l’enfant croit recommencer et passe à l’exercice suivant.",
+      "evidence": [
+        "drag-restart.json",
+        "drag-recommencer.png"
+      ],
+      "fixHint": "Annuler le timer et le résultat en attente dans reset(), ou masquer « Recommencer » après validation."
+    },
+    {
+      "severity": "P3",
+      "title": "Jetons d’une lettre plus étroits que 44 px",
+      "files": [
+        "app/style.css:88"
+      ],
+      "impact": "Largeur minimale mesurée 33,1 px (hauteur 48 px). WCAG 2.2 2.5.8 (24 px) est respecté, la recommandation 44×44 ne l’est pas ; sur petit écran le pouce d’un enfant peut rater le jeton.",
+      "evidence": [
+        "targets-focus.json",
+        "ui-320-drag.png"
+      ],
+      "fixHint": "min-width: 44px sur .chip."
+    },
+    {
+      "severity": "P3",
+      "title": "Contraste du texte des cartes verrouillées",
+      "files": [
+        "app/style.css:30",
+        "app/style.css:46",
+        "app/style.css:121",
+        "app/style.css:125"
+      ],
+      "impact": "Opacité .45 → 3.01:1 (titres) et 2.01:1 (sous-titres) sur blanc ; carnet verrouillé à opacity .72 → 3.21:1 pour le libellé « Épisode N sur 5 » (11 px). Cartes non interactives : exemption discutable pour 1.4.3, mais lisibilité faible pour un enfant ou un parent.",
+      "evidence": [
+        "contrast.json",
+        "contrast-unlocked.json",
+        "contrast-carnet-debloque.png",
+        "ui-320-map.png"
+      ],
+      "fixHint": "Opacité .6–.65 ou couleur dédiée aux cartes verrouillées ; ne pas appliquer opacity au texte informatif du carnet."
+    },
+    {
+      "severity": "P3",
+      "title": "Boutons parent de 41–43 px de haut",
+      "files": [
+        "app/style.css:136",
+        "app/style.css:138"
+      ],
+      "impact": "Exporter (43 px) et Réinitialiser (41 px) sous la recommandation 44 px, au-dessus du minimum WCAG 24 px.",
+      "evidence": [
+        "contrast.json",
+        "contrast-parent.png"
+      ],
+      "fixHint": "min-height: 44px sur .primary-btn/.danger-btn."
+    },
+    {
+      "severity": "P3",
+      "title": "Risque de cache obsolète (HTML/JS 1 h + SW cache-first)",
+      "files": [
+        "vercel.json",
+        "app/sw.js:5-6",
+        "app/sw.js:45-58"
+      ],
+      "impact": "index.html, app.js, data.js et style.css sont servis avec public, max-age=3600 ; le SW sert le cache d’abord avec des noms de cache fixes. Une release qui ne modifie pas sw.js peut laisser d’anciens assets en place.",
+      "evidence": [
+        "headers.json",
+        "static.json"
+      ],
+      "fixHint": "Versionner CORE_CACHE à chaque release ou passer les navigations en network-first avec fallback cache."
+    }
+  ],
+  "decision": "SHIP AVEC RÉSERVES",
+  "decisionReason": "Les 8 points fonctionnels et le parcours 75★ passent, mais deux bugs P1 de scoring (double validation, dénominateur d’appariement) et deux P2 d’usage (carte 320 px, « Recommencer ») doivent être corrigés avant diffusion large."
+}

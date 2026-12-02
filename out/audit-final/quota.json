@@ -1,0 +1,88 @@
+{
+  "auditedAt": "2026-12-02T15:37:27.131Z",
+  "scenarios": {
+    "avantChargement": {
+      "loaded": {
+        "hasDebug": true,
+        "villages": 9,
+        "stored": null
+      },
+      "reward": {
+        "title": "Épreuve réussie !",
+        "stars": {
+          "stars": 1,
+          "done": true,
+          "attempts": 1,
+          "lastScore": 67
+        }
+      },
+      "epreuve": {
+        "stars": 1,
+        "mastery": 23,
+        "done": true,
+        "attempts": 1,
+        "lastScore": 67,
+        "lastDurationSec": 8
+      },
+      "starsTop": "★ 1",
+      "parentText": "Obstacle 1 — Les premières syllabes | Épreuves terminées | 1/5 | Étoiles | 1 / 15 | Obstacle franchi | Non | Épisode débloqué | Non | Obstacle 2 — Les voyelles composées | Épreuves terminées | 0/5 | Étoiles | 0 / 15 | Obstacle franchi | Non | Épisode débloqué | Non | Obstacle 3 — Les syllabes inverses | Épreuves terminées | 0/5 | Étoiles | 0 / 15 | Obstacle franchi | Non | Épisode débloqué | Non | Obstacle 4 — Les digrammes | Épreuves terminées | 0/5 | Étoiles | 0 / 15 | Obstacle franchi | Non | Épisode débloqué | Non | Obstacle 5 — Synthèse du CP1 | Épreuves terminées | 0/5 | Étoiles | 0 / 15 | Obstacle franchi | Non | Épisode débloqué | Non | Total | Étoiles totales | 1 | Obstacles franchis | 0/5 | Épreuves jouées | 1 | Temps de jeu cumulé | 0 min | Sessions ouvertes | 1 | Exporter les données (JSON) | Réinitialiser la progression (test) | Educ.ci 1.1.0 · données stockées uniquement sur cet appareil | ⚠ Stockage de l'appareil plein : la progression de cette session ne sera pas conservée.",
+      "warnVisible": 1,
+      "warnColor": "rgb(165, 39, 20)",
+      "afterReload": {
+        "stars": "★ 0",
+        "total": 0
+      },
+      "errors": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "failedRequests": [],
+        "badResponses": []
+      },
+      "screenshot": "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\quota-avant-chargement-parent.png"
+    },
+    "apresChargement": {
+      "reward": {
+        "title": "Épreuve réussie !",
+        "stars": {
+          "stars": 1,
+          "done": true,
+          "attempts": 1,
+          "lastScore": 67
+        }
+      },
+      "epreuve": {
+        "stars": 1,
+        "mastery": 23,
+        "done": true,
+        "attempts": 1,
+        "lastScore": 67,
+        "lastDurationSec": 7
+      },
+      "starsTop": "★ 1",
+      "parentText": "Obstacle 1 — Les premières syllabes | Épreuves terminées | 1/5 | Étoiles | 1 / 15 | Obstacle franchi | Non | Épisode débloqué | Non | Obstacle 2 — Les voyelles composées | Épreuves terminées | 0/5 | Étoiles | 0 / 15 | Obstacle franchi | Non | Épisode débloqué | Non | Obstacle 3 — Les syllabes inverses | Épreuves terminées | 0/5 | Étoiles | 0 / 15 | Obstacle franchi | Non | Épisode débloqué | Non | Obstacle 4 — Les digrammes | Épreuves terminées | 0/5 | Étoiles | 0 / 15 | Obstacle franchi | Non | Épisode débloqué | Non | Obstacle 5 — Synthèse du CP1 | Épreuves terminées | 0/5 | Étoiles | 0 / 15 | Obstacle franchi | Non | Épisode débloqué | Non | Total | Étoiles totales | 1 | Obstacles franchis | 0/5 | Épreuves jouées | 1 | Temps de jeu cumulé | 0 min | Sessions ouvertes | 1 | Exporter les données (JSON) | Réinitialiser la progression (test) | Educ.ci 1.1.0 · données stockées uniquement sur cet appareil | ⚠ Stockage de l'appareil plein : la progression de cette session ne sera pas conservée.",
+      "warnVisible": 1,
+      "errors": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "failedRequests": [],
+        "badResponses": []
+      },
+      "screenshot": "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\quota-apres-chargement-parent.png"
+    }
+  },
+  "summary": {
+    "avant": {
+      "noPageError": true,
+      "noConsoleError": true,
+      "sessionStars": "★ 1",
+      "warningShown": true,
+      "reloadStars": "★ 0"
+    },
+    "apres": {
+      "noPageError": true,
+      "noConsoleError": true,
+      "sessionStars": "★ 1",
+      "warningShown": true
+    }
+  }
+}

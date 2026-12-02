@@ -1,0 +1,88 @@
+{
+  "auditedAt": "2026-12-02T15:42:11.448Z",
+  "scenarios": {
+    "saisieEntreePuisClic": {
+      "exercise": "1.4.5",
+      "resultsJustAfter": [
+        true,
+        true
+      ],
+      "indexJustAfter": 4,
+      "resultsLater": [
+        true,
+        true
+      ],
+      "indexLater": 6,
+      "rewardVisible": true,
+      "rewardTitle": "Épreuve réussie !",
+      "epreuve": {
+        "stars": 3,
+        "mastery": 35,
+        "done": true,
+        "attempts": 1,
+        "lastScore": 100,
+        "lastDurationSec": 1
+      },
+      "screenshot": "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\double-submit-saisie.png",
+      "errors": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "failedRequests": [],
+        "badResponses": []
+      }
+    },
+    "traceDoubleEntree": {
+      "resultsJustAfter": [
+        true,
+        true
+      ],
+      "indexJustAfter": 5,
+      "resultsLater": [
+        true,
+        true
+      ],
+      "indexLater": 7,
+      "attempts": 2,
+      "history": [
+        {
+          "ep": "1.1",
+          "at": 1796226140549,
+          "correct": 2,
+          "total": 2,
+          "seconds": 1,
+          "stars": 3
+        },
+        {
+          "ep": "1.1",
+          "at": 1796226140578,
+          "correct": 2,
+          "total": 2,
+          "seconds": 1,
+          "stars": 3
+        }
+      ],
+      "rewardVisible": 1,
+      "screenshot": "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\double-submit-trace.png",
+      "errors": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "failedRequests": [],
+        "badResponses": []
+      }
+    }
+  },
+  "summary": {
+    "saisie": {
+      "results": 2,
+      "index": 6,
+      "title": "Épreuve réussie !",
+      "stars": 3
+    },
+    "trace": {
+      "results": 2,
+      "index": 7,
+      "attempts": 2,
+      "history": 2
+    }
+  }
+}

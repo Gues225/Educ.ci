@@ -1,0 +1,128 @@
+{
+  "auditedAt": "2026-12-02T15:37:27.134Z",
+  "scenarios": {
+    "deuxFaux": {
+      "wrongs": [
+        {
+          "left": "son /a/",
+          "right": "i",
+          "expected": "a"
+        },
+        {
+          "left": "son /a/",
+          "right": "i",
+          "expected": "a"
+        }
+      ],
+      "afterPairing": {
+        "obstacle": 1,
+        "epreuve": "1.1",
+        "index": 4,
+        "results": [
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          true
+        ],
+        "startedAt": 1796225851788
+      },
+      "rewardTitle": "Épreuve réussie !",
+      "rewardText": "Épreuve réussie ! | Reconnaître les voyelles | ★☆☆ | 75 % de réussite — encore 4 épreuve(s) avant l'épisode. | Continuer",
+      "epreuve": {
+        "stars": 1,
+        "mastery": 26,
+        "done": true,
+        "attempts": 1,
+        "lastScore": 75,
+        "lastDurationSec": 7
+      },
+      "screenshot": "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\pairing-2-faux.png",
+      "errors": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "failedRequests": [],
+        "badResponses": []
+      }
+    },
+    "cinqFaux": {
+      "wrongs": [
+        {
+          "left": "son /a/",
+          "right": "o",
+          "expected": "a"
+        },
+        {
+          "left": "son /a/",
+          "right": "o",
+          "expected": "a"
+        },
+        {
+          "left": "son /a/",
+          "right": "o",
+          "expected": "a"
+        },
+        {
+          "left": "son /a/",
+          "right": "o",
+          "expected": "a"
+        },
+        {
+          "left": "son /a/",
+          "right": "o",
+          "expected": "a"
+        }
+      ],
+      "afterPairing": {
+        "obstacle": 1,
+        "epreuve": "1.1",
+        "index": 4,
+        "results": [
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        "startedAt": 1796225861251
+      },
+      "rewardTitle": "Presque !",
+      "rewardText": "Presque ! | 6 bonne(s) réponse(s) sur 11 | Il en faut 7 pour franchir l'épreuve. Écoute bien, puis réessaie. | Réessayer | Retour au sentier",
+      "epreuve": {
+        "stars": 0,
+        "mastery": 0,
+        "done": false,
+        "attempts": 1,
+        "lastScore": 55,
+        "lastDurationSec": 7
+      },
+      "screenshot": "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\pairing-5-faux.png",
+      "errors": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "failedRequests": [],
+        "badResponses": []
+      }
+    }
+  },
+  "summary": {
+    "deuxFaux": {
+      "title": "Épreuve réussie !",
+      "stars": 1,
+      "score": 75
+    },
+    "cinqFaux": {
+      "title": "Presque !",
+      "stars": 0,
+      "score": 55,
+      "done": false
+    }
+  }
+}

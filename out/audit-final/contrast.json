@@ -1,0 +1,2377 @@
+{
+  "auditedAt": "2026-12-02T15:43:25.585Z",
+  "contrast": {
+    "map": {
+      ".topbar .title": [
+        {
+          "ratio": 16.13,
+          "required": 4.5,
+          "pass": true,
+          "color": "rgb(23, 18, 15)",
+          "background": "rgb(246, 238, 224)",
+          "fontSize": "18px",
+          "fontWeight": 800,
+          "opacity": 1,
+          "large": false,
+          "text": "Educ.ci"
+        }
+      ],
+      ".topbar .stars": [
+        {
+          "ratio": 4.53,
+          "required": 4.5,
+          "pass": true,
+          "color": "rgb(190, 67, 38)",
+          "background": "rgb(246, 238, 224)",
+          "fontSize": "14px",
+          "fontWeight": 700,
+          "opacity": 1,
+          "large": false,
+          "text": "★ 0"
+        }
+      ],
+      ".village .name": [
+        {
+          "ratio": 3.01,
+          "required": 4.5,
+          "pass": false,
+          "color": "rgb(23, 18, 15)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "16px",
+          "fontWeight": 700,
+          "opacity": 0.45,
+          "large": false,
+          "text": "Petite section"
+        },
+        {
+          "ratio": 3.01,
+          "required": 4.5,
+          "pass": false,
+          "color": "rgb(23, 18, 15)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "16px",
+          "fontWeight": 700,
+          "opacity": 0.45,
+          "large": false,
+          "text": "Moyenne section"
+        },
+        {
+          "ratio": 3.01,
+          "required": 4.5,
+          "pass": false,
+          "color": "rgb(23, 18, 15)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "16px",
+          "fontWeight": 700,
+          "opacity": 0.45,
+          "large": false,
+          "text": "Grande section"
+        }
+      ],
+      ".village .sub": [
+        {
+          "ratio": 2.01,
+          "required": 4.5,
+          "pass": false,
+          "color": "rgba(23, 18, 15, 0.68)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "12px",
+          "fontWeight": 400,
+          "opacity": 0.45,
+          "large": false,
+          "text": "Couleurs et formes"
+        },
+        {
+          "ratio": 2.01,
+          "required": 4.5,
+          "pass": false,
+          "color": "rgba(23, 18, 15, 0.68)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "12px",
+          "fontWeight": 400,
+          "opacity": 0.45,
+          "large": false,
+          "text": "Compter et écouter"
+        },
+        {
+          "ratio": 2.01,
+          "required": 4.5,
+          "pass": false,
+          "color": "rgba(23, 18, 15, 0.68)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "12px",
+          "fontWeight": 400,
+          "opacity": 0.45,
+          "large": false,
+          "text": "Sons et syllabes"
+        }
+      ],
+      ".village.locked .name": [
+        {
+          "ratio": 3.01,
+          "required": 4.5,
+          "pass": false,
+          "color": "rgb(23, 18, 15)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "16px",
+          "fontWeight": 700,
+          "opacity": 0.45,
+          "large": false,
+          "text": "Petite section"
+        },
+        {
+          "ratio": 3.01,
+          "required": 4.5,
+          "pass": false,
+          "color": "rgb(23, 18, 15)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "16px",
+          "fontWeight": 700,
+          "opacity": 0.45,
+          "large": false,
+          "text": "Moyenne section"
+        },
+        {
+          "ratio": 3.01,
+          "required": 4.5,
+          "pass": false,
+          "color": "rgb(23, 18, 15)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "16px",
+          "fontWeight": 700,
+          "opacity": 0.45,
+          "large": false,
+          "text": "Grande section"
+        }
+      ],
+      ".village.locked .sub": [
+        {
+          "ratio": 2.01,
+          "required": 4.5,
+          "pass": false,
+          "color": "rgba(23, 18, 15, 0.68)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "12px",
+          "fontWeight": 400,
+          "opacity": 0.45,
+          "large": false,
+          "text": "Couleurs et formes"
+        },
+        {
+          "ratio": 2.01,
+          "required": 4.5,
+          "pass": false,
+          "color": "rgba(23, 18, 15, 0.68)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "12px",
+          "fontWeight": 400,
+          "opacity": 0.45,
+          "large": false,
+          "text": "Compter et écouter"
+        },
+        {
+          "ratio": 2.01,
+          "required": 4.5,
+          "pass": false,
+          "color": "rgba(23, 18, 15, 0.68)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "12px",
+          "fontWeight": 400,
+          "opacity": 0.45,
+          "large": false,
+          "text": "Sons et syllabes"
+        }
+      ],
+      ".obstacle-head h2": [],
+      "#obstacleSub": [],
+      ".epreuve .title": [],
+      ".epreuve .meta": [],
+      ".epreuve .stars": [],
+      ".epreuve.locked .title": [],
+      ".epreuve.locked .meta": [],
+      ".progress": [],
+      ".q": [],
+      ".stimulus": [],
+      ".audio-label": [],
+      ".opt": [],
+      ".pair-item": [],
+      ".chip": [],
+      ".drop": [],
+      "#feedback": [],
+      ".reward h2": [],
+      ".reward .episode": [],
+      ".reward .fragment": [],
+      ".reward-actions button": [],
+      ".reward .badge": [],
+      ".fragment-card .fc-kicker": [],
+      ".fragment-card .fc-phrase": [],
+      ".fragment-card.locked .fc-phrase": [],
+      ".empty": [
+        {
+          "ratio": 6.05,
+          "required": 4.5,
+          "pass": true,
+          "color": "rgba(23, 18, 15, 0.68)",
+          "background": "rgb(246, 238, 224)",
+          "fontSize": "14px",
+          "fontWeight": 400,
+          "opacity": 1,
+          "large": false,
+          "text": "MVP : seul le palier CP1 est jouable pour le test."
+        }
+      ],
+      ".parent h3": [],
+      ".parent .row span": [],
+      ".version": [],
+      ".bottomnav button": [
+        {
+          "ratio": 5.22,
+          "required": 4.5,
+          "pass": true,
+          "color": "rgb(190, 67, 38)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "11px",
+          "fontWeight": 700,
+          "opacity": 1,
+          "large": false,
+          "text": "🗺️Carte"
+        },
+        {
+          "ratio": 6.44,
+          "required": 4.5,
+          "pass": true,
+          "color": "rgba(23, 18, 15, 0.68)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "11px",
+          "fontWeight": 700,
+          "opacity": 1,
+          "large": false,
+          "text": "📖Carnet"
+        },
+        {
+          "ratio": 6.44,
+          "required": 4.5,
+          "pass": true,
+          "color": "rgba(23, 18, 15, 0.68)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "11px",
+          "fontWeight": 700,
+          "opacity": 1,
+          "large": false,
+          "text": "👨‍👩‍👧Parent"
+        }
+      ],
+      ".back": [],
+      ".primary-btn": [],
+      ".danger-btn": []
+    },
+    "obstacleList": {
+      ".topbar .title": [
+        {
+          "ratio": 16.13,
+          "required": 4.5,
+          "pass": true,
+          "color": "rgb(23, 18, 15)",
+          "background": "rgb(246, 238, 224)",
+          "fontSize": "18px",
+          "fontWeight": 800,
+          "opacity": 1,
+          "large": false,
+          "text": "Educ.ci"
+        }
+      ],
+      ".topbar .stars": [
+        {
+          "ratio": 4.53,
+          "required": 4.5,
+          "pass": true,
+          "color": "rgb(190, 67, 38)",
+          "background": "rgb(246, 238, 224)",
+          "fontSize": "14px",
+          "fontWeight": 700,
+          "opacity": 1,
+          "large": false,
+          "text": "★ 0"
+        }
+      ],
+      ".village .name": [],
+      ".village .sub": [],
+      ".village.locked .name": [],
+      ".village.locked .sub": [],
+      ".obstacle-head h2": [
+        {
+          "ratio": 16.13,
+          "required": 3,
+          "pass": true,
+          "color": "rgb(23, 18, 15)",
+          "background": "rgb(246, 238, 224)",
+          "fontSize": "22px",
+          "fontWeight": 800,
+          "opacity": 1,
+          "large": true,
+          "text": "CP1 — Le sentier"
+        }
+      ],
+      "#obstacleSub": [
+        {
+          "ratio": 6.05,
+          "required": 4.5,
+          "pass": true,
+          "color": "rgba(23, 18, 15, 0.68)",
+          "background": "rgb(246, 238, 224)",
+          "fontSize": "13px",
+          "fontWeight": 400,
+          "opacity": 1,
+          "large": false,
+          "text": "5 obstacles · 25 épreuves · 150 exercices"
+        }
+      ],
+      ".epreuve .title": [
+        {
+          "ratio": 18.59,
+          "required": 4.5,
+          "pass": true,
+          "color": "rgb(23, 18, 15)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "15px",
+          "fontWeight": 700,
+          "opacity": 1,
+          "large": false,
+          "text": "Obstacle 1 — Les premières syllabes"
+        },
+        {
+          "ratio": 3.01,
+          "required": 4.5,
+          "pass": false,
+          "color": "rgb(23, 18, 15)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "15px",
+          "fontWeight": 700,
+          "opacity": 0.45,
+          "large": false,
+          "text": "Obstacle 2 — Les voyelles composées"
+        },
+        {
+          "ratio": 3.01,
+          "required": 4.5,
+          "pass": false,
+          "color": "rgb(23, 18, 15)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "15px",
+          "fontWeight": 700,
+          "opacity": 0.45,
+          "large": false,
+          "text": "Obstacle 3 — Les syllabes inverses"
+        }
+      ],
+      ".epreuve .meta": [
+        {
+          "ratio": 6.44,
+          "required": 4.5,
+          "pass": true,
+          "color": "rgba(23, 18, 15, 0.68)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "12px",
+          "fontWeight": 400,
+          "opacity": 1,
+          "large": false,
+          "text": "5 épreuves · 30 exercices"
+        },
+        {
+          "ratio": 2.01,
+          "required": 4.5,
+          "pass": false,
+          "color": "rgba(23, 18, 15, 0.68)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "12px",
+          "fontWeight": 400,
+          "opacity": 0.45,
+          "large": false,
+          "text": "5 épreuves · 30 exercices"
+        },
+        {
+          "ratio": 2.01,
+          "required": 4.5,
+          "pass": false,
+          "color": "rgba(23, 18, 15, 0.68)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "12px",
+          "fontWeight": 400,
+          "opacity": 0.45,
+          "large": false,
+          "text": "5 épreuves · 30 exercices"
+        }
+      ],
+      ".epreuve .stars": [
+        {
+          "ratio": 6.37,
+          "required": 4.5,
+          "pass": true,
+          "color": "rgb(122, 90, 15)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "14px",
+          "fontWeight": 400,
+          "opacity": 1,
+          "large": false,
+          "text": "0★"
+        },
+        {
+          "ratio": 2.03,
+          "required": 4.5,
+          "pass": false,
+          "color": "rgb(122, 90, 15)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "14px",
+          "fontWeight": 400,
+          "opacity": 0.45,
+          "large": false,
+          "text": "0★"
+        },
+        {
+          "ratio": 2.03,
+          "required": 4.5,
+          "pass": false,
+          "color": "rgb(122, 90, 15)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "14px",
+          "fontWeight": 400,
+          "opacity": 0.45,
+          "large": false,
+          "text": "0★"
+        }
+      ],
+      ".epreuve.locked .title": [
+        {
+          "ratio": 3.01,
+          "required": 4.5,
+          "pass": false,
+          "color": "rgb(23, 18, 15)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "15px",
+          "fontWeight": 700,
+          "opacity": 0.45,
+          "large": false,
+          "text": "Obstacle 2 — Les voyelles composées"
+        },
+        {
+          "ratio": 3.01,
+          "required": 4.5,
+          "pass": false,
+          "color": "rgb(23, 18, 15)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "15px",
+          "fontWeight": 700,
+          "opacity": 0.45,
+          "large": false,
+          "text": "Obstacle 3 — Les syllabes inverses"
+        },
+        {
+          "ratio": 3.01,
+          "required": 4.5,
+          "pass": false,
+          "color": "rgb(23, 18, 15)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "15px",
+          "fontWeight": 700,
+          "opacity": 0.45,
+          "large": false,
+          "text": "Obstacle 4 — Les digrammes"
+        }
+      ],
+      ".epreuve.locked .meta": [
+        {
+          "ratio": 2.01,
+          "required": 4.5,
+          "pass": false,
+          "color": "rgba(23, 18, 15, 0.68)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "12px",
+          "fontWeight": 400,
+          "opacity": 0.45,
+          "large": false,
+          "text": "5 épreuves · 30 exercices"
+        },
+        {
+          "ratio": 2.01,
+          "required": 4.5,
+          "pass": false,
+          "color": "rgba(23, 18, 15, 0.68)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "12px",
+          "fontWeight": 400,
+          "opacity": 0.45,
+          "large": false,
+          "text": "5 épreuves · 30 exercices"
+        },
+        {
+          "ratio": 2.01,
+          "required": 4.5,
+          "pass": false,
+          "color": "rgba(23, 18, 15, 0.68)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "12px",
+          "fontWeight": 400,
+          "opacity": 0.45,
+          "large": false,
+          "text": "5 épreuves · 30 exercices"
+        }
+      ],
+      ".progress": [],
+      ".q": [],
+      ".stimulus": [],
+      ".audio-label": [],
+      ".opt": [],
+      ".pair-item": [],
+      ".chip": [],
+      ".drop": [],
+      "#feedback": [],
+      ".reward h2": [],
+      ".reward .episode": [],
+      ".reward .fragment": [],
+      ".reward-actions button": [],
+      ".reward .badge": [],
+      ".fragment-card .fc-kicker": [],
+      ".fragment-card .fc-phrase": [],
+      ".fragment-card.locked .fc-phrase": [],
+      ".empty": [],
+      ".parent h3": [],
+      ".parent .row span": [],
+      ".version": [],
+      ".bottomnav button": [
+        {
+          "ratio": 6.44,
+          "required": 4.5,
+          "pass": true,
+          "color": "rgba(23, 18, 15, 0.68)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "11px",
+          "fontWeight": 700,
+          "opacity": 1,
+          "large": false,
+          "text": "🗺️Carte"
+        },
+        {
+          "ratio": 6.44,
+          "required": 4.5,
+          "pass": true,
+          "color": "rgba(23, 18, 15, 0.68)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "11px",
+          "fontWeight": 700,
+          "opacity": 1,
+          "large": false,
+          "text": "📖Carnet"
+        },
+        {
+          "ratio": 6.44,
+          "required": 4.5,
+          "pass": true,
+          "color": "rgba(23, 18, 15, 0.68)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "11px",
+          "fontWeight": 700,
+          "opacity": 1,
+          "large": false,
+          "text": "👨‍👩‍👧Parent"
+        }
+      ],
+      ".back": [
+        {
+          "ratio": 4.53,
+          "required": 4.5,
+          "pass": true,
+          "color": "rgb(190, 67, 38)",
+          "background": "rgb(246, 238, 224)",
+          "fontSize": "14px",
+          "fontWeight": 700,
+          "opacity": 1,
+          "large": false,
+          "text": "← Carte"
+        }
+      ],
+      ".primary-btn": [],
+      ".danger-btn": []
+    },
+    "epreuveList": {
+      ".topbar .title": [
+        {
+          "ratio": 16.13,
+          "required": 4.5,
+          "pass": true,
+          "color": "rgb(23, 18, 15)",
+          "background": "rgb(246, 238, 224)",
+          "fontSize": "18px",
+          "fontWeight": 800,
+          "opacity": 1,
+          "large": false,
+          "text": "Educ.ci"
+        }
+      ],
+      ".topbar .stars": [
+        {
+          "ratio": 4.53,
+          "required": 4.5,
+          "pass": true,
+          "color": "rgb(190, 67, 38)",
+          "background": "rgb(246, 238, 224)",
+          "fontSize": "14px",
+          "fontWeight": 700,
+          "opacity": 1,
+          "large": false,
+          "text": "★ 0"
+        }
+      ],
+      ".village .name": [],
+      ".village .sub": [],
+      ".village.locked .name": [],
+      ".village.locked .sub": [],
+      ".obstacle-head h2": [
+        {
+          "ratio": 16.13,
+          "required": 3,
+          "pass": true,
+          "color": "rgb(23, 18, 15)",
+          "background": "rgb(246, 238, 224)",
+          "fontSize": "22px",
+          "fontWeight": 800,
+          "opacity": 1,
+          "large": true,
+          "text": "Obstacle 1 — Les premières syllabes"
+        }
+      ],
+      "#obstacleSub": [
+        {
+          "ratio": 6.05,
+          "required": 4.5,
+          "pass": true,
+          "color": "rgba(23, 18, 15, 0.68)",
+          "background": "rgb(246, 238, 224)",
+          "fontSize": "13px",
+          "fontWeight": 400,
+          "opacity": 1,
+          "large": false,
+          "text": "Lecture des premières syllabes"
+        }
+      ],
+      ".epreuve .title": [
+        {
+          "ratio": 18.59,
+          "required": 4.5,
+          "pass": true,
+          "color": "rgb(23, 18, 15)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "15px",
+          "fontWeight": 700,
+          "opacity": 1,
+          "large": false,
+          "text": "1.1 — Reconnaître les voyelles"
+        },
+        {
+          "ratio": 3.01,
+          "required": 4.5,
+          "pass": false,
+          "color": "rgb(23, 18, 15)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "15px",
+          "fontWeight": 700,
+          "opacity": 0.45,
+          "large": false,
+          "text": "1.2 — Reconnaître les consonnes m, p, t, s"
+        },
+        {
+          "ratio": 3.01,
+          "required": 4.5,
+          "pass": false,
+          "color": "rgb(23, 18, 15)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "15px",
+          "fontWeight": 700,
+          "opacity": 0.45,
+          "large": false,
+          "text": "1.3 — Former des syllabes"
+        }
+      ],
+      ".epreuve .meta": [
+        {
+          "ratio": 6.44,
+          "required": 4.5,
+          "pass": true,
+          "color": "rgba(23, 18, 15, 0.68)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "12px",
+          "fontWeight": 400,
+          "opacity": 1,
+          "large": false,
+          "text": "6 exercices · 4 min"
+        },
+        {
+          "ratio": 2.01,
+          "required": 4.5,
+          "pass": false,
+          "color": "rgba(23, 18, 15, 0.68)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "12px",
+          "fontWeight": 400,
+          "opacity": 0.45,
+          "large": false,
+          "text": "6 exercices · 4 min"
+        },
+        {
+          "ratio": 2.01,
+          "required": 4.5,
+          "pass": false,
+          "color": "rgba(23, 18, 15, 0.68)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "12px",
+          "fontWeight": 400,
+          "opacity": 0.45,
+          "large": false,
+          "text": "6 exercices · 4 min"
+        }
+      ],
+      ".epreuve .stars": [
+        {
+          "ratio": 6.37,
+          "required": 4.5,
+          "pass": true,
+          "color": "rgb(122, 90, 15)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "14px",
+          "fontWeight": 400,
+          "opacity": 1,
+          "large": false,
+          "text": "☆☆☆"
+        },
+        {
+          "ratio": 2.03,
+          "required": 4.5,
+          "pass": false,
+          "color": "rgb(122, 90, 15)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "14px",
+          "fontWeight": 400,
+          "opacity": 0.45,
+          "large": false,
+          "text": "☆☆☆"
+        },
+        {
+          "ratio": 2.03,
+          "required": 4.5,
+          "pass": false,
+          "color": "rgb(122, 90, 15)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "14px",
+          "fontWeight": 400,
+          "opacity": 0.45,
+          "large": false,
+          "text": "☆☆☆"
+        }
+      ],
+      ".epreuve.locked .title": [
+        {
+          "ratio": 3.01,
+          "required": 4.5,
+          "pass": false,
+          "color": "rgb(23, 18, 15)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "15px",
+          "fontWeight": 700,
+          "opacity": 0.45,
+          "large": false,
+          "text": "1.2 — Reconnaître les consonnes m, p, t, s"
+        },
+        {
+          "ratio": 3.01,
+          "required": 4.5,
+          "pass": false,
+          "color": "rgb(23, 18, 15)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "15px",
+          "fontWeight": 700,
+          "opacity": 0.45,
+          "large": false,
+          "text": "1.3 — Former des syllabes"
+        },
+        {
+          "ratio": 3.01,
+          "required": 4.5,
+          "pass": false,
+          "color": "rgb(23, 18, 15)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "15px",
+          "fontWeight": 700,
+          "opacity": 0.45,
+          "large": false,
+          "text": "1.4 — Lire des mots simples"
+        }
+      ],
+      ".epreuve.locked .meta": [
+        {
+          "ratio": 2.01,
+          "required": 4.5,
+          "pass": false,
+          "color": "rgba(23, 18, 15, 0.68)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "12px",
+          "fontWeight": 400,
+          "opacity": 0.45,
+          "large": false,
+          "text": "6 exercices · 4 min"
+        },
+        {
+          "ratio": 2.01,
+          "required": 4.5,
+          "pass": false,
+          "color": "rgba(23, 18, 15, 0.68)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "12px",
+          "fontWeight": 400,
+          "opacity": 0.45,
+          "large": false,
+          "text": "6 exercices · 4 min"
+        },
+        {
+          "ratio": 2.01,
+          "required": 4.5,
+          "pass": false,
+          "color": "rgba(23, 18, 15, 0.68)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "12px",
+          "fontWeight": 400,
+          "opacity": 0.45,
+          "large": false,
+          "text": "6 exercices · 4 min"
+        }
+      ],
+      ".progress": [],
+      ".q": [],
+      ".stimulus": [],
+      ".audio-label": [],
+      ".opt": [],
+      ".pair-item": [],
+      ".chip": [],
+      ".drop": [],
+      "#feedback": [],
+      ".reward h2": [],
+      ".reward .episode": [],
+      ".reward .fragment": [],
+      ".reward-actions button": [],
+      ".reward .badge": [],
+      ".fragment-card .fc-kicker": [],
+      ".fragment-card .fc-phrase": [],
+      ".fragment-card.locked .fc-phrase": [],
+      ".empty": [],
+      ".parent h3": [],
+      ".parent .row span": [],
+      ".version": [],
+      ".bottomnav button": [
+        {
+          "ratio": 6.44,
+          "required": 4.5,
+          "pass": true,
+          "color": "rgba(23, 18, 15, 0.68)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "11px",
+          "fontWeight": 700,
+          "opacity": 1,
+          "large": false,
+          "text": "🗺️Carte"
+        },
+        {
+          "ratio": 6.44,
+          "required": 4.5,
+          "pass": true,
+          "color": "rgba(23, 18, 15, 0.68)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "11px",
+          "fontWeight": 700,
+          "opacity": 1,
+          "large": false,
+          "text": "📖Carnet"
+        },
+        {
+          "ratio": 6.44,
+          "required": 4.5,
+          "pass": true,
+          "color": "rgba(23, 18, 15, 0.68)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "11px",
+          "fontWeight": 700,
+          "opacity": 1,
+          "large": false,
+          "text": "👨‍👩‍👧Parent"
+        }
+      ],
+      ".back": [
+        {
+          "ratio": 4.53,
+          "required": 4.5,
+          "pass": true,
+          "color": "rgb(190, 67, 38)",
+          "background": "rgb(246, 238, 224)",
+          "fontSize": "14px",
+          "fontWeight": 700,
+          "opacity": 1,
+          "large": false,
+          "text": "← Carte"
+        }
+      ],
+      ".primary-btn": [],
+      ".danger-btn": []
+    },
+    "exercise": {
+      ".topbar .title": [
+        {
+          "ratio": 16.13,
+          "required": 4.5,
+          "pass": true,
+          "color": "rgb(23, 18, 15)",
+          "background": "rgb(246, 238, 224)",
+          "fontSize": "18px",
+          "fontWeight": 800,
+          "opacity": 1,
+          "large": false,
+          "text": "Educ.ci"
+        }
+      ],
+      ".topbar .stars": [
+        {
+          "ratio": 4.53,
+          "required": 4.5,
+          "pass": true,
+          "color": "rgb(190, 67, 38)",
+          "background": "rgb(246, 238, 224)",
+          "fontSize": "14px",
+          "fontWeight": 700,
+          "opacity": 1,
+          "large": false,
+          "text": "★ 0"
+        }
+      ],
+      ".village .name": [],
+      ".village .sub": [],
+      ".village.locked .name": [],
+      ".village.locked .sub": [],
+      ".obstacle-head h2": [],
+      "#obstacleSub": [],
+      ".epreuve .title": [],
+      ".epreuve .meta": [],
+      ".epreuve .stars": [],
+      ".epreuve.locked .title": [],
+      ".epreuve.locked .meta": [],
+      ".progress": [
+        {
+          "ratio": 6.44,
+          "required": 4.5,
+          "pass": true,
+          "color": "rgba(23, 18, 15, 0.68)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "12px",
+          "fontWeight": 400,
+          "opacity": 1,
+          "large": false,
+          "text": "Exercice 1 / 6"
+        }
+      ],
+      ".q": [
+        {
+          "ratio": 18.59,
+          "required": 3,
+          "pass": true,
+          "color": "rgb(23, 18, 15)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "20px",
+          "fontWeight": 700,
+          "opacity": 1,
+          "large": true,
+          "text": "Écoute bien le son. Quelle lettre entends-tu ?"
+        }
+      ],
+      ".stimulus": [],
+      ".audio-label": [
+        {
+          "ratio": 18.59,
+          "required": 4.5,
+          "pass": true,
+          "color": "rgb(23, 18, 15)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "18px",
+          "fontWeight": 700,
+          "opacity": 1,
+          "large": false,
+          "text": "Écouter le son"
+        }
+      ],
+      ".opt": [
+        {
+          "ratio": 18.22,
+          "required": 4.5,
+          "pass": true,
+          "color": "rgb(0, 0, 0)",
+          "background": "rgb(246, 238, 224)",
+          "fontSize": "18px",
+          "fontWeight": 600,
+          "opacity": 1,
+          "large": false,
+          "text": "a"
+        },
+        {
+          "ratio": 18.22,
+          "required": 4.5,
+          "pass": true,
+          "color": "rgb(0, 0, 0)",
+          "background": "rgb(246, 238, 224)",
+          "fontSize": "18px",
+          "fontWeight": 600,
+          "opacity": 1,
+          "large": false,
+          "text": "i"
+        },
+        {
+          "ratio": 18.22,
+          "required": 4.5,
+          "pass": true,
+          "color": "rgb(0, 0, 0)",
+          "background": "rgb(246, 238, 224)",
+          "fontSize": "18px",
+          "fontWeight": 600,
+          "opacity": 1,
+          "large": false,
+          "text": "u"
+        }
+      ],
+      ".pair-item": [],
+      ".chip": [],
+      ".drop": [],
+      "#feedback": [],
+      ".reward h2": [],
+      ".reward .episode": [],
+      ".reward .fragment": [],
+      ".reward-actions button": [],
+      ".reward .badge": [],
+      ".fragment-card .fc-kicker": [],
+      ".fragment-card .fc-phrase": [],
+      ".fragment-card.locked .fc-phrase": [],
+      ".empty": [],
+      ".parent h3": [],
+      ".parent .row span": [],
+      ".version": [],
+      ".bottomnav button": [
+        {
+          "ratio": 6.44,
+          "required": 4.5,
+          "pass": true,
+          "color": "rgba(23, 18, 15, 0.68)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "11px",
+          "fontWeight": 700,
+          "opacity": 1,
+          "large": false,
+          "text": "🗺️Carte"
+        },
+        {
+          "ratio": 6.44,
+          "required": 4.5,
+          "pass": true,
+          "color": "rgba(23, 18, 15, 0.68)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "11px",
+          "fontWeight": 700,
+          "opacity": 1,
+          "large": false,
+          "text": "📖Carnet"
+        },
+        {
+          "ratio": 6.44,
+          "required": 4.5,
+          "pass": true,
+          "color": "rgba(23, 18, 15, 0.68)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "11px",
+          "fontWeight": 700,
+          "opacity": 1,
+          "large": false,
+          "text": "👨‍👩‍👧Parent"
+        }
+      ],
+      ".back": [
+        {
+          "ratio": 4.53,
+          "required": 4.5,
+          "pass": true,
+          "color": "rgb(190, 67, 38)",
+          "background": "rgb(246, 238, 224)",
+          "fontSize": "14px",
+          "fontWeight": 700,
+          "opacity": 1,
+          "large": false,
+          "text": "← Épreuve"
+        }
+      ],
+      ".primary-btn": [],
+      ".danger-btn": []
+    },
+    "feedbackKO": {
+      "#feedback": [
+        {
+          "ratio": 6.33,
+          "required": 4.5,
+          "pass": true,
+          "color": "rgb(165, 39, 20)",
+          "background": "rgb(253, 236, 234)",
+          "fontSize": "14px",
+          "fontWeight": 400,
+          "opacity": 1,
+          "large": false,
+          "text": "✗ Le son /a/ ouvre la bouche bien grande, comme po"
+        }
+      ]
+    },
+    "feedbackOK": {
+      "#feedback": [
+        {
+          "ratio": 6.33,
+          "required": 4.5,
+          "pass": true,
+          "color": "rgb(165, 39, 20)",
+          "background": "rgb(253, 236, 234)",
+          "fontSize": "14px",
+          "fontWeight": 400,
+          "opacity": 1,
+          "large": false,
+          "text": "✗ Le son /i/ se fait avec les dents serrées et un "
+        }
+      ]
+    },
+    "reward": {
+      ".topbar .title": [
+        {
+          "ratio": 16.13,
+          "required": 4.5,
+          "pass": true,
+          "color": "rgb(23, 18, 15)",
+          "background": "rgb(246, 238, 224)",
+          "fontSize": "18px",
+          "fontWeight": 800,
+          "opacity": 1,
+          "large": false,
+          "text": "Educ.ci"
+        }
+      ],
+      ".topbar .stars": [
+        {
+          "ratio": 4.53,
+          "required": 4.5,
+          "pass": true,
+          "color": "rgb(190, 67, 38)",
+          "background": "rgb(246, 238, 224)",
+          "fontSize": "14px",
+          "fontWeight": 700,
+          "opacity": 1,
+          "large": false,
+          "text": "★ 0"
+        }
+      ],
+      ".village .name": [],
+      ".village .sub": [],
+      ".village.locked .name": [],
+      ".village.locked .sub": [],
+      ".obstacle-head h2": [],
+      "#obstacleSub": [],
+      ".epreuve .title": [],
+      ".epreuve .meta": [],
+      ".epreuve .stars": [],
+      ".epreuve.locked .title": [],
+      ".epreuve.locked .meta": [],
+      ".progress": [],
+      ".q": [],
+      ".stimulus": [],
+      ".audio-label": [],
+      ".opt": [],
+      ".pair-item": [],
+      ".chip": [],
+      ".drop": [],
+      "#feedback": [],
+      ".reward h2": [
+        {
+          "ratio": 8.77,
+          "required": 3,
+          "pass": true,
+          "color": "rgb(227, 178, 60)",
+          "background": "rgb(12, 27, 51)",
+          "fontSize": "26px",
+          "fontWeight": 800,
+          "opacity": 1,
+          "large": true,
+          "text": "Épreuve réussie !"
+        }
+      ],
+      ".reward .episode": [
+        {
+          "ratio": 11.02,
+          "required": 4.5,
+          "pass": true,
+          "color": "rgb(246, 238, 224)",
+          "background": "rgb(12, 27, 51)",
+          "fontSize": "18px",
+          "fontWeight": 400,
+          "opacity": 0.85,
+          "large": false,
+          "text": "Reconnaître les voyelles"
+        }
+      ],
+      ".reward .fragment": [
+        {
+          "ratio": 12.22,
+          "required": 4.5,
+          "pass": true,
+          "color": "rgb(246, 238, 224)",
+          "background": "rgb(31, 44, 65)",
+          "fontSize": "14px",
+          "fontWeight": 400,
+          "opacity": 1,
+          "large": false,
+          "text": "0 % de réussite — encore 5 épreuve(s) avant l'épis"
+        }
+      ],
+      ".reward-actions button": [
+        {
+          "ratio": 9.47,
+          "required": 4.5,
+          "pass": true,
+          "color": "rgb(23, 18, 15)",
+          "background": "rgb(227, 178, 60)",
+          "fontSize": "15px",
+          "fontWeight": 800,
+          "opacity": 1,
+          "large": false,
+          "text": "Continuer"
+        }
+      ],
+      ".reward .badge": [],
+      ".fragment-card .fc-kicker": [],
+      ".fragment-card .fc-phrase": [],
+      ".fragment-card.locked .fc-phrase": [],
+      ".empty": [],
+      ".parent h3": [],
+      ".parent .row span": [],
+      ".version": [],
+      ".bottomnav button": [
+        {
+          "ratio": 6.44,
+          "required": 4.5,
+          "pass": true,
+          "color": "rgba(23, 18, 15, 0.68)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "11px",
+          "fontWeight": 700,
+          "opacity": 1,
+          "large": false,
+          "text": "🗺️Carte"
+        },
+        {
+          "ratio": 6.44,
+          "required": 4.5,
+          "pass": true,
+          "color": "rgba(23, 18, 15, 0.68)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "11px",
+          "fontWeight": 700,
+          "opacity": 1,
+          "large": false,
+          "text": "📖Carnet"
+        },
+        {
+          "ratio": 6.44,
+          "required": 4.5,
+          "pass": true,
+          "color": "rgba(23, 18, 15, 0.68)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "11px",
+          "fontWeight": 700,
+          "opacity": 1,
+          "large": false,
+          "text": "👨‍👩‍👧Parent"
+        }
+      ],
+      ".back": [],
+      ".primary-btn": [],
+      ".danger-btn": []
+    },
+    "carnet": {
+      ".topbar .title": [
+        {
+          "ratio": 16.13,
+          "required": 4.5,
+          "pass": true,
+          "color": "rgb(23, 18, 15)",
+          "background": "rgb(246, 238, 224)",
+          "fontSize": "18px",
+          "fontWeight": 800,
+          "opacity": 1,
+          "large": false,
+          "text": "Educ.ci"
+        }
+      ],
+      ".topbar .stars": [
+        {
+          "ratio": 4.53,
+          "required": 4.5,
+          "pass": true,
+          "color": "rgb(190, 67, 38)",
+          "background": "rgb(246, 238, 224)",
+          "fontSize": "14px",
+          "fontWeight": 700,
+          "opacity": 1,
+          "large": false,
+          "text": "★ 0"
+        }
+      ],
+      ".village .name": [],
+      ".village .sub": [],
+      ".village.locked .name": [],
+      ".village.locked .sub": [],
+      ".obstacle-head h2": [],
+      "#obstacleSub": [],
+      ".epreuve .title": [],
+      ".epreuve .meta": [],
+      ".epreuve .stars": [],
+      ".epreuve.locked .title": [],
+      ".epreuve.locked .meta": [],
+      ".progress": [],
+      ".q": [],
+      ".stimulus": [],
+      ".audio-label": [],
+      ".opt": [],
+      ".pair-item": [],
+      ".chip": [],
+      ".drop": [],
+      "#feedback": [],
+      ".reward h2": [],
+      ".reward .episode": [],
+      ".reward .fragment": [],
+      ".reward-actions button": [],
+      ".reward .badge": [],
+      ".fragment-card .fc-kicker": [],
+      ".fragment-card .fc-phrase": [],
+      ".fragment-card.locked .fc-phrase": [],
+      ".empty": [],
+      ".parent h3": [],
+      ".parent .row span": [],
+      ".version": [],
+      ".bottomnav button": [
+        {
+          "ratio": 6.44,
+          "required": 4.5,
+          "pass": true,
+          "color": "rgba(23, 18, 15, 0.68)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "11px",
+          "fontWeight": 700,
+          "opacity": 1,
+          "large": false,
+          "text": "🗺️Carte"
+        },
+        {
+          "ratio": 5.22,
+          "required": 4.5,
+          "pass": true,
+          "color": "rgb(190, 67, 38)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "11px",
+          "fontWeight": 700,
+          "opacity": 1,
+          "large": false,
+          "text": "📖Carnet"
+        },
+        {
+          "ratio": 6.44,
+          "required": 4.5,
+          "pass": true,
+          "color": "rgba(23, 18, 15, 0.68)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "11px",
+          "fontWeight": 700,
+          "opacity": 1,
+          "large": false,
+          "text": "👨‍👩‍👧Parent"
+        }
+      ],
+      ".back": [],
+      ".primary-btn": [],
+      ".danger-btn": []
+    },
+    "parent": {
+      ".topbar .title": [
+        {
+          "ratio": 16.13,
+          "required": 4.5,
+          "pass": true,
+          "color": "rgb(23, 18, 15)",
+          "background": "rgb(246, 238, 224)",
+          "fontSize": "18px",
+          "fontWeight": 800,
+          "opacity": 1,
+          "large": false,
+          "text": "Educ.ci"
+        }
+      ],
+      ".topbar .stars": [
+        {
+          "ratio": 4.53,
+          "required": 4.5,
+          "pass": true,
+          "color": "rgb(190, 67, 38)",
+          "background": "rgb(246, 238, 224)",
+          "fontSize": "14px",
+          "fontWeight": 700,
+          "opacity": 1,
+          "large": false,
+          "text": "★ 0"
+        }
+      ],
+      ".village .name": [],
+      ".village .sub": [],
+      ".village.locked .name": [],
+      ".village.locked .sub": [],
+      ".obstacle-head h2": [],
+      "#obstacleSub": [],
+      ".epreuve .title": [],
+      ".epreuve .meta": [],
+      ".epreuve .stars": [],
+      ".epreuve.locked .title": [],
+      ".epreuve.locked .meta": [],
+      ".progress": [],
+      ".q": [],
+      ".stimulus": [],
+      ".audio-label": [],
+      ".opt": [],
+      ".pair-item": [],
+      ".chip": [],
+      ".drop": [],
+      "#feedback": [],
+      ".reward h2": [],
+      ".reward .episode": [],
+      ".reward .fragment": [],
+      ".reward-actions button": [],
+      ".reward .badge": [],
+      ".fragment-card .fc-kicker": [],
+      ".fragment-card .fc-phrase": [],
+      ".fragment-card.locked .fc-phrase": [],
+      ".empty": [],
+      ".parent h3": [
+        {
+          "ratio": 18.59,
+          "required": 4.5,
+          "pass": true,
+          "color": "rgb(23, 18, 15)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "16px",
+          "fontWeight": 800,
+          "opacity": 1,
+          "large": false,
+          "text": "Obstacle 1 — Les premières syllabes"
+        },
+        {
+          "ratio": 18.59,
+          "required": 4.5,
+          "pass": true,
+          "color": "rgb(23, 18, 15)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "16px",
+          "fontWeight": 800,
+          "opacity": 1,
+          "large": false,
+          "text": "Obstacle 2 — Les voyelles composées"
+        },
+        {
+          "ratio": 18.59,
+          "required": 4.5,
+          "pass": true,
+          "color": "rgb(23, 18, 15)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "16px",
+          "fontWeight": 800,
+          "opacity": 1,
+          "large": false,
+          "text": "Obstacle 3 — Les syllabes inverses"
+        }
+      ],
+      ".parent .row span": [
+        {
+          "ratio": 18.59,
+          "required": 4.5,
+          "pass": true,
+          "color": "rgb(23, 18, 15)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "14px",
+          "fontWeight": 400,
+          "opacity": 1,
+          "large": false,
+          "text": "Épreuves terminées"
+        },
+        {
+          "ratio": 18.59,
+          "required": 4.5,
+          "pass": true,
+          "color": "rgb(23, 18, 15)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "14px",
+          "fontWeight": 400,
+          "opacity": 1,
+          "large": false,
+          "text": "0/5"
+        },
+        {
+          "ratio": 18.59,
+          "required": 4.5,
+          "pass": true,
+          "color": "rgb(23, 18, 15)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "14px",
+          "fontWeight": 400,
+          "opacity": 1,
+          "large": false,
+          "text": "Étoiles"
+        }
+      ],
+      ".version": [
+        {
+          "ratio": 6.05,
+          "required": 4.5,
+          "pass": true,
+          "color": "rgba(23, 18, 15, 0.68)",
+          "background": "rgb(246, 238, 224)",
+          "fontSize": "11px",
+          "fontWeight": 400,
+          "opacity": 1,
+          "large": false,
+          "text": "Educ.ci 1.1.0 · données stockées uniquement sur ce"
+        }
+      ],
+      ".bottomnav button": [
+        {
+          "ratio": 6.44,
+          "required": 4.5,
+          "pass": true,
+          "color": "rgba(23, 18, 15, 0.68)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "11px",
+          "fontWeight": 700,
+          "opacity": 1,
+          "large": false,
+          "text": "🗺️Carte"
+        },
+        {
+          "ratio": 6.44,
+          "required": 4.5,
+          "pass": true,
+          "color": "rgba(23, 18, 15, 0.68)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "11px",
+          "fontWeight": 700,
+          "opacity": 1,
+          "large": false,
+          "text": "📖Carnet"
+        },
+        {
+          "ratio": 5.22,
+          "required": 4.5,
+          "pass": true,
+          "color": "rgb(190, 67, 38)",
+          "background": "rgb(255, 255, 255)",
+          "fontSize": "11px",
+          "fontWeight": 700,
+          "opacity": 1,
+          "large": false,
+          "text": "👨‍👩‍👧Parent"
+        }
+      ],
+      ".back": [],
+      ".primary-btn": [
+        {
+          "ratio": 13.03,
+          "required": 4.5,
+          "pass": true,
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(22, 48, 92)",
+          "fontSize": "14px",
+          "fontWeight": 700,
+          "opacity": 1,
+          "large": false,
+          "text": "Exporter les données (JSON)"
+        }
+      ],
+      ".danger-btn": [
+        {
+          "ratio": 6.33,
+          "required": 4.5,
+          "pass": true,
+          "color": "rgb(165, 39, 20)",
+          "background": "rgb(253, 236, 234)",
+          "fontSize": "13px",
+          "fontWeight": 700,
+          "opacity": 1,
+          "large": false,
+          "text": "Réinitialiser la progression (test)"
+        }
+      ]
+    }
+  },
+  "targets": {
+    "map": {
+      ".village": [
+        {
+          "w": 320,
+          "h": 88,
+          "text": "🔒\n      Petite sectionCouleur",
+          "disabled": false
+        },
+        {
+          "w": 320,
+          "h": 88,
+          "text": "🔒\n      Moyenne sectionCompte",
+          "disabled": false
+        },
+        {
+          "w": 320,
+          "h": 88,
+          "text": "🔒\n      Grande sectionSons et",
+          "disabled": false
+        },
+        {
+          "w": 320,
+          "h": 88,
+          "text": "📖\n      CP1Les premières syll",
+          "disabled": false
+        },
+        {
+          "w": 320,
+          "h": 88,
+          "text": "🔒\n      CP2Lecture courante",
+          "disabled": false
+        },
+        {
+          "w": 320,
+          "h": 88,
+          "text": "🔒\n      CE1Récits et opératio",
+          "disabled": false
+        },
+        {
+          "w": 320,
+          "h": 88,
+          "text": "🔒\n      CE2Grammaire et probl",
+          "disabled": false
+        },
+        {
+          "w": 320,
+          "h": 88,
+          "text": "🔒\n      CM1Fractions et conju",
+          "disabled": false
+        },
+        {
+          "w": 320,
+          "h": 88,
+          "text": "🔒\n      CM2Synthèse et brevet",
+          "disabled": false
+        }
+      ],
+      ".bottomnav button": [
+        {
+          "w": 130,
+          "h": 60,
+          "text": "🗺️Carte",
+          "disabled": false
+        },
+        {
+          "w": 130,
+          "h": 60,
+          "text": "📖Carnet",
+          "disabled": false
+        },
+        {
+          "w": 130,
+          "h": 60,
+          "text": "👨‍👩‍👧Parent",
+          "disabled": false
+        }
+      ]
+    },
+    "obstacleList": {
+      ".epreuve button": [
+        {
+          "w": 69.8,
+          "h": 48,
+          "text": "Jouer",
+          "disabled": false
+        }
+      ],
+      ".back": [
+        {
+          "w": 71.2,
+          "h": 48,
+          "text": "← Carte",
+          "disabled": false
+        }
+      ]
+    },
+    "epreuveList": {
+      ".epreuve button": [
+        {
+          "w": 109.2,
+          "h": 48,
+          "text": "Commencer",
+          "disabled": false
+        }
+      ],
+      ".back": [
+        {
+          "w": 71.2,
+          "h": 48,
+          "text": "← Carte",
+          "disabled": false
+        }
+      ]
+    },
+    "exercise": {
+      ".opt": [
+        {
+          "w": 148,
+          "h": 56,
+          "text": "a",
+          "disabled": false
+        },
+        {
+          "w": 148,
+          "h": 56,
+          "text": "i",
+          "disabled": false
+        },
+        {
+          "w": 148,
+          "h": 56,
+          "text": "u",
+          "disabled": false
+        },
+        {
+          "w": 148,
+          "h": 56,
+          "text": "o",
+          "disabled": false
+        }
+      ],
+      ".audio-btn": [
+        {
+          "w": 64,
+          "h": 64,
+          "text": "🔊",
+          "disabled": false
+        }
+      ],
+      ".back": [
+        {
+          "w": 88.7,
+          "h": 48,
+          "text": "← Épreuve",
+          "disabled": false
+        }
+      ]
+    },
+    "reward": {
+      ".reward-actions button": [
+        {
+          "w": 306,
+          "h": 44,
+          "text": "Continuer",
+          "disabled": false
+        }
+      ]
+    },
+    "carnet": {
+      ".bottomnav button": [
+        {
+          "w": 130,
+          "h": 60,
+          "text": "🗺️Carte",
+          "disabled": false
+        },
+        {
+          "w": 130,
+          "h": 60,
+          "text": "📖Carnet",
+          "disabled": false
+        },
+        {
+          "w": 130,
+          "h": 60,
+          "text": "👨‍👩‍👧Parent",
+          "disabled": false
+        }
+      ]
+    },
+    "parent": {
+      ".primary-btn": [
+        {
+          "w": 354,
+          "h": 43,
+          "text": "Exporter les données (JSON)",
+          "disabled": false
+        }
+      ],
+      ".danger-btn": [
+        {
+          "w": 354,
+          "h": 41,
+          "text": "Réinitialiser la progression (",
+          "disabled": false
+        }
+      ]
+    }
+  },
+  "errors": {
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": [],
+    "badResponses": []
+  },
+  "feedbackKO": {
+    "text": "✗ Le son /a/ ouvre la bouche bien grande, comme pour dire « ah ! ».",
+    "screenshot": "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\contrast-feedback-ko.png"
+  },
+  "feedbackOK": {
+    "text": "✗ Le son /i/ se fait avec les dents serrées et un sourire, comme dans « ici ».",
+    "screenshot": "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\contrast-feedback-ok.png"
+  },
+  "rewardScreenshot": "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\contrast-reward.png",
+  "carnetScreenshot": "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\contrast-carnet.png",
+  "parentText": "Obstacle 1 — Les premières syllabes | Épreuves terminées | 0/5 | Étoiles | 0 / 15 | Obstacle franchi | Non | Épisode débloqué | Non | Obstacle 2 — Les voyelles composées | Épreuves terminées | 0/5 | Étoiles | 0 / 15 | Obstacle franchi | Non | Épisode débloqué | Non | Obstacle 3 — Les syllabes inverses | Épreuves terminées | 0/5 | Étoiles | 0 / 15 | Obstacle franchi | Non | Épisode débloqué | Non | Obstacle 4 — Les digrammes | Épreuves terminées | 0/5 | Étoiles | 0 / 15 | Obstacle franchi | Non | Épisode débloqué | Non | Obstacle 5 — Synthèse du CP1 | Épreuves terminées | 0/5 | Étoiles | 0 / 15 | Obstacle franchi | Non | Épisode débloqué | Non | Total | Étoiles totales | 0 | Obstacles franchis | 0/5 | Épreuves jouées | 0 | Temps de jeu cumulé | 0 min | Sessions ouvertes | 1 | Exporter les données (JSON) | Réinitialiser la progression (test) | Educ.ci 1.1.0 · données stockées uniquement sur cet appareil",
+  "parentScreenshot": "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\contrast-parent.png",
+  "summary": {
+    "contrastFails": [
+      {
+        "screen": "map",
+        "sel": ".village .name",
+        "ratio": 3.01,
+        "required": 4.5,
+        "pass": false,
+        "color": "rgb(23, 18, 15)",
+        "background": "rgb(255, 255, 255)",
+        "fontSize": "16px",
+        "fontWeight": 700,
+        "opacity": 0.45,
+        "large": false,
+        "text": "Petite section"
+      },
+      {
+        "screen": "map",
+        "sel": ".village .name",
+        "ratio": 3.01,
+        "required": 4.5,
+        "pass": false,
+        "color": "rgb(23, 18, 15)",
+        "background": "rgb(255, 255, 255)",
+        "fontSize": "16px",
+        "fontWeight": 700,
+        "opacity": 0.45,
+        "large": false,
+        "text": "Moyenne section"
+      },
+      {
+        "screen": "map",
+        "sel": ".village .name",
+        "ratio": 3.01,
+        "required": 4.5,
+        "pass": false,
+        "color": "rgb(23, 18, 15)",
+        "background": "rgb(255, 255, 255)",
+        "fontSize": "16px",
+        "fontWeight": 700,
+        "opacity": 0.45,
+        "large": false,
+        "text": "Grande section"
+      },
+      {
+        "screen": "map",
+        "sel": ".village .sub",
+        "ratio": 2.01,
+        "required": 4.5,
+        "pass": false,
+        "color": "rgba(23, 18, 15, 0.68)",
+        "background": "rgb(255, 255, 255)",
+        "fontSize": "12px",
+        "fontWeight": 400,
+        "opacity": 0.45,
+        "large": false,
+        "text": "Couleurs et formes"
+      },
+      {
+        "screen": "map",
+        "sel": ".village .sub",
+        "ratio": 2.01,
+        "required": 4.5,
+        "pass": false,
+        "color": "rgba(23, 18, 15, 0.68)",
+        "background": "rgb(255, 255, 255)",
+        "fontSize": "12px",
+        "fontWeight": 400,
+        "opacity": 0.45,
+        "large": false,
+        "text": "Compter et écouter"
+      },
+      {
+        "screen": "map",
+        "sel": ".village .sub",
+        "ratio": 2.01,
+        "required": 4.5,
+        "pass": false,
+        "color": "rgba(23, 18, 15, 0.68)",
+        "background": "rgb(255, 255, 255)",
+        "fontSize": "12px",
+        "fontWeight": 400,
+        "opacity": 0.45,
+        "large": false,
+        "text": "Sons et syllabes"
+      },
+      {
+        "screen": "map",
+        "sel": ".village.locked .name",
+        "ratio": 3.01,
+        "required": 4.5,
+        "pass": false,
+        "color": "rgb(23, 18, 15)",
+        "background": "rgb(255, 255, 255)",
+        "fontSize": "16px",
+        "fontWeight": 700,
+        "opacity": 0.45,
+        "large": false,
+        "text": "Petite section"
+      },
+      {
+        "screen": "map",
+        "sel": ".village.locked .name",
+        "ratio": 3.01,
+        "required": 4.5,
+        "pass": false,
+        "color": "rgb(23, 18, 15)",
+        "background": "rgb(255, 255, 255)",
+        "fontSize": "16px",
+        "fontWeight": 700,
+        "opacity": 0.45,
+        "large": false,
+        "text": "Moyenne section"
+      },
+      {
+        "screen": "map",
+        "sel": ".village.locked .name",
+        "ratio": 3.01,
+        "required": 4.5,
+        "pass": false,
+        "color": "rgb(23, 18, 15)",
+        "background": "rgb(255, 255, 255)",
+        "fontSize": "16px",
+        "fontWeight": 700,
+        "opacity": 0.45,
+        "large": false,
+        "text": "Grande section"
+      },
+      {
+        "screen": "map",
+        "sel": ".village.locked .sub",
+        "ratio": 2.01,
+        "required": 4.5,
+        "pass": false,
+        "color": "rgba(23, 18, 15, 0.68)",
+        "background": "rgb(255, 255, 255)",
+        "fontSize": "12px",
+        "fontWeight": 400,
+        "opacity": 0.45,
+        "large": false,
+        "text": "Couleurs et formes"
+      },
+      {
+        "screen": "map",
+        "sel": ".village.locked .sub",
+        "ratio": 2.01,
+        "required": 4.5,
+        "pass": false,
+        "color": "rgba(23, 18, 15, 0.68)",
+        "background": "rgb(255, 255, 255)",
+        "fontSize": "12px",
+        "fontWeight": 400,
+        "opacity": 0.45,
+        "large": false,
+        "text": "Compter et écouter"
+      },
+      {
+        "screen": "map",
+        "sel": ".village.locked .sub",
+        "ratio": 2.01,
+        "required": 4.5,
+        "pass": false,
+        "color": "rgba(23, 18, 15, 0.68)",
+        "background": "rgb(255, 255, 255)",
+        "fontSize": "12px",
+        "fontWeight": 400,
+        "opacity": 0.45,
+        "large": false,
+        "text": "Sons et syllabes"
+      },
+      {
+        "screen": "obstacleList",
+        "sel": ".epreuve .title",
+        "ratio": 3.01,
+        "required": 4.5,
+        "pass": false,
+        "color": "rgb(23, 18, 15)",
+        "background": "rgb(255, 255, 255)",
+        "fontSize": "15px",
+        "fontWeight": 700,
+        "opacity": 0.45,
+        "large": false,
+        "text": "Obstacle 2 — Les voyelles composées"
+      },
+      {
+        "screen": "obstacleList",
+        "sel": ".epreuve .title",
+        "ratio": 3.01,
+        "required": 4.5,
+        "pass": false,
+        "color": "rgb(23, 18, 15)",
+        "background": "rgb(255, 255, 255)",
+        "fontSize": "15px",
+        "fontWeight": 700,
+        "opacity": 0.45,
+        "large": false,
+        "text": "Obstacle 3 — Les syllabes inverses"
+      },
+      {
+        "screen": "obstacleList",
+        "sel": ".epreuve .meta",
+        "ratio": 2.01,
+        "required": 4.5,
+        "pass": false,
+        "color": "rgba(23, 18, 15, 0.68)",
+        "background": "rgb(255, 255, 255)",
+        "fontSize": "12px",
+        "fontWeight": 400,
+        "opacity": 0.45,
+        "large": false,
+        "text": "5 épreuves · 30 exercices"
+      },
+      {
+        "screen": "obstacleList",
+        "sel": ".epreuve .meta",
+        "ratio": 2.01,
+        "required": 4.5,
+        "pass": false,
+        "color": "rgba(23, 18, 15, 0.68)",
+        "background": "rgb(255, 255, 255)",
+        "fontSize": "12px",
+        "fontWeight": 400,
+        "opacity": 0.45,
+        "large": false,
+        "text": "5 épreuves · 30 exercices"
+      },
+      {
+        "screen": "obstacleList",
+        "sel": ".epreuve .stars",
+        "ratio": 2.03,
+        "required": 4.5,
+        "pass": false,
+        "color": "rgb(122, 90, 15)",
+        "background": "rgb(255, 255, 255)",
+        "fontSize": "14px",
+        "fontWeight": 400,
+        "opacity": 0.45,
+        "large": false,
+        "text": "0★"
+      },
+      {
+        "screen": "obstacleList",
+        "sel": ".epreuve .stars",
+        "ratio": 2.03,
+        "required": 4.5,
+        "pass": false,
+        "color": "rgb(122, 90, 15)",
+        "background": "rgb(255, 255, 255)",
+        "fontSize": "14px",
+        "fontWeight": 400,
+        "opacity": 0.45,
+        "large": false,
+        "text": "0★"
+      },
+      {
+        "screen": "obstacleList",
+        "sel": ".epreuve.locked .title",
+        "ratio": 3.01,
+        "required": 4.5,
+        "pass": false,
+        "color": "rgb(23, 18, 15)",
+        "background": "rgb(255, 255, 255)",
+        "fontSize": "15px",
+        "fontWeight": 700,
+        "opacity": 0.45,
+        "large": false,
+        "text": "Obstacle 2 — Les voyelles composées"
+      },
+      {
+        "screen": "obstacleList",
+        "sel": ".epreuve.locked .title",
+        "ratio": 3.01,
+        "required": 4.5,
+        "pass": false,
+        "color": "rgb(23, 18, 15)",
+        "background": "rgb(255, 255, 255)",
+        "fontSize": "15px",
+        "fontWeight": 700,
+        "opacity": 0.45,
+        "large": false,
+        "text": "Obstacle 3 — Les syllabes inverses"
+      },
+      {
+        "screen": "obstacleList",
+        "sel": ".epreuve.locked .title",
+        "ratio": 3.01,
+        "required": 4.5,
+        "pass": false,
+        "color": "rgb(23, 18, 15)",
+        "background": "rgb(255, 255, 255)",
+        "fontSize": "15px",
+        "fontWeight": 700,
+        "opacity": 0.45,
+        "large": false,
+        "text": "Obstacle 4 — Les digrammes"
+      },
+      {
+        "screen": "obstacleList",
+        "sel": ".epreuve.locked .meta",
+        "ratio": 2.01,
+        "required": 4.5,
+        "pass": false,
+        "color": "rgba(23, 18, 15, 0.68)",
+        "background": "rgb(255, 255, 255)",
+        "fontSize": "12px",
+        "fontWeight": 400,
+        "opacity": 0.45,
+        "large": false,
+        "text": "5 épreuves · 30 exercices"
+      },
+      {
+        "screen": "obstacleList",
+        "sel": ".epreuve.locked .meta",
+        "ratio": 2.01,
+        "required": 4.5,
+        "pass": false,
+        "color": "rgba(23, 18, 15, 0.68)",
+        "background": "rgb(255, 255, 255)",
+        "fontSize": "12px",
+        "fontWeight": 400,
+        "opacity": 0.45,
+        "large": false,
+        "text": "5 épreuves · 30 exercices"
+      },
+      {
+        "screen": "obstacleList",
+        "sel": ".epreuve.locked .meta",
+        "ratio": 2.01,
+        "required": 4.5,
+        "pass": false,
+        "color": "rgba(23, 18, 15, 0.68)",
+        "background": "rgb(255, 255, 255)",
+        "fontSize": "12px",
+        "fontWeight": 400,
+        "opacity": 0.45,
+        "large": false,
+        "text": "5 épreuves · 30 exercices"
+      },
+      {
+        "screen": "epreuveList",
+        "sel": ".epreuve .title",
+        "ratio": 3.01,
+        "required": 4.5,
+        "pass": false,
+        "color": "rgb(23, 18, 15)",
+        "background": "rgb(255, 255, 255)",
+        "fontSize": "15px",
+        "fontWeight": 700,
+        "opacity": 0.45,
+        "large": false,
+        "text": "1.2 — Reconnaître les consonnes m, p, t, s"
+      },
+      {
+        "screen": "epreuveList",
+        "sel": ".epreuve .title",
+        "ratio": 3.01,
+        "required": 4.5,
+        "pass": false,
+        "color": "rgb(23, 18, 15)",
+        "background": "rgb(255, 255, 255)",
+        "fontSize": "15px",
+        "fontWeight": 700,
+        "opacity": 0.45,
+        "large": false,
+        "text": "1.3 — Former des syllabes"
+      },
+      {
+        "screen": "epreuveList",
+        "sel": ".epreuve .meta",
+        "ratio": 2.01,
+        "required": 4.5,
+        "pass": false,
+        "color": "rgba(23, 18, 15, 0.68)",
+        "background": "rgb(255, 255, 255)",
+        "fontSize": "12px",
+        "fontWeight": 400,
+        "opacity": 0.45,
+        "large": false,
+        "text": "6 exercices · 4 min"
+      },
+      {
+        "screen": "epreuveList",
+        "sel": ".epreuve .meta",
+        "ratio": 2.01,
+        "required": 4.5,
+        "pass": false,
+        "color": "rgba(23, 18, 15, 0.68)",
+        "background": "rgb(255, 255, 255)",
+        "fontSize": "12px",
+        "fontWeight": 400,
+        "opacity": 0.45,
+        "large": false,
+        "text": "6 exercices · 4 min"
+      },
+      {
+        "screen": "epreuveList",
+        "sel": ".epreuve .stars",
+        "ratio": 2.03,
+        "required": 4.5,
+        "pass": false,
+        "color": "rgb(122, 90, 15)",
+        "background": "rgb(255, 255, 255)",
+        "fontSize": "14px",
+        "fontWeight": 400,
+        "opacity": 0.45,
+        "large": false,
+        "text": "☆☆☆"
+      },
+      {
+        "screen": "epreuveList",
+        "sel": ".epreuve .stars",
+        "ratio": 2.03,
+        "required": 4.5,
+        "pass": false,
+        "color": "rgb(122, 90, 15)",
+        "background": "rgb(255, 255, 255)",
+        "fontSize": "14px",
+        "fontWeight": 400,
+        "opacity": 0.45,
+        "large": false,
+        "text": "☆☆☆"
+      },
+      {
+        "screen": "epreuveList",
+        "sel": ".epreuve.locked .title",
+        "ratio": 3.01,
+        "required": 4.5,
+        "pass": false,
+        "color": "rgb(23, 18, 15)",
+        "background": "rgb(255, 255, 255)",
+        "fontSize": "15px",
+        "fontWeight": 700,
+        "opacity": 0.45,
+        "large": false,
+        "text": "1.2 — Reconnaître les consonnes m, p, t, s"
+      },
+      {
+        "screen": "epreuveList",
+        "sel": ".epreuve.locked .title",
+        "ratio": 3.01,
+        "required": 4.5,
+        "pass": false,
+        "color": "rgb(23, 18, 15)",
+        "background": "rgb(255, 255, 255)",
+        "fontSize": "15px",
+        "fontWeight": 700,
+        "opacity": 0.45,
+        "large": false,
+        "text": "1.3 — Former des syllabes"
+      },
+      {
+        "screen": "epreuveList",
+        "sel": ".epreuve.locked .title",
+        "ratio": 3.01,
+        "required": 4.5,
+        "pass": false,
+        "color": "rgb(23, 18, 15)",
+        "background": "rgb(255, 255, 255)",
+        "fontSize": "15px",
+        "fontWeight": 700,
+        "opacity": 0.45,
+        "large": false,
+        "text": "1.4 — Lire des mots simples"
+      },
+      {
+        "screen": "epreuveList",
+        "sel": ".epreuve.locked .meta",
+        "ratio": 2.01,
+        "required": 4.5,
+        "pass": false,
+        "color": "rgba(23, 18, 15, 0.68)",
+        "background": "rgb(255, 255, 255)",
+        "fontSize": "12px",
+        "fontWeight": 400,
+        "opacity": 0.45,
+        "large": false,
+        "text": "6 exercices · 4 min"
+      },
+      {
+        "screen": "epreuveList",
+        "sel": ".epreuve.locked .meta",
+        "ratio": 2.01,
+        "required": 4.5,
+        "pass": false,
+        "color": "rgba(23, 18, 15, 0.68)",
+        "background": "rgb(255, 255, 255)",
+        "fontSize": "12px",
+        "fontWeight": 400,
+        "opacity": 0.45,
+        "large": false,
+        "text": "6 exercices · 4 min"
+      },
+      {
+        "screen": "epreuveList",
+        "sel": ".epreuve.locked .meta",
+        "ratio": 2.01,
+        "required": 4.5,
+        "pass": false,
+        "color": "rgba(23, 18, 15, 0.68)",
+        "background": "rgb(255, 255, 255)",
+        "fontSize": "12px",
+        "fontWeight": 400,
+        "opacity": 0.45,
+        "large": false,
+        "text": "6 exercices · 4 min"
+      }
+    ],
+    "targetBelow44": [
+      {
+        "screen": "parent",
+        "sel": ".primary-btn",
+        "w": 354,
+        "h": 43,
+        "text": "Exporter les données (JSON)",
+        "disabled": false,
+        "level": "recommandation 44px"
+      },
+      {
+        "screen": "parent",
+        "sel": ".danger-btn",
+        "w": 354,
+        "h": 41,
+        "text": "Réinitialiser la progression (",
+        "disabled": false,
+        "level": "recommandation 44px"
+      }
+    ]
+  }
+}

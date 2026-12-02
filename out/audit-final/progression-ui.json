@@ -1,0 +1,175 @@
+{
+  "auditedAt": "2026-12-02T15:47:45.931Z",
+  "scenarios": {
+    "quatreSurSixVers12": {
+      "card": {
+        "count": 1,
+        "text": "Commencer",
+        "cls": "epreuve"
+      },
+      "started": {
+        "epreuve": "1.2",
+        "index": 0,
+        "progress": "Exercice 1 / 6"
+      },
+      "screenshot": "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\progression-4sur6-vers-1.2.png",
+      "errors": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "failedRequests": [],
+        "badResponses": []
+      }
+    },
+    "troisSurSixVerrou": {
+      "view": "viewObstacle",
+      "buttonCount": 0,
+      "cardClass": "epreuve locked",
+      "done11": false,
+      "stars11": 0,
+      "screenshot": "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\progression-3sur6-verrou.png",
+      "errors": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "failedRequests": [],
+        "badResponses": []
+      }
+    },
+    "obstacle1VersObstacle2": {
+      "reward": {
+        "title": "Obstacle franchi !",
+        "text": "Obstacle franchi ! | Épisode 1 débloqué | Conte débloqué · épisode 1 sur 5 | « Ananzè partit. Ses huit pattes ne tremblaient pas. » | Voir mon carnet | Retour à la carte"
+      },
+      "obstacle1Done": true,
+      "obstacle2Unlocked": true,
+      "villages": [
+        {
+          "cls": "village locked",
+          "role": null,
+          "label": "Petite section — Couleurs et formes. Bientôt disponible.",
+          "badge": ""
+        },
+        {
+          "cls": "village locked",
+          "role": null,
+          "label": "Moyenne section — Compter et écouter. Bientôt disponible.",
+          "badge": ""
+        },
+        {
+          "cls": "village locked",
+          "role": null,
+          "label": "Grande section — Sons et syllabes. Bientôt disponible.",
+          "badge": ""
+        },
+        {
+          "cls": "village",
+          "role": "button",
+          "label": "CP1 — Les premières syllabes. 15 étoiles. Ouvrir le sentier.",
+          "badge": "15★"
+        },
+        {
+          "cls": "village locked",
+          "role": null,
+          "label": "CP2 — Lecture courante. Bientôt disponible.",
+          "badge": ""
+        },
+        {
+          "cls": "village locked",
+          "role": null,
+          "label": "CE1 — Récits et opérations. Bientôt disponible.",
+          "badge": ""
+        },
+        {
+          "cls": "village locked",
+          "role": null,
+          "label": "CE2 — Grammaire et problèmes. Bientôt disponible.",
+          "badge": ""
+        },
+        {
+          "cls": "village locked",
+          "role": null,
+          "label": "CM1 — Fractions et conjugaison. Bientôt disponible.",
+          "badge": ""
+        },
+        {
+          "cls": "village locked",
+          "role": null,
+          "label": "CM2 — Synthèse et brevet. Bientôt disponible.",
+          "badge": ""
+        }
+      ],
+      "playableCount": 1,
+      "obstacleCards": [
+        {
+          "cls": "epreuve done",
+          "title": "Obstacle 1 — Les premières syllabes",
+          "hasPlay": true,
+          "playText": "Jouer"
+        },
+        {
+          "cls": "epreuve",
+          "title": "Obstacle 2 — Les voyelles composées",
+          "hasPlay": true,
+          "playText": "Jouer"
+        },
+        {
+          "cls": "epreuve locked",
+          "title": "Obstacle 3 — Les syllabes inverses",
+          "hasPlay": false,
+          "playText": ""
+        },
+        {
+          "cls": "epreuve locked",
+          "title": "Obstacle 4 — Les digrammes",
+          "hasPlay": false,
+          "playText": ""
+        },
+        {
+          "cls": "epreuve locked",
+          "title": "Obstacle 5 — Synthèse du CP1",
+          "hasPlay": false,
+          "playText": ""
+        }
+      ],
+      "obstacleTitle": "Obstacle 2 — Les voyelles composées",
+      "btn21Count": 1,
+      "started": {
+        "epreuve": "2.1",
+        "index": 0
+      },
+      "screenshot": "C:\\Users\\DELL\\Documents\\Projet par défaut\\Educ.ci\\out\\audit-final\\progression-carte-obstacle2.png",
+      "errors": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "failedRequests": [],
+        "badResponses": []
+      }
+    }
+  },
+  "summary": {
+    "quatreSurSix": {
+      "card": {
+        "count": 1,
+        "text": "Commencer",
+        "cls": "epreuve"
+      },
+      "started": {
+        "epreuve": "1.2",
+        "index": 0,
+        "progress": "Exercice 1 / 6"
+      }
+    },
+    "troisSurSix": {
+      "buttonCount": 0,
+      "cls": "epreuve locked"
+    },
+    "obstacle": {
+      "playableCount": 1,
+      "title": "Obstacle 2 — Les voyelles composées",
+      "btn21": 1,
+      "started": {
+        "epreuve": "2.1",
+        "index": 0
+      }
+    }
+  }
+}
