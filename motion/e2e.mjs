@@ -294,7 +294,7 @@ try {
 }
 
 await browser.close();
-server.close();
+if (server) server.close();
 
 const report = {
   exercices: results.exercises,
