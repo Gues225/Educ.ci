@@ -1,0 +1,139 @@
+{
+  "dureeMs": 202043,
+  "exercices": 150,
+  "parType": {
+    "qcm_audio": 38,
+    "qcm_texte": 45,
+    "appariement": 18,
+    "trace": 12,
+    "glisser_deposer": 16,
+    "saisie_courte": 13,
+    "comptage": 8
+  },
+  "epreuves": 25,
+  "recompenses": 25,
+  "videos": 5,
+  "fragments": 5,
+  "etoiles": 75,
+  "epreuvesTerminees": 25,
+  "obstaclesTermines": 5,
+  "etoilesApresRechargement": 75,
+  "obstaclesApresRechargement": 5,
+  "parentRows": 6,
+  "parentText": "Obstacle 1 — Les premières syllabes\nÉpreuves terminées\n5/5\nÉtoiles\n15 / 15\nObstacle franchi\nOui\nÉpisode débloqué\nOui\nObstacle 2 — Les voyelles composées\nÉpreuves terminées\n5/5\nÉtoiles\n15 / 15\nObstacle franchi\nOui\nÉpisode débloqué\nOui\nObstacle 3 — Les syllabes inverses\nÉpreuves terminées\n5/5\nÉtoiles\n15 / 15\nObstacle franchi\nOui\nÉpisode débloqué\nOui\nObstacle 4 — Les digrammes\nÉpreuves terminées\n5/5\nÉtoiles\n15 / 15\nObstacle franchi\nOui\nÉpisode débloqué\nOui\nObstacle 5 — Synthèse du CP1\nÉpreuves terminées\n5/5\nÉtoiles\n15 / 15\nObstacle franchi\nOui\nÉpisode débloqué\nOui\nTotal\nÉtoiles totales\n75\nObstacles franchis\n5/5\nÉpreuves jouées\n25\nTemps de jeu cumulé\n3 min\nSessions ouvertes\n1\nExporter les données (JSON)\nRéinitialiser la progression (test)\nEduc.ci 1.0.0 · données stockées uniquement sur cet appareil",
+  "audioCheck": {
+    "keys": 47,
+    "bad": [],
+    "types": {
+      "audio/mpeg": 47
+    }
+  },
+  "medias": {
+    "01-pitch.mp4": {
+      "status": 200,
+      "type": "video/mp4",
+      "len": 5325736
+    },
+    "02-conte-ep01.mp4": {
+      "status": 200,
+      "type": "video/mp4",
+      "len": 7951373
+    },
+    "02-conte-ep02.mp4": {
+      "status": 200,
+      "type": "video/mp4",
+      "len": 7909598
+    },
+    "02-conte-ep03.mp4": {
+      "status": 200,
+      "type": "video/mp4",
+      "len": 8662550
+    },
+    "02-conte-ep04.mp4": {
+      "status": 200,
+      "type": "video/mp4",
+      "len": 8240657
+    },
+    "02-conte-ep05.mp4": {
+      "status": 200,
+      "type": "video/mp4",
+      "len": 8714076
+    }
+  },
+  "posters": {
+    "01": {
+      "status": 200,
+      "type": "image/png",
+      "len": 1340786
+    },
+    "02": {
+      "status": 200,
+      "type": "image/png",
+      "len": 824715
+    },
+    "03": {
+      "status": 200,
+      "type": "image/png",
+      "len": 1109526
+    },
+    "04": {
+      "status": 200,
+      "type": "image/png",
+      "len": 922219
+    },
+    "05": {
+      "status": 200,
+      "type": "image/png",
+      "len": 868164
+    }
+  },
+  "horsLigne": {
+    "caches": {
+      "educ-media-v1": 6,
+      "educ-core-v4": 57
+    },
+    "cacheSample": {
+      "educ-media-v1": [
+        "https://educci.vercel.app/out/01-pitch.mp4",
+        "https://educci.vercel.app/out/02-conte-ep01.mp4",
+        "https://educci.vercel.app/out/02-conte-ep05.mp4",
+        "https://educci.vercel.app/out/02-conte-ep02.mp4"
+      ],
+      "educ-core-v4": [
+        "https://educci.vercel.app/out/posters/02-conte-ep01.png",
+        "https://educci.vercel.app/out/posters/02-conte-ep02.png",
+        "https://educci.vercel.app/out/posters/02-conte-ep03.png",
+        "https://educci.vercel.app/out/posters/02-conte-ep04.png"
+      ]
+    },
+    "audioAll": {
+      "total": 47,
+      "bad": []
+    },
+    "villages": 9,
+    "audioOffline": {
+      "total": 47,
+      "bad": []
+    },
+    "videoOffline": {
+      "02-conte-ep01.mp4": "200/video/mp4",
+      "02-conte-ep05.mp4": "200/video/mp4"
+    }
+  },
+  "erreursConsole": [],
+  "erreursPage": [],
+  "requetesEchouees": [
+    "https://educci.vercel.app/app/audio/oiseau-5ace7a.mp3 — net::ERR_ABORTED",
+    "https://educci.vercel.app/app/audio/on-db3d40.mp3 — net::ERR_ABORTED",
+    "https://educci.vercel.app/app/audio/ou-d5f10c.mp3 — net::ERR_ABORTED",
+    "https://educci.vercel.app/app/audio/p-516b97.mp3 — net::ERR_ABORTED",
+    "https://educci.vercel.app/app/audio/pa-379fc0.mp3 — net::ERR_ABORTED",
+    "https://educci.vercel.app/app/audio/papa-f722f2.mp3 — net::ERR_ABORTED",
+    "https://educci.vercel.app/app/audio/r-4dc7c9.mp3 — net::ERR_ABORTED",
+    "https://educci.vercel.app/app/audio/rond-2fc7ef.mp3 — net::ERR_ABORTED",
+    "https://educci.vercel.app/app/audio/tomate-13f200.mp3 — net::ERR_ABORTED",
+    "https://educci.vercel.app/app/audio/u-51e698.mp3 — net::ERR_ABORTED",
+    "https://educci.vercel.app/app/audio/e-bf15be.mp3 — net::ERR_ABORTED"
+  ],
+  "reponses4xx5xx": []
+}

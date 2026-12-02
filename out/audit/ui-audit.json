@@ -1,0 +1,650 @@
+{
+  "mapStructure": {
+    "villageTag": "DIV",
+    "role": null,
+    "tabIndex": -1,
+    "hasClick": false,
+    "cursor": "pointer",
+    "focusables": [
+      {
+        "tag": "BUTTON",
+        "cls": "back",
+        "text": "← Carte"
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "back",
+        "text": "← Épreuve"
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "active",
+        "text": "🗺️Carte"
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "",
+        "text": "📖Carnet"
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "",
+        "text": "👨‍👩‍👧Parent"
+      }
+    ]
+  },
+  "tabSeq": [
+    {
+      "tag": "BUTTON",
+      "cls": "active",
+      "text": "🗺️Carte",
+      "role": null
+    },
+    {
+      "tag": "BUTTON",
+      "cls": "",
+      "text": "📖Carnet",
+      "role": null
+    },
+    {
+      "tag": "BUTTON",
+      "cls": "",
+      "text": "👨‍👩‍👧Parent",
+      "role": null
+    },
+    {
+      "tag": "BODY",
+      "cls": "",
+      "text": "Educ.ci\n    ★ 0\n  \n\n  \n  \n    ",
+      "role": null
+    },
+    {
+      "tag": "BUTTON",
+      "cls": "active",
+      "text": "🗺️Carte",
+      "role": null
+    },
+    {
+      "tag": "BUTTON",
+      "cls": "",
+      "text": "📖Carnet",
+      "role": null
+    },
+    {
+      "tag": "BUTTON",
+      "cls": "",
+      "text": "👨‍👩‍👧Parent",
+      "role": null
+    },
+    {
+      "tag": "BODY",
+      "cls": "",
+      "text": "Educ.ci\n    ★ 0\n  \n\n  \n  \n    ",
+      "role": null
+    },
+    {
+      "tag": "BUTTON",
+      "cls": "active",
+      "text": "🗺️Carte",
+      "role": null
+    },
+    {
+      "tag": "BUTTON",
+      "cls": "",
+      "text": "📖Carnet",
+      "role": null
+    },
+    {
+      "tag": "BUTTON",
+      "cls": "",
+      "text": "👨‍👩‍👧Parent",
+      "role": null
+    },
+    {
+      "tag": "BODY",
+      "cls": "",
+      "text": "Educ.ci\n    ★ 0\n  \n\n  \n  \n    ",
+      "role": null
+    }
+  ],
+  "ariaMap": "- text: \"🔒 Petite section Couleurs et formes 🔒 Moyenne section Compter et écouter 🔒 Grande section Sons et syllabes 📖 CP1 Les premières syllabes 0★ 🔒 CP2 Lecture courante 🔒 CE1 Récits et opérations 🔒 CE2 Grammaire et problèmes 🔒 CM1 Fractions et conjugaison 🔒 CM2 Synthèse et brevet MVP : seul le palier CP1 est jouable pour le test.\"",
+  "viewports": {
+    "320": {
+      "innerWidth": 320,
+      "docScrollWidth": 320,
+      "bodyScrollWidth": 320,
+      "overflow": [],
+      "smallTargets": [],
+      "targetCount": 3,
+      "contrasts": {
+        ".village .name": {
+          "ratio": 18.59,
+          "size": "16px",
+          "weight": "700",
+          "color": "rgb(23, 18, 15)",
+          "bg": "rgba(0, 0, 0, 0)"
+        },
+        ".village .sub": {
+          "ratio": 4.11,
+          "size": "12px",
+          "weight": "400",
+          "color": "rgba(23, 18, 15, 0.55)",
+          "bg": "rgba(0, 0, 0, 0)"
+        },
+        ".topbar .stars": {
+          "ratio": 1.7,
+          "size": "14px",
+          "weight": "700",
+          "color": "rgb(227, 178, 60)",
+          "bg": "rgba(0, 0, 0, 0)"
+        },
+        ".bottomnav button": {
+          "ratio": 5.22,
+          "size": "11px",
+          "weight": "700",
+          "color": "rgb(190, 67, 38)",
+          "bg": "rgba(0, 0, 0, 0)"
+        },
+        ".back": {
+          "ratio": 4.53,
+          "size": "14px",
+          "weight": "700",
+          "color": "rgb(190, 67, 38)",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      },
+      "villageBox": {
+        "w": 284,
+        "h": 88,
+        "left": 18,
+        "right": 302
+      }
+    },
+    "390": {
+      "innerWidth": 390,
+      "docScrollWidth": 390,
+      "bodyScrollWidth": 390,
+      "overflow": [],
+      "smallTargets": [],
+      "targetCount": 3,
+      "contrasts": {
+        ".village .name": {
+          "ratio": 18.59,
+          "size": "16px",
+          "weight": "700",
+          "color": "rgb(23, 18, 15)",
+          "bg": "rgba(0, 0, 0, 0)"
+        },
+        ".village .sub": {
+          "ratio": 4.11,
+          "size": "12px",
+          "weight": "400",
+          "color": "rgba(23, 18, 15, 0.55)",
+          "bg": "rgba(0, 0, 0, 0)"
+        },
+        ".topbar .stars": {
+          "ratio": 1.7,
+          "size": "14px",
+          "weight": "700",
+          "color": "rgb(227, 178, 60)",
+          "bg": "rgba(0, 0, 0, 0)"
+        },
+        ".bottomnav button": {
+          "ratio": 5.22,
+          "size": "11px",
+          "weight": "700",
+          "color": "rgb(190, 67, 38)",
+          "bg": "rgba(0, 0, 0, 0)"
+        },
+        ".back": {
+          "ratio": 4.53,
+          "size": "14px",
+          "weight": "700",
+          "color": "rgb(190, 67, 38)",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      },
+      "villageBox": {
+        "w": 320,
+        "h": 88,
+        "left": 35,
+        "right": 355
+      }
+    },
+    "768": {
+      "innerWidth": 768,
+      "docScrollWidth": 768,
+      "bodyScrollWidth": 768,
+      "overflow": [],
+      "smallTargets": [],
+      "targetCount": 3,
+      "contrasts": {
+        ".village .name": {
+          "ratio": 18.59,
+          "size": "16px",
+          "weight": "700",
+          "color": "rgb(23, 18, 15)",
+          "bg": "rgba(0, 0, 0, 0)"
+        },
+        ".village .sub": {
+          "ratio": 4.11,
+          "size": "12px",
+          "weight": "400",
+          "color": "rgba(23, 18, 15, 0.55)",
+          "bg": "rgba(0, 0, 0, 0)"
+        },
+        ".topbar .stars": {
+          "ratio": 1.7,
+          "size": "14px",
+          "weight": "700",
+          "color": "rgb(227, 178, 60)",
+          "bg": "rgba(0, 0, 0, 0)"
+        },
+        ".bottomnav button": {
+          "ratio": 5.22,
+          "size": "11px",
+          "weight": "700",
+          "color": "rgb(190, 67, 38)",
+          "bg": "rgba(0, 0, 0, 0)"
+        },
+        ".back": {
+          "ratio": 4.53,
+          "size": "14px",
+          "weight": "700",
+          "color": "rgb(190, 67, 38)",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      },
+      "villageBox": {
+        "w": 320,
+        "h": 88,
+        "left": 224,
+        "right": 544
+      }
+    }
+  },
+  "obstacleTargets": [
+    {
+      "text": "← Carte",
+      "w": 71,
+      "h": 39
+    },
+    {
+      "text": "Jouer",
+      "w": 62,
+      "h": 33
+    }
+  ],
+  "obstacleOverflow": {
+    "innerWidth": 390,
+    "scrollWidth": 390
+  },
+  "exercises": {
+    "qcm": {
+      "targets": [
+        {
+          "tag": "BUTTON",
+          "cls": "audio-btn",
+          "text": "🔊",
+          "w": 64,
+          "h": 64,
+          "disabled": false,
+          "tabIndex": 0
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "opt",
+          "text": "a",
+          "w": 148,
+          "h": 56,
+          "disabled": false,
+          "tabIndex": 0
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "opt",
+          "text": "i",
+          "w": 148,
+          "h": 56,
+          "disabled": false,
+          "tabIndex": 0
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "opt",
+          "text": "u",
+          "w": 148,
+          "h": 56,
+          "disabled": false,
+          "tabIndex": 0
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "opt",
+          "text": "o",
+          "w": 148,
+          "h": 56,
+          "disabled": false,
+          "tabIndex": 0
+        }
+      ],
+      "overflow": {
+        "innerWidth": 390,
+        "scrollWidth": 390
+      },
+      "feedback": {
+        "ariaLive": "polite",
+        "role": null,
+        "display": "none"
+      },
+      "audioButtons": [
+        {
+          "label": "Écouter : a",
+          "text": "🔊"
+        }
+      ]
+    },
+    "pairing": {
+      "targets": [
+        {
+          "tag": "BUTTON",
+          "cls": "pair-item",
+          "text": "son /a/",
+          "w": 148,
+          "h": 41,
+          "disabled": false,
+          "tabIndex": 0
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pair-item",
+          "text": "son /i/",
+          "w": 148,
+          "h": 41,
+          "disabled": false,
+          "tabIndex": 0
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pair-item",
+          "text": "son /u/",
+          "w": 148,
+          "h": 41,
+          "disabled": false,
+          "tabIndex": 0
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pair-item",
+          "text": "son /o/",
+          "w": 148,
+          "h": 41,
+          "disabled": false,
+          "tabIndex": 0
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pair-item",
+          "text": "o",
+          "w": 148,
+          "h": 41,
+          "disabled": false,
+          "tabIndex": 0
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pair-item",
+          "text": "a",
+          "w": 148,
+          "h": 41,
+          "disabled": false,
+          "tabIndex": 0
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pair-item",
+          "text": "i",
+          "w": 148,
+          "h": 41,
+          "disabled": false,
+          "tabIndex": 0
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "pair-item",
+          "text": "u",
+          "w": 148,
+          "h": 41,
+          "disabled": false,
+          "tabIndex": 0
+        }
+      ],
+      "overflow": {
+        "innerWidth": 390,
+        "scrollWidth": 390
+      },
+      "feedback": {
+        "ariaLive": "polite",
+        "role": null,
+        "display": "none"
+      },
+      "audioButtons": []
+    },
+    "drag": {
+      "targets": [
+        {
+          "tag": "BUTTON",
+          "cls": "chip",
+          "text": "a",
+          "w": 38,
+          "h": 44,
+          "disabled": false,
+          "tabIndex": 0
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "chip",
+          "text": "m",
+          "w": 45,
+          "h": 44,
+          "disabled": false,
+          "tabIndex": 0
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "ghost-btn",
+          "text": "Recommencer",
+          "w": 129,
+          "h": 47,
+          "disabled": false,
+          "tabIndex": 0
+        }
+      ],
+      "overflow": {
+        "innerWidth": 390,
+        "scrollWidth": 390
+      },
+      "feedback": {
+        "ariaLive": "polite",
+        "role": null,
+        "display": "none"
+      },
+      "audioButtons": []
+    },
+    "input": {
+      "targets": [
+        {
+          "tag": "BUTTON",
+          "cls": "audio-btn",
+          "text": "🔊",
+          "w": 64,
+          "h": 64,
+          "disabled": false,
+          "tabIndex": 0
+        },
+        {
+          "tag": "INPUT",
+          "cls": "answer",
+          "text": "",
+          "w": 306,
+          "h": 55,
+          "disabled": false,
+          "tabIndex": 0
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "submit",
+          "text": "Valider",
+          "w": 306,
+          "h": 49,
+          "disabled": false,
+          "tabIndex": 0
+        }
+      ],
+      "overflow": {
+        "innerWidth": 390,
+        "scrollWidth": 390
+      },
+      "feedback": {
+        "ariaLive": "polite",
+        "role": null,
+        "display": "none"
+      },
+      "audioButtons": [
+        {
+          "label": "Écouter : mi",
+          "text": "🔊"
+        }
+      ]
+    },
+    "counting": {
+      "targets": [
+        {
+          "tag": "BUTTON",
+          "cls": "opt",
+          "text": "1",
+          "w": 148,
+          "h": 56,
+          "disabled": false,
+          "tabIndex": 0
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "opt",
+          "text": "2",
+          "w": 148,
+          "h": 56,
+          "disabled": false,
+          "tabIndex": 0
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "opt",
+          "text": "3",
+          "w": 148,
+          "h": 56,
+          "disabled": false,
+          "tabIndex": 0
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "opt",
+          "text": "4",
+          "w": 148,
+          "h": 56,
+          "disabled": false,
+          "tabIndex": 0
+        }
+      ],
+      "overflow": {
+        "innerWidth": 390,
+        "scrollWidth": 390
+      },
+      "feedback": {
+        "ariaLive": "polite",
+        "role": null,
+        "display": "none"
+      },
+      "audioButtons": []
+    },
+    "trace": {
+      "targets": [
+        {
+          "tag": "CANVAS",
+          "cls": "trace-canvas",
+          "text": "Zone de tracé de la lettre a",
+          "w": 306,
+          "h": 170,
+          "tabIndex": -1
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "ghost-btn",
+          "text": "Effacer",
+          "w": 82,
+          "h": 49,
+          "disabled": false,
+          "tabIndex": 0
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "submit",
+          "text": "J'ai tracé ✓",
+          "w": 214,
+          "h": 49,
+          "disabled": true,
+          "tabIndex": 0
+        }
+      ],
+      "overflow": {
+        "innerWidth": 390,
+        "scrollWidth": 390
+      },
+      "feedback": {
+        "ariaLive": "polite",
+        "role": null,
+        "display": "none"
+      },
+      "audioButtons": []
+    }
+  },
+  "trace": {
+    "canvasTabIndex": -1,
+    "canvasRole": null,
+    "canvasLabel": "Zone de tracé de la lettre a",
+    "submitDisabled": true,
+    "submitText": "J'ai tracé ✓",
+    "focusAfterFocusCall": ""
+  },
+  "wrongFeedback": {
+    "text": "✗ Le son /a/ ouvre la bouche bien grande, comme pour dire « ah ! ».",
+    "cls": "feedback show ko",
+    "ariaLive": "polite",
+    "announcer": "✗ Le son /a/ ouvre la bouche bien grande, comme pour dire « ah ! »."
+  },
+  "reducedMotion": {
+    "transition": "none",
+    "animation": "none",
+    "anyTransition": false,
+    "anyAnimation": false
+  },
+  "semantics": {
+    "lang": "fr",
+    "title": "Educ.ci — Le sentier du savoir",
+    "h1": 0,
+    "h2": [
+      "CP1 — Le sentier",
+      "Mon carnet",
+      "Espace parent"
+    ],
+    "images": [],
+    "liveRegions": [
+      {
+        "tag": "DIV",
+        "live": "polite",
+        "cls": "feedback show ko"
+      }
+    ]
+  },
+  "consoleErrors": []
+}

@@ -1,0 +1,210 @@
+
+### Obstacle 1 — Les premières syllabes | Lecture des premières syllabes
+
+[1.1] Reconnaître les voyelles (4 min)
+  1.1.1 d1 qcm_audio | Écoute bien le son. Quelle lettre entends-tu ? | rep="a"
+  1.1.2 d1 qcm_audio | Écoute bien le son. Quelle lettre entends-tu ? | rep="i"
+  1.1.3 d1 qcm_audio | Écoute bien le son. Quelle lettre entends-tu ? | rep="u"
+  1.1.4 d1 qcm_texte | Laquelle de ces lettres est une voyelle ? | rep="o"
+  1.1.5 d2 appariement | Relie chaque son à la bonne lettre. | rep=[{"gauche":"son /a/","droite":"a"},{"gauche":"son /i/","droite":"i"},{"gauche":"son /u/","droite":"u"},{"gauche":"son /o/","droite":"o"}]
+  1.1.6 d1 trace | Trace la lettre a avec ton doigt. | rep="a"
+
+[1.2] Reconnaître les consonnes m, p, t, s (4 min)
+  1.2.1 d1 qcm_audio | Écoute bien le son. Quelle lettre entends-tu au début ? | rep="m"
+  1.2.2 d1 qcm_audio | Écoute bien le son. Quelle lettre entends-tu au début ? | rep="p"
+  1.2.3 d1 qcm_texte | Quelle lettre commence le mot « maman » ? | rep="m"
+  1.2.4 d2 appariement | Relie chaque image à la lettre de son premier son. | rep=[{"gauche":"main","droite":"m"},{"gauche":"papa","droite":"p"},{"gauche":"table","droite":"t"},{"gauche":"soleil","droite":"s"}]
+  1.2.5 d2 qcm_texte | Quelle lettre manque ? _aman | rep="m"
+  1.2.6 d1 trace | Trace la lettre m avec ton doigt. | rep="m"
+
+[1.3] Former des syllabes (4 min)
+  1.3.1 d1 qcm_audio | Écoute bien la syllabe. Laquelle entends-tu ? | rep="ma"
+  1.3.2 d2 glisser_deposer | Glisse les lettres dans le bon ordre pour former la syllabe « ma ». | rep="ma"
+  1.3.3 d1 qcm_texte | Lis la syllabe et choisis la bonne. | rep="pa"
+  1.3.4 d2 appariement | Relie chaque syllabe à l'image qui commence par ce son. | rep=[{"gauche":"ma","droite":"maman"},{"gauche":"pa","droite":"papa"},{"gauche":"ta","droite":"table"},{"gauche":"sa","droite":"soleil"}]
+  1.3.5 d2 saisie_courte | Écris la syllabe que tu entends. | rep="mi"
+  1.3.6 d2 trace | Trace la syllabe « ma » avec ton doigt. | rep="ma"
+
+[1.4] Lire des mots simples (4 min)
+  1.4.1 d1 qcm_texte | Lis le mot et choisis-le parmi les quatre. | rep="maman"
+  1.4.2 d1 qcm_texte | Lis le mot et choisis-le parmi les quatre. | rep="papa"
+  1.4.3 d2 appariement | Relie chaque mot à l'image qui lui correspond. | rep=[{"gauche":"maman","droite":"femme"},{"gauche":"papa","droite":"homme"},{"gauche":"ami","droite":"deux enfants"},{"gauche":"ici","droite":"flèche vers le lieu"}]
+  1.4.4 d2 qcm_audio | Écoute le mot. Lequel as-tu entendu ? | rep="ami"
+  1.4.5 d2 saisie_courte | Écris le mot que tu entends. | rep="ici"
+  1.4.6 d2 glisser_deposer | Glisse les syllabes dans le bon ordre pour former le mot « ami ». | rep="ami"
+
+[1.5] Grande épreuve — mélange des acquis (4 min)
+  1.5.1 d2 qcm_audio | Écoute bien le son. Quelle lettre entends-tu ? | rep="é"
+  1.5.2 d2 qcm_texte | Quelle lettre commence le mot « soleil » ? | rep="s"
+  1.5.3 d2 glisser_deposer | Glisse les lettres dans le bon ordre pour former la syllabe « si ». | rep="si"
+  1.5.4 d2 qcm_texte | Lis le mot et choisis-le parmi les quatre. | rep="ici"
+  1.5.5 d2 comptage | Combien de syllabes dans le mot « maman » ? | rep="2"
+  1.5.6 d2 saisie_courte | Écris le mot que tu entends. | rep="papa"
+
+### Obstacle 2 — Les voyelles composées | Syllabes avec voyelles composées (ou, on, an, oi, ai, eu)
+
+[2.1] Reconnaître ou, on, an (4 min)
+  2.1.1 d1 qcm_audio | Écoute bien le son. Quelle syllabe entends-tu ? | rep="ou"
+  2.1.2 d1 qcm_audio | Écoute bien le son. Quelle syllabe entends-tu ? | rep="on"
+  2.1.3 d1 qcm_audio | Écoute bien le son. Quelle syllabe entends-tu ? | rep="an"
+  2.1.4 d1 qcm_texte | Lis la syllabe et choisis la bonne. | rep="on"
+  2.1.5 d2 appariement | Relie chaque syllabe à l'image qui commence par ce son. | rep=[{"gauche":"ou","droite":"loup"},{"gauche":"on","droite":"rond"},{"gauche":"an","droite":"ananas"}]
+  2.1.6 d1 trace | Trace la syllabe « ou » avec ton doigt. | rep="ou"
+
+[2.2] Reconnaître oi, ai, eu (4 min)
+  2.2.1 d1 qcm_audio | Écoute bien le son. Quelle syllabe entends-tu ? | rep="oi"
+  2.2.2 d1 qcm_audio | Écoute bien le son. Quelle syllabe entends-tu ? | rep="ai"
+  2.2.3 d2 qcm_audio | Écoute bien le son. Quelle syllabe entends-tu ? | rep="eu"
+  2.2.4 d1 qcm_texte | Lis la syllabe et choisis la bonne. | rep="ai"
+  2.2.5 d2 appariement | Relie chaque syllabe à l'image qui commence par ce son. | rep=[{"gauche":"oi","droite":"oiseau"},{"gauche":"ai","droite":"maison"},{"gauche":"eu","droite":"jeu"}]
+  2.2.6 d2 trace | Trace la syllabe « oi » avec ton doigt. | rep="oi"
+
+[2.3] Reconnaître l, r, n, f (4 min)
+  2.3.1 d1 qcm_audio | Écoute bien le son. Quelle lettre entends-tu au début ? | rep="l"
+  2.3.2 d2 qcm_audio | Écoute bien le son. Quelle lettre entends-tu au début ? | rep="r"
+  2.3.3 d1 qcm_texte | Quelle lettre commence le mot « nez » ? | rep="n"
+  2.3.4 d2 appariement | Relie chaque image à la lettre de son premier son. | rep=[{"gauche":"loup","droite":"l"},{"gauche":"rond","droite":"r"},{"gauche":"nez","droite":"n"},{"gauche":"fleur","droite":"f"}]
+  2.3.5 d2 qcm_texte | Quelle lettre manque ? _leur | rep="f"
+  2.3.6 d2 trace | Trace la lettre r avec ton doigt. | rep="r"
+
+[2.4] Lire des mots avec voyelles composées (4 min)
+  2.4.1 d1 qcm_texte | Lis le mot et choisis-le parmi les quatre. | rep="loup"
+  2.4.2 d2 qcm_texte | Lis le mot et choisis-le parmi les quatre. | rep="maison"
+  2.4.3 d2 appariement | Relie chaque mot à l'image qui lui correspond. | rep=[{"gauche":"loup","droite":"animal gris"},{"gauche":"rond","droite":"forme ronde"},{"gauche":"ananas","droite":"fruit"},{"gauche":"oiseau","droite":"animal qui vole"}]
+  2.4.4 d2 qcm_audio | Écoute le mot. Lequel as-tu entendu ? | rep="jeu"
+  2.4.5 d2 saisie_courte | Écris le mot que tu entends. | rep="rond"
+  2.4.6 d3 glisser_deposer | Glisse les syllabes dans le bon ordre pour former le mot « ananas ». | rep="ananas"
+
+[2.5] Grande épreuve — mélange des acquis (4 min)
+  2.5.1 d2 qcm_audio | Écoute bien le son. Quelle syllabe entends-tu ? | rep="on"
+  2.5.2 d2 qcm_texte | Quelle lettre commence le mot « fleur » ? | rep="f"
+  2.5.3 d2 glisser_deposer | Glisse les lettres dans le bon ordre pour former la syllabe « ai ». | rep="ai"
+  2.5.4 d3 qcm_texte | Lis le mot et choisis-le parmi les quatre. | rep="oiseau"
+  2.5.5 d2 comptage | Combien de syllabes dans le mot « maison » ? | rep="2"
+  2.5.6 d2 saisie_courte | Écris le mot que tu entends. | rep="loup"
+
+### Obstacle 3 — Les syllabes inverses | Syllabes inverses (am, ap, at, an, al, ar) et mots de 3 syllabes
+
+[3.1] Reconnaître am, ap, at (4 min)
+  3.1.1 d2 qcm_audio | Écoute bien la syllabe. Laquelle entends-tu ? | rep="am"
+  3.1.2 d2 qcm_audio | Écoute bien la syllabe. Laquelle entends-tu ? | rep="ap"
+  3.1.3 d2 qcm_audio | Écoute bien la syllabe. Laquelle entends-tu ? | rep="at"
+  3.1.4 d2 qcm_texte | Lis la syllabe et choisis la bonne. | rep="ap"
+  3.1.5 d2 glisser_deposer | Glisse les lettres dans le bon ordre pour former la syllabe « am ». | rep="am"
+  3.1.6 d2 trace | Trace la syllabe « am » avec ton doigt. | rep="am"
+
+[3.2] Reconnaître an, al, ar (4 min)
+  3.2.1 d2 qcm_audio | Écoute bien la syllabe. Laquelle entends-tu ? | rep="an"
+  3.2.2 d2 qcm_audio | Écoute bien la syllabe. Laquelle entends-tu ? | rep="al"
+  3.2.3 d2 qcm_audio | Écoute bien la syllabe. Laquelle entends-tu ? | rep="ar"
+  3.2.4 d2 qcm_texte | Lis la syllabe et choisis la bonne. | rep="al"
+  3.2.5 d2 appariement | Relie chaque syllabe à l'image qui contient ce son. | rep=[{"gauche":"an","droite":"banane"},{"gauche":"al","droite":"bal"},{"gauche":"ar","droite":"car"}]
+  3.2.6 d2 trace | Trace la syllabe « an » avec ton doigt. | rep="an"
+
+[3.3] Lire des mots de 3 syllabes (4 min)
+  3.3.1 d2 qcm_texte | Lis le mot et choisis-le parmi les quatre. | rep="tomate"
+  3.3.2 d2 qcm_texte | Lis le mot et choisis-le parmi les quatre. | rep="banane"
+  3.3.3 d2 appariement | Relie chaque mot à l'image qui lui correspond. | rep=[{"gauche":"tomate","droite":"légume rouge"},{"gauche":"banane","droite":"fruit jaune"},{"gauche":"chocolat","droite":"tablette"},{"gauche":"jardin","droite":"fleurs et plantes"}]
+  3.3.4 d3 qcm_audio | Écoute le mot. Lequel as-tu entendu ? | rep="chocolat"
+  3.3.5 d3 saisie_courte | Écris le mot que tu entends. | rep="jardin"
+  3.3.6 d3 glisser_deposer | Glisse les syllabes dans le bon ordre pour former le mot « tomate ». | rep="tomate"
+
+[3.4] Lire des phrases courtes (4 min)
+  3.4.1 d2 qcm_texte | Lis la phrase et choisis-la parmi les quatre. | rep="Le loup court."
+  3.4.2 d3 qcm_texte | Lis la phrase et choisis-la parmi les quatre. | rep="Maman mange une pomme."
+  3.4.3 d3 appariement | Relie chaque phrase à l'image qui la montre. | rep=[{"gauche":"Le loup court.","droite":"animal qui court"},{"gauche":"Maman mange une pomme.","droite":"femme qui mange"}]
+  3.4.4 d3 qcm_audio | Écoute la phrase. Laquelle as-tu entendue ? | rep="Le loup court."
+  3.4.5 d2 saisie_courte | Écris le premier mot de la phrase « Maman mange une pomme ». | rep="Maman"
+  3.4.6 d2 comptage | Combien de mots dans la phrase « Maman mange une pomme » ? | rep="4"
+
+[3.5] Grande épreuve — mélange des acquis (4 min)
+  3.5.1 d2 qcm_audio | Écoute bien la syllabe. Laquelle entends-tu ? | rep="at"
+  3.5.2 d3 qcm_texte | Lis le mot et choisis-le parmi les quatre. | rep="chocolat"
+  3.5.3 d2 glisser_deposer | Glisse les lettres dans le bon ordre pour former la syllabe « ar ». | rep="ar"
+  3.5.4 d3 qcm_texte | Lis la phrase et choisis-la parmi les quatre. | rep="Le loup court."
+  3.5.5 d3 comptage | Combien de syllabes dans le mot « chocolat » ? | rep="3"
+  3.5.6 d3 saisie_courte | Écris le mot que tu entends. | rep="tomate"
+
+### Obstacle 4 — Les digrammes | Digrammes ch, gn, ph et phrases courtes
+
+[4.1] Reconnaître le digramme ch (4 min)
+  4.1.1 d2 qcm_audio | Écoute bien le son. Quelle lettre (ou groupe) entends-tu au début ? | rep="ch"
+  4.1.2 d2 qcm_texte | Lis la syllabe et choisis la bonne. | rep="cha"
+  4.1.3 d2 qcm_texte | Quelle lettre (ou groupe) commence le mot « chat » ? | rep="ch"
+  4.1.4 d2 appariement | Relie chaque image à son premier son. | rep=[{"gauche":"chat","droite":"ch"},{"gauche":"cheval","droite":"ch"},{"gauche":"chien","droite":"ch"}]
+  4.1.5 d2 glisser_deposer | Glisse les lettres dans le bon ordre pour former « cha ». | rep="cha"
+  4.1.6 d2 trace | Trace le digramme « ch » avec ton doigt. | rep="ch"
+
+[4.2] Reconnaître le digramme gn (4 min)
+  4.2.1 d3 qcm_audio | Écoute bien le son. Quelle lettre (ou groupe) entends-tu au début ? | rep="gn"
+  4.2.2 d3 qcm_texte | Lis la syllabe et choisis la bonne. | rep="gne"
+  4.2.3 d3 qcm_texte | Quelle lettre (ou groupe) commence le mot « gnou » ? | rep="gn"
+  4.2.4 d3 appariement | Relie chaque image à son premier son. | rep=[{"gauche":"agneau","droite":"gn"},{"gauche":"vigne","droite":"gn"}]
+  4.2.5 d3 glisser_deposer | Glisse les lettres dans le bon ordre pour former « gne ». | rep="gne"
+  4.2.6 d3 trace | Trace le digramme « gn » avec ton doigt. | rep="gn"
+
+[4.3] Lire des mots avec digrammes (4 min)
+  4.3.1 d2 qcm_texte | Lis le mot et choisis-le parmi les quatre. | rep="chat"
+  4.3.2 d3 qcm_texte | Lis le mot et choisis-le parmi les quatre. | rep="cheval"
+  4.3.3 d3 appariement | Relie chaque mot à l'image qui lui correspond. | rep=[{"gauche":"chat","droite":"félin"},{"gauche":"chien","droite":"canidé"},{"gauche":"cheval","droite":"équidé"},{"gauche":"agneau","droite":"bébé mouton"}]
+  4.3.4 d3 qcm_audio | Écoute le mot. Lequel as-tu entendu ? | rep="chien"
+  4.3.5 d2 saisie_courte | Écris le mot que tu entends. | rep="chat"
+  4.3.6 d3 glisser_deposer | Glisse les syllabes dans le bon ordre pour former le mot « cheval ». | rep="cheval"
+
+[4.4] Lire des phrases avec digrammes (4 min)
+  4.4.1 d2 qcm_texte | Lis la phrase et choisis-la parmi les quatre. | rep="Le chat dort."
+  4.4.2 d3 qcm_texte | Lis la phrase et choisis-la parmi les quatre. | rep="Le cheval court vite."
+  4.4.3 d3 appariement | Relie chaque phrase à l'image qui la montre. | rep=[{"gauche":"Le chat dort.","droite":"félin endormi"},{"gauche":"Le cheval court vite.","droite":"équidé en course"}]
+  4.4.4 d3 qcm_audio | Écoute la phrase. Laquelle as-tu entendue ? | rep="Le chat dort."
+  4.4.5 d2 saisie_courte | Écris le premier mot de la phrase « Le chat dort ». | rep="Le"
+  4.4.6 d3 comptage | Combien de mots dans la phrase « Le cheval court vite » ? | rep="4"
+
+[4.5] Grande épreuve — mélange des acquis (4 min)
+  4.5.1 d2 qcm_audio | Écoute bien le son. Quelle lettre (ou groupe) entends-tu au début ? | rep="ch"
+  4.5.2 d3 qcm_texte | Lis le mot et choisis-le parmi les quatre. | rep="agneau"
+  4.5.3 d2 glisser_deposer | Glisse les lettres dans le bon ordre pour former « cha ». | rep="cha"
+  4.5.4 d3 qcm_texte | Lis la phrase et choisis-la parmi les quatre. | rep="Le chat dort."
+  4.5.5 d3 comptage | Combien de syllabes dans le mot « cheval » ? | rep="2"
+  4.5.6 d3 saisie_courte | Écris le mot que tu entends. | rep="agneau"
+
+### Obstacle 5 — Synthèse du CP1 | Révision et synthèse de tout le CP1
+
+[5.1] Révision : voyelles et consonnes (4 min)
+  5.1.1 d2 qcm_audio | Écoute bien le son. Quelle lettre entends-tu ? | rep="é"
+  5.1.2 d2 qcm_audio | Écoute bien le son. Quelle syllabe entends-tu ? | rep="ou"
+  5.1.3 d2 qcm_texte | Quelle lettre commence le mot « fleur » ? | rep="f"
+  5.1.4 d2 qcm_texte | Quelle lettre (ou groupe) commence le mot « chat » ? | rep="ch"
+  5.1.5 d2 appariement | Relie chaque son à la lettre qui le représente. | rep=[{"gauche":"son /a/","droite":"a"},{"gauche":"son /ou/","droite":"ou"},{"gauche":"son /on/","droite":"on"},{"gauche":"son /ch/","droite":"ch"}]
+  5.1.6 d2 trace | Trace le digramme « ch » avec ton doigt. | rep="ch"
+
+[5.2] Révision : syllabes (4 min)
+  5.2.1 d1 qcm_audio | Écoute bien la syllabe. Laquelle entends-tu ? | rep="ma"
+  5.2.2 d2 qcm_audio | Écoute bien la syllabe. Laquelle entends-tu ? | rep="am"
+  5.2.3 d2 glisser_deposer | Glisse les lettres dans le bon ordre pour former la syllabe « cha ». | rep="cha"
+  5.2.4 d2 glisser_deposer | Glisse les lettres dans le bon ordre pour former la syllabe « si ». | rep="si"
+  5.2.5 d3 qcm_texte | Lis la syllabe et choisis la bonne. | rep="gn"
+  5.2.6 d2 trace | Trace la syllabe « ma » avec ton doigt. | rep="ma"
+
+[5.3] Révision : mots (4 min)
+  5.3.1 d2 qcm_texte | Lis le mot et choisis-le parmi les quatre. | rep="maison"
+  5.3.2 d3 qcm_texte | Lis le mot et choisis-le parmi les quatre. | rep="cheval"
+  5.3.3 d3 qcm_texte | Lis le mot et choisis-le parmi les quatre. | rep="chocolat"
+  5.3.4 d2 appariement | Relie chaque mot à l'image qui lui correspond. | rep=[{"gauche":"maman","droite":"femme"},{"gauche":"papa","droite":"homme"},{"gauche":"chat","droite":"félin"},{"gauche":"loup","droite":"animal gris"}]
+  5.3.5 d3 saisie_courte | Écris le mot que tu entends. | rep="tomate"
+  5.3.6 d2 glisser_deposer | Glisse les syllabes dans le bon ordre pour former le mot « maison ». | rep="maison"
+
+[5.4] Lire des phrases (4 min)
+  5.4.1 d2 qcm_texte | Lis la phrase et choisis-la parmi les quatre. | rep="Le chat dort."
+  5.4.2 d3 qcm_texte | Lis la phrase et choisis-la parmi les quatre. | rep="Maman mange une pomme."
+  5.4.3 d3 qcm_texte | Lis la phrase et choisis-la parmi les quatre. | rep="Le cheval court vite."
+  5.4.4 d3 appariement | Relie chaque phrase à l'image qui la montre. | rep=[{"gauche":"Le chat dort.","droite":"félin endormi"},{"gauche":"Maman mange une pomme.","droite":"femme qui mange"},{"gauche":"Le cheval court vite.","droite":"équidé en course"}]
+  5.4.5 d3 qcm_audio | Écoute la phrase. Laquelle as-tu entendue ? | rep="Le loup court."
+  5.4.6 d2 comptage | Combien de mots dans la phrase « Le cheval court vite » ? | rep="4"
+
+[5.5] Grande épreuve finale — synthèse du CP1 (4 min)
+  5.5.1 d2 qcm_audio | Écoute bien le son. Quelle lettre entends-tu ? | rep="é"
+  5.5.2 d3 qcm_texte | Lis le mot et choisis-le parmi les quatre. | rep="agneau"
+  5.5.3 d2 glisser_deposer | Glisse les lettres dans le bon ordre pour former la syllabe « ou ». | rep="ou"
+  5.5.4 d3 qcm_texte | Lis la phrase et choisis-la parmi les quatre. | rep="Le chat dort."
+  5.5.5 d3 comptage | Combien de syllabes dans le mot « chocolat » ? | rep="3"
+  5.5.6 d3 saisie_courte | Écris le mot que tu entends. | rep="cheval"

@@ -1,11 +1,13 @@
 // e2e.mjs — parcours complet des 150 exercices dans Chromium (mobile 390x844).
-// usage: node tools/e2e.mjs [--headed]
+// usage: node motion/e2e.mjs                 (sert le dépôt en local)
+//        $env:BASE_URL='https://educci.vercel.app'; node motion/e2e.mjs
 import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
 import { chromium } from 'playwright';
 
 const root = path.resolve(import.meta.dirname, '..');
+const live = process.env.BASE_URL || '';
 const MIME = {
   '.html': 'text/html; charset=utf-8',
   '.js': 'text/javascript; charset=utf-8',
@@ -18,23 +20,26 @@ const MIME = {
   '.svg': 'image/svg+xml',
 };
 
-const server = http.createServer((req, res) => {
-  const url = decodeURIComponent(new URL(req.url, 'http://x').pathname);
-  let file = path.join(root, url);
-  if (url.endsWith('/')) file = path.join(file, 'index.html');
-  if (!file.startsWith(root)) { res.writeHead(403); res.end(); return; }
-  fs.stat(file, (err, st) => {
-    if (err || !st.isFile()) { res.writeHead(404); res.end('not found'); return; }
-    res.writeHead(200, {
-      'content-type': MIME[path.extname(file)] || 'application/octet-stream',
-      'cache-control': 'no-store',
+let server = null;
+let base = live;
+if (!live) {
+  server = http.createServer((req, res) => {
+    const url = decodeURIComponent(new URL(req.url, 'http://x').pathname);
+    let file = path.join(root, url);
+    if (url.endsWith('/')) file = path.join(file, 'index.html');
+    if (!file.startsWith(root)) { res.writeHead(403); res.end(); return; }
+    fs.stat(file, (err, st) => {
+      if (err || !st.isFile()) { res.writeHead(404); res.end('not found'); return; }
+      res.writeHead(200, {
+        'content-type': MIME[path.extname(file)] || 'application/octet-stream',
+        'cache-control': 'no-store',
+      });
+      fs.createReadStream(file).pipe(res);
     });
-    fs.createReadStream(file).pipe(res);
   });
-});
-
-await new Promise(r => server.listen(0, '127.0.0.1', r));
-const base = `http://127.0.0.1:${server.address().port}`;
+  await new Promise(r => server.listen(0, '127.0.0.1', r));
+  base = `http://127.0.0.1:${server.address().port}`;
+}
 
 const localChrome = path.join(process.env.LOCALAPPDATA || '', 'ms-playwright', 'chromium-1255', 'chrome-win64', 'chrome.exe');
 const launchOpts = { args: ['--autoplay-policy=no-user-gesture-required'] };
@@ -57,15 +62,14 @@ page.on('console', m => { if (m.type() === 'error') consoleErrors.push(m.text())
 page.on('pageerror', e => pageErrors.push(String(e)));
 page.on('requestfailed', r => {
   const err = r.failure()?.errorText || '';
-  // les vidéos interrompues par une navigation ne sont pas des erreurs
-  if (r.url().endsWith('.mp4') && err === 'net::ERR_ABORTED') return;
+  // les médias interrompus par une navigation ne sont pas des erreurs
+  if (/\.(mp4|mp3)$/.test(r.url()) && err === 'net::ERR_ABORTED') return;
   failedRequests.push(`${r.url()} — ${err}`);
 });
 
 const results = { exercises: 0, byType: {}, epreuves: 0, rewards: 0, videos: 0, fragments: 0 };
 
-await page.goto(`${base}/app/index.html`, { waitUntil: 'networkidle' });
-await page.evaluate(() => localStorage.clear());
+await page.goto(`${base}/app/index.html`, { waitUntil: 'networkidle' });await page.evaluate(() => localStorage.clear());
 await page.reload({ waitUntil: 'networkidle' });
 
 const data = await page.evaluate(() => window.EDUC_DEBUG.DATA);

@@ -26,7 +26,7 @@
 1. Ouvrir `https://educci.vercel.app` dans Chrome, puis « Ajouter à l'écran d'accueil ».
 2. **Audio au haut-parleur** : couper le casque, lancer l'épreuve 1.1, toucher 🔊, entendre la syllabe. Vérifier le volume média (pas seulement sonnerie).
 3. **Hors-ligne** : activer le mode avion, rouvrir l'app depuis l'icône, rejouer un exercice et un épisode déjà vus.
-4. **Progression** : terminer une épreuve, vérifier l'étoile, revenir à la carte, recharger l'app : l'étoile doit rester.
+4. **Progression** : réussir une épreuve (au moins 4 bonnes réponses sur 6), vérifier l'étoile, revenir à la carte, recharger l'app : l'étoile doit rester. Vérifier aussi qu'une épreuve ratée (moins de 4/6) affiche « Presque ! » et ne débloque pas la suivante.
 5. **Espace parent** : vérifier les totaux, puis exporter le JSON (il servira de référence pour le jour 21).
 
 Si un point échoue, noter le modèle d'appareil et la version d'Android avant de remettre l'appareil.
@@ -120,10 +120,11 @@ Sur un poste de développement (Chromium installé) :
 ```bash
 node tools/validate.mjs    # contenu, réponses, audio, livrables
 node motion/e2e.mjs        # 150 exercices, 5 récompenses, audio, hors-ligne, mobile 390x844
+node motion/qa-fixes.mjs   # seuil 4/6, échec sans étoile, libellés audio, clavier, cibles, quota
 node motion/shots.mjs      # captures de contrôle dans out/stills/
 ```
 
-`motion/e2e.mjs` doit afficher `SUCCÈS — parcours complet validé` : 150 exercices, 25 épreuves, 75 étoiles, 5 vidéos, 0 erreur console, audio et mode hors-ligne opérationnels.
+`motion/e2e.mjs` doit afficher `SUCCÈS — parcours complet validé` : 150 exercices, 25 épreuves, 75 étoiles, 5 vidéos, 0 erreur console, audio et mode hors-ligne opérationnels. `motion/qa-fixes.mjs` doit afficher `OK — correctifs d'audit vérifiés`.
 
 ## 10. Livrables de l'étape 3
 

@@ -1,7 +1,7 @@
 ﻿/* Educ.ci — MVP app (offline-first, CP1 only) */
 const DATA = window.EDUC_DATA;
 const STORAGE_KEY = 'educ_state_v1';
-const APP_VERSION = '1.0.0';
+const APP_VERSION = '1.1.0';
 
 /* ---------- state ---------- */
 function defaultState(){
@@ -48,7 +48,16 @@ function loadState(){
   } catch(e){}
   const s = defaultState(); saveState(s); return s;
 }
-function saveState(s){ localStorage.setItem(STORAGE_KEY, JSON.stringify(s)); }
+let storageFull = false;
+function saveState(s){
+  try {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(s));
+    storageFull = false;
+  } catch(e){
+    // quota atteint ou stockage désactivé : on continue la session en mémoire
+    storageFull = true;
+  }
+}
 
 let state = loadState();
 let current = { obstacle:null, epreuve:null, index:0, results:[] };
@@ -70,6 +79,7 @@ window.EDUC_DEBUG = {
     renderExercise();
   },
   reward(obsIndex, done){ current.obstacle = obsIndex; showReward(DATA.obstacles[obsIndex - 1], !!done); },
+  save(){ saveState(state); },
   refresh(){ renderMap(); renderCarnet(); renderParent(); updateTopStars(); },
 };
 
@@ -162,7 +172,16 @@ function renderMap(){
       <div><div class="name">${v.name}</div><div class="sub">${v.sub}</div></div>
       ${v.playable?`<div class="badge">${totalStars()}★</div>`:''}`;
     if(v.playable){
-      el.addEventListener('click', ()=> openObstacleList());
+      el.setAttribute('role', 'button');
+      el.tabIndex = 0;
+      el.setAttribute('aria-label', `${v.name} — ${v.sub}. ${totalStars()} étoiles. Ouvrir le sentier.`);
+      const open = () => openObstacleList();
+      el.addEventListener('click', open);
+      el.addEventListener('keydown', e => {
+        if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); open(); }
+      });
+    } else {
+      el.setAttribute('aria-label', `${v.name} — ${v.sub}. Bientôt disponible.`);
     }
     c.appendChild(el);
     if(i < VILLAGES.length-1){ const cn=document.createElement('div'); cn.className='connector'; c.appendChild(cn); }
@@ -320,16 +339,16 @@ function renderExercise(){
     box.textContent = stim;
     host.appendChild(box);
     // bouton audio pour lire le stimulus
+    const kind = ex.syllabe_affichee ? 'la syllabe' : (ex.mot_affiche ? 'le mot' : 'la phrase');
     const ab = document.createElement('div');
     ab.className='prompt-audio';
     const btn = document.createElement('button');
     btn.className='audio-btn'; btn.textContent='🔊';
-    btn.setAttribute('aria-label', 'Écouter : ' + stim);
+    btn.setAttribute('aria-label', 'Écouter ' + kind);
     btn.addEventListener('click', ()=> speak(stim));
     ab.appendChild(btn);
     const lbl = document.createElement('span');
     lbl.className = 'audio-label';
-    const kind = ex.syllabe_affichee ? 'la syllabe' : (ex.mot_affiche ? 'le mot' : 'la phrase');
     lbl.textContent = 'Écouter ' + kind;
     ab.appendChild(lbl);
     host.appendChild(ab);
@@ -339,12 +358,13 @@ function renderExercise(){
     ab.className='prompt-audio';
     const btn = document.createElement('button');
     btn.className='audio-btn'; btn.textContent='🔊';
-    btn.setAttribute('aria-label', 'Écouter : ' + ex.audio);
+    // ne jamais nommer le son : c'est souvent la réponse de l'exercice
+    btn.setAttribute('aria-label', 'Écouter le son');
     btn.addEventListener('click', ()=> speak(ex.audio));
     ab.appendChild(btn);
     const lbl = document.createElement('span');
     lbl.className = 'audio-label';
-    lbl.textContent = 'Écouter : ' + ex.audio;
+    lbl.textContent = 'Écouter le son';
     ab.appendChild(lbl);
     host.appendChild(ab);
     // tentative de lecture automatique (peut être bloquée sans geste utilisateur)
@@ -449,6 +469,12 @@ function renderTrace(host, ex){
   hint.className = 'trace-hint';
   hint.textContent = 'Trace avec ton doigt dans le cadre';
   wrap.appendChild(hint);
+  const srHint = document.createElement('span');
+  srHint.className = 'sr-only';
+  srHint.id = 'traceHelp';
+  srHint.textContent = 'Au clavier, utilise les flèches pour tracer, puis Entrée pour valider.';
+  wrap.appendChild(srHint);
+  canvas.setAttribute('aria-describedby', 'traceHelp');
   host.appendChild(wrap);
 
   let ctx = null, drawing = false, dirty = false;
@@ -503,6 +529,30 @@ function renderTrace(host, ex){
   canvas.addEventListener('pointermove', move);
   canvas.addEventListener('pointerup', end);
   canvas.addEventListener('pointercancel', end);
+
+  // tracé au clavier : les flèches déplacent un crayon virtuel
+  canvas.tabIndex = 0;
+  let pen = null;
+  canvas.addEventListener('keydown', e => {
+    const step = 14;
+    const delta = { ArrowLeft:[-step,0], ArrowRight:[step,0], ArrowUp:[0,-step], ArrowDown:[0,step] }[e.key];
+    if(delta){
+      e.preventDefault();
+      if(!ctx){ setup(); if(!ctx) return; }
+      const r = canvas.getBoundingClientRect();
+      if(!pen) pen = { x: r.width/2, y: r.height/2 };
+      ctx.beginPath();
+      ctx.moveTo(pen.x, pen.y);
+      pen.x = Math.max(2, Math.min(r.width-2, pen.x + delta[0]));
+      pen.y = Math.max(2, Math.min(r.height-2, pen.y + delta[1]));
+      ctx.lineTo(pen.x, pen.y);
+      ctx.stroke();
+      dirty = true;
+      btn.disabled = false;
+      return;
+    }
+    if((e.key === 'Enter' || e.key === ' ') && dirty){ e.preventDefault(); btn.click(); }
+  });
 
   const actions = document.createElement('div');
   actions.className = 'trace-actions';
@@ -653,22 +703,31 @@ function nextOrFinish(){
 }
 
 function finishEpreuve(){
-  const epr = currentEpreuve();
   const ost = state.obstacles[current.obstacle];
   const est = ost.epreuves[current.epreuve];
-  const correct = current.results.filter(Boolean).length;
   const total = current.results.length;
-  const ratio = correct/total;
-  let stars = 1;
-  if(ratio >= 0.7) stars = 2;
-  if(ratio >= 0.9 && current.results.every(Boolean)) stars = 3;
-  // spec: 3 stars requires no hint used; we approximate by all-correct
-  est.stars = Math.max(est.stars, stars);
-  est.done = true;
+  const correct = current.results.filter(Boolean).length;
+  const ratio = total ? correct/total : 0;
+  const need = Math.max(1, Math.ceil(total * 0.6)); // 4 bonnes réponses sur 6
+  const seconds = Math.max(1, Math.round((Date.now() - (current.startedAt || Date.now())) / 1000));
   est.attempts += 1;
   est.lastScore = Math.round(ratio*100);
-  const seconds = Math.max(1, Math.round((Date.now() - (current.startedAt || Date.now())) / 1000));
   est.lastDurationSec = seconds;
+
+  // Échec : ni étoile ni déblocage, l'enfant réessaie l'épreuve.
+  if(correct < need){
+    state.meta.history.push({ ep: current.epreuve, at: Date.now(), correct, total, seconds, stars: 0 });
+    if(state.meta.history.length > 300) state.meta.history = state.meta.history.slice(-300);
+    saveState(state);
+    showReward(currentObstacle(), false, { failed:true, correct, total, need });
+    return;
+  }
+
+  let stars = 1;
+  if(correct >= total - 1) stars = 2;
+  if(correct === total) stars = 3;
+  est.stars = Math.max(est.stars, stars);
+  est.done = true;
   state.meta.history.push({ ep: current.epreuve, at: Date.now(), correct, total, seconds, stars });
   if(state.meta.history.length > 300) state.meta.history = state.meta.history.slice(-300);
   // mastery update (simple): maîtrise' = maîtrise + k*(result - maîtrise), averaged
@@ -700,11 +759,37 @@ function finishEpreuve(){
   }
 }
 
-function showReward(obs, obstacleDone){
+function showReward(obs, obstacleDone, info){
   updateTopStars();
   showView('reward');
   const host = $('rewardHost');
   host.innerHTML = '';
+  if(info && info.failed){
+    const title = document.createElement('h2');
+    title.textContent = 'Presque !';
+    host.appendChild(title);
+    const sub = document.createElement('div');
+    sub.className='episode';
+    sub.textContent = `${info.correct} bonne(s) réponse(s) sur ${info.total}`;
+    host.appendChild(sub);
+    const hint = document.createElement('div');
+    hint.className='fragment';
+    hint.textContent = `Il en faut ${info.need} pour franchir l'épreuve. Écoute bien, puis réessaie.`;
+    host.appendChild(hint);
+    const actions = document.createElement('div');
+    actions.className = 'reward-actions';
+    const again = document.createElement('button');
+    again.textContent = 'Réessayer';
+    again.addEventListener('click', ()=> startEpreuve(current.epreuve));
+    actions.appendChild(again);
+    const back = document.createElement('button');
+    back.className = 'ghost';
+    back.textContent = 'Retour au sentier';
+    back.addEventListener('click', ()=>{ showView('obstacle'); openObstacle(current.obstacle); });
+    actions.appendChild(back);
+    host.appendChild(actions);
+    return;
+  }
   if(obstacleDone){
     const epNum = current.obstacle;
     const title = document.createElement('h2');
@@ -829,6 +914,13 @@ function renderParent(){
   version.className = 'version';
   version.textContent = `Educ.ci ${APP_VERSION} · données stockées uniquement sur cet appareil`;
   host.appendChild(version);
+  if(storageFull){
+    const warn = document.createElement('div');
+    warn.className = 'version';
+    warn.style.color = '#A52714';
+    warn.textContent = '⚠ Stockage de l\'appareil plein : la progression de cette session ne sera pas conservée.';
+    host.appendChild(warn);
+  }
 }
 
 function exportData(){

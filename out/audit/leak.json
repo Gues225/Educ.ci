@@ -1,0 +1,55 @@
+{
+  "qcm_audio": {
+    "text": "Exercice 1 / 6\nÉcoute bien le son. Quelle lettre entends-tu ?\n🔊\nÉcouter : a\na\ni\nu\no",
+    "html": "<div class=\"progress\">Exercice 1 / 6</div><div class=\"q\">Écoute bien le son. Quelle lettre entends-tu ?</div><div class=\"prompt-audio\"><button class=\"audio-btn\" aria-label=\"Écouter : a\">🔊</button><span class=\"audio-label\">Écouter : a</span></div><div class=\"options\"><button class=\"opt\">a</button><button class=\"opt\">i</button><button class=\"opt\">u</button><button class=\"opt\">o</button></div><div class=\"feedback\" id=\"feedback\" aria-live=\"polite\"></div>",
+    "answer": {
+      "type": "qcm_audio",
+      "reponse": "a",
+      "audio": "a",
+      "cible": null,
+      "paires": null,
+      "options": [
+        "a",
+        "i",
+        "u",
+        "o"
+      ]
+    }
+  },
+  "saisie": {
+    "text": "Exercice 5 / 6\nÉcris la syllabe que tu entends.\n🔊\nÉcouter : mi\nValider",
+    "html": "<div class=\"progress\">Exercice 5 / 6</div><div class=\"q\">Écris la syllabe que tu entends.</div><div class=\"prompt-audio\"><button class=\"audio-btn\" aria-label=\"Écouter : mi\">🔊</button><span class=\"audio-label\">Écouter : mi</span></div><input class=\"answer\" type=\"text\" placeholder=\"Ta réponse…\" autocapitalize=\"none\"><button class=\"submit\">Valider</button><div class=\"feedback\" id=\"feedback\" aria-live=\"polite\"></div>",
+    "answer": {
+      "type": "saisie_courte",
+      "reponse": "mi",
+      "audio": "mi",
+      "cible": null,
+      "paires": null,
+      "options": null
+    }
+  },
+  "pairing_same": {
+    "text": "Exercice 4 / 6\nRelie chaque image à son premier son.\nchat\ncheval\nchien\nch",
+    "html": "<div class=\"progress\">Exercice 4 / 6</div><div class=\"q\">Relie chaque image à son premier son.</div><div class=\"pair-zone\"><div style=\"display: flex; flex-direction: column; gap: 8px;\"><button class=\"pair-item\" data-side=\"L\" data-val=\"chat\">chat</button><button class=\"pair-item\" data-side=\"L\" data-val=\"cheval\">cheval</button><button class=\"pair-item\" data-side=\"L\" data-val=\"chien\">chien</button></div><div style=\"display: flex; flex-direction: column; gap: 8px;\"><button class=\"pair-item\" data-side=\"R\" data-val=\"ch\">ch</button></div></div><div class=\"feedback\" id=\"feedback\" aria-live=\"polite\"></div>",
+    "answer": {
+      "type": "appariement",
+      "audio": null,
+      "cible": null,
+      "paires": [
+        {
+          "gauche": "chat",
+          "droite": "ch"
+        },
+        {
+          "gauche": "cheval",
+          "droite": "ch"
+        },
+        {
+          "gauche": "chien",
+          "droite": "ch"
+        }
+      ],
+      "options": null
+    }
+  }
+}

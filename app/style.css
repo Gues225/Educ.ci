@@ -1,7 +1,7 @@
 :root{
   --cream:#F6EEE0; --ink:#17120F; --terra:#BE4326; --orange:#F2A03D;
   --green:#104E42; --indigo:#16305C; --gold:#E3B23C; --night:#0C1B33;
-  --bg:#F6EEE0; --card:#FFFFFF; --muted:rgba(23,18,15,.55);
+  --bg:#F6EEE0; --card:#FFFFFF; --muted:rgba(23,18,15,.68); --gold-dark:#7A5A0F;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{height:100%}
@@ -16,7 +16,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 .topbar{position:sticky;top:0;z-index:10;background:var(--bg);padding:14px 18px;
   display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(23,18,15,.08)}
 .topbar .title{font-weight:800;font-size:18px}
-.topbar .stars{font-size:14px;color:var(--gold);font-weight:700}
+.topbar .stars{font-size:14px;color:var(--terra);font-weight:700}
 
 .view{padding:18px;display:none}
 .view.active{display:block}
@@ -33,7 +33,8 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
   font-size:26px;background:var(--bg)}
 .village .name{font-weight:700;font-size:16px}
 .village .sub{font-size:12px;color:var(--muted);margin-top:2px}
-.village .badge{margin-left:auto;font-size:12px;font-weight:700;color:var(--gold)}
+.village .badge{margin-left:auto;font-size:12px;font-weight:700;color:var(--ink);
+  background:var(--gold);padding:4px 10px;border-radius:100px}
 .connector{width:4px;height:24px;background:rgba(23,18,15,.12);margin:0 auto;border-radius:2px}
 
 /* ---------- obstacle detail ---------- */
@@ -46,9 +47,9 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 .epreuve.done{border-left:4px solid var(--gold)}
 .epreuve .row{display:flex;align-items:center;gap:12px}
 .epreuve .title{font-weight:700;font-size:15px}
-.epreuve .stars{color:var(--gold);font-size:14px;letter-spacing:2px}
+.epreuve .stars{color:var(--gold-dark);font-size:14px;letter-spacing:2px}
 .epreuve .meta{font-size:12px;color:var(--muted);margin-top:2px}
-.epreuve button{margin-top:10px;padding:8px 14px;border-radius:12px;background:var(--terra);
+.epreuve button{margin-top:10px;min-height:48px;padding:12px 18px;border-radius:12px;background:var(--terra);
   color:#fff;font-weight:700;font-size:13px}
 
 /* ---------- exercise ---------- */
@@ -78,12 +79,14 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 .exercise .trace-hint{font-size:13px;color:var(--muted);text-align:center;margin-top:6px}
 .exercise .trace-actions{display:flex;gap:10px;margin-top:12px}
 .exercise .trace-actions .submit{flex:1;margin-top:0}
-.exercise .ghost-btn{padding:12px 16px;border-radius:14px;background:var(--bg);color:var(--ink);
+.exercise .ghost-btn{padding:12px 16px;min-height:48px;border-radius:14px;background:var(--bg);color:var(--ink);
   font-weight:700;font-size:14px;border:2px solid rgba(23,18,15,.12)}
 .exercise .pair-zone{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:8px}
-.exercise .pair-item{padding:12px;border-radius:12px;background:var(--bg);text-align:center;font-weight:600}
+.exercise .pair-item{padding:12px;min-height:48px;border-radius:12px;background:var(--bg);text-align:center;
+  font-weight:600;display:flex;align-items:center;justify-content:center}
 .exercise .drag-zone{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
-.exercise .chip{padding:10px 14px;border-radius:12px;background:var(--indigo);color:#fff;font-weight:700;font-size:18px}
+.exercise .chip{padding:10px 14px;min-height:48px;border-radius:12px;background:var(--indigo);color:#fff;
+  font-weight:700;font-size:18px;display:inline-flex;align-items:center}
 .exercise .drop{min-height:56px;border:2px dashed rgba(23,18,15,.25);border-radius:14px;
   display:flex;align-items:center;justify-content:center;gap:6px;padding:8px;margin-top:8px;flex-wrap:wrap}
 .exercise input.answer{width:100%;padding:14px;border-radius:14px;border:2px solid rgba(23,18,15,.15);
@@ -146,12 +149,14 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 .bottomnav button .ic{font-size:20px}
 
 /* ---------- misc ---------- */
-.back{display:inline-flex;align-items:center;gap:6px;margin:0 0 10px -10px;padding:10px;
+.back{display:inline-flex;align-items:center;gap:6px;margin:0 0 10px -10px;padding:12px 10px;min-height:48px;
   color:var(--terra);font-weight:700;font-size:14px;border-radius:12px}
 .empty{text-align:center;padding:40px 20px;color:var(--muted);font-size:14px}
 .confetti{position:fixed;inset:0;pointer-events:none;z-index:50}
 
 /* ---------- accessibilité ---------- */
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;
+  clip:rect(0 0 0 0);white-space:nowrap;border:0}
 :focus-visible{outline:3px solid var(--indigo);outline-offset:2px}
 @media (prefers-reduced-motion: reduce){
   *{transition:none !important;animation:none !important}

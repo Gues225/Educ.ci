@@ -1,10 +1,10 @@
 ﻿/* Educ.ci — service worker (hors-ligne : app + audio + vidéos) */
 importScripts('./audio-map.js');
 
-const CORE_CACHE = 'educ-core-v4';
+const CORE_CACHE = 'educ-core-v5';
 const MEDIA_CACHE = 'educ-media-v1';
 const CORE_ASSETS = [
-  './', './index.html', './style.css', './app.js', './data.js', './audio-map.js',
+  './', './index.html', './style.css', './app.js', './register-sw.js', './data.js', './audio-map.js',
   './manifest.webmanifest', './icon-192.png', './icon-512.png'
 ];
 const AUDIO = Object.values(self.EDUC_AUDIO || {}).map(p => './' + p);

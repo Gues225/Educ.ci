@@ -1,0 +1,997 @@
+{
+  "tests": {
+    "cibles": {
+      "320": {
+        "nbExercices": 150,
+        "nbCiblesSous48": 159,
+        "parType": {
+          "appariement": 108,
+          "glisser_deposer": 51
+        },
+        "exemples": [
+          {
+            "id": "1.1.5",
+            "type": "appariement",
+            "tag": "BUTTON",
+            "cls": "pair-item",
+            "w": 119,
+            "h": 41
+          },
+          {
+            "id": "1.1.5",
+            "type": "appariement",
+            "tag": "BUTTON",
+            "cls": "pair-item",
+            "w": 119,
+            "h": 41
+          },
+          {
+            "id": "1.1.5",
+            "type": "appariement",
+            "tag": "BUTTON",
+            "cls": "pair-item",
+            "w": 119,
+            "h": 41
+          },
+          {
+            "id": "1.1.5",
+            "type": "appariement",
+            "tag": "BUTTON",
+            "cls": "pair-item",
+            "w": 119,
+            "h": 41
+          },
+          {
+            "id": "1.1.5",
+            "type": "appariement",
+            "tag": "BUTTON",
+            "cls": "pair-item",
+            "w": 119,
+            "h": 41
+          },
+          {
+            "id": "1.1.5",
+            "type": "appariement",
+            "tag": "BUTTON",
+            "cls": "pair-item",
+            "w": 119,
+            "h": 41
+          },
+          {
+            "id": "1.1.5",
+            "type": "appariement",
+            "tag": "BUTTON",
+            "cls": "pair-item",
+            "w": 119,
+            "h": 41
+          },
+          {
+            "id": "1.1.5",
+            "type": "appariement",
+            "tag": "BUTTON",
+            "cls": "pair-item",
+            "w": 119,
+            "h": 41
+          },
+          {
+            "id": "1.2.4",
+            "type": "appariement",
+            "tag": "BUTTON",
+            "cls": "pair-item",
+            "w": 119,
+            "h": 41
+          },
+          {
+            "id": "1.2.4",
+            "type": "appariement",
+            "tag": "BUTTON",
+            "cls": "pair-item",
+            "w": 119,
+            "h": 41
+          },
+          {
+            "id": "1.2.4",
+            "type": "appariement",
+            "tag": "BUTTON",
+            "cls": "pair-item",
+            "w": 119,
+            "h": 41
+          },
+          {
+            "id": "1.2.4",
+            "type": "appariement",
+            "tag": "BUTTON",
+            "cls": "pair-item",
+            "w": 119,
+            "h": 41
+          }
+        ],
+        "exercicesConcernes": 34,
+        "debordements": []
+      },
+      "390": {
+        "nbExercices": 150,
+        "nbCiblesSous48": 168,
+        "parType": {
+          "appariement": 117,
+          "glisser_deposer": 51
+        },
+        "exemples": [
+          {
+            "id": "1.1.5",
+            "type": "appariement",
+            "tag": "BUTTON",
+            "cls": "pair-item",
+            "w": 148,
+            "h": 41
+          },
+          {
+            "id": "1.1.5",
+            "type": "appariement",
+            "tag": "BUTTON",
+            "cls": "pair-item",
+            "w": 148,
+            "h": 41
+          },
+          {
+            "id": "1.1.5",
+            "type": "appariement",
+            "tag": "BUTTON",
+            "cls": "pair-item",
+            "w": 148,
+            "h": 41
+          },
+          {
+            "id": "1.1.5",
+            "type": "appariement",
+            "tag": "BUTTON",
+            "cls": "pair-item",
+            "w": 148,
+            "h": 41
+          },
+          {
+            "id": "1.1.5",
+            "type": "appariement",
+            "tag": "BUTTON",
+            "cls": "pair-item",
+            "w": 148,
+            "h": 41
+          },
+          {
+            "id": "1.1.5",
+            "type": "appariement",
+            "tag": "BUTTON",
+            "cls": "pair-item",
+            "w": 148,
+            "h": 41
+          },
+          {
+            "id": "1.1.5",
+            "type": "appariement",
+            "tag": "BUTTON",
+            "cls": "pair-item",
+            "w": 148,
+            "h": 41
+          },
+          {
+            "id": "1.1.5",
+            "type": "appariement",
+            "tag": "BUTTON",
+            "cls": "pair-item",
+            "w": 148,
+            "h": 41
+          },
+          {
+            "id": "1.2.4",
+            "type": "appariement",
+            "tag": "BUTTON",
+            "cls": "pair-item",
+            "w": 148,
+            "h": 41
+          },
+          {
+            "id": "1.2.4",
+            "type": "appariement",
+            "tag": "BUTTON",
+            "cls": "pair-item",
+            "w": 148,
+            "h": 41
+          },
+          {
+            "id": "1.2.4",
+            "type": "appariement",
+            "tag": "BUTTON",
+            "cls": "pair-item",
+            "w": 148,
+            "h": 41
+          },
+          {
+            "id": "1.2.4",
+            "type": "appariement",
+            "tag": "BUTTON",
+            "cls": "pair-item",
+            "w": 148,
+            "h": 41
+          }
+        ],
+        "exercicesConcernes": 34,
+        "debordements": []
+      },
+      "768": {
+        "nbExercices": 150,
+        "nbCiblesSous48": 168,
+        "parType": {
+          "appariement": 117,
+          "glisser_deposer": 51
+        },
+        "exemples": [
+          {
+            "id": "1.1.5",
+            "type": "appariement",
+            "tag": "BUTTON",
+            "cls": "pair-item",
+            "w": 193,
+            "h": 41
+          },
+          {
+            "id": "1.1.5",
+            "type": "appariement",
+            "tag": "BUTTON",
+            "cls": "pair-item",
+            "w": 193,
+            "h": 41
+          },
+          {
+            "id": "1.1.5",
+            "type": "appariement",
+            "tag": "BUTTON",
+            "cls": "pair-item",
+            "w": 193,
+            "h": 41
+          },
+          {
+            "id": "1.1.5",
+            "type": "appariement",
+            "tag": "BUTTON",
+            "cls": "pair-item",
+            "w": 193,
+            "h": 41
+          },
+          {
+            "id": "1.1.5",
+            "type": "appariement",
+            "tag": "BUTTON",
+            "cls": "pair-item",
+            "w": 193,
+            "h": 41
+          },
+          {
+            "id": "1.1.5",
+            "type": "appariement",
+            "tag": "BUTTON",
+            "cls": "pair-item",
+            "w": 193,
+            "h": 41
+          },
+          {
+            "id": "1.1.5",
+            "type": "appariement",
+            "tag": "BUTTON",
+            "cls": "pair-item",
+            "w": 193,
+            "h": 41
+          },
+          {
+            "id": "1.1.5",
+            "type": "appariement",
+            "tag": "BUTTON",
+            "cls": "pair-item",
+            "w": 193,
+            "h": 41
+          },
+          {
+            "id": "1.2.4",
+            "type": "appariement",
+            "tag": "BUTTON",
+            "cls": "pair-item",
+            "w": 193,
+            "h": 41
+          },
+          {
+            "id": "1.2.4",
+            "type": "appariement",
+            "tag": "BUTTON",
+            "cls": "pair-item",
+            "w": 193,
+            "h": 41
+          },
+          {
+            "id": "1.2.4",
+            "type": "appariement",
+            "tag": "BUTTON",
+            "cls": "pair-item",
+            "w": 193,
+            "h": 41
+          },
+          {
+            "id": "1.2.4",
+            "type": "appariement",
+            "tag": "BUTTON",
+            "cls": "pair-item",
+            "w": 193,
+            "h": 41
+          }
+        ],
+        "exercicesConcernes": 34,
+        "debordements": []
+      }
+    },
+    "appariement": {
+      "paires": 4,
+      "resApresErreurs": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "feedback": "✓ Toutes les paires trouvées !",
+      "etatFinal": {
+        "stars": 1,
+        "mastery": 12,
+        "done": true,
+        "attempts": 1,
+        "lastScore": 33,
+        "lastDurationSec": 2
+      },
+      "historique": {
+        "ep": "1.1",
+        "at": 1796049830784,
+        "correct": 2,
+        "total": 6,
+        "seconds": 2,
+        "stars": 1
+      },
+      "etoilesAffichees": "Épreuve réussie !\nReconnaître les voyelles\n★☆☆\n33 % de réussite — encore 4 épreuve(s) avant l'épisode.\nContinuer"
+    },
+    "recommencer": {
+      "ex": "1.3.2",
+      "elements": [
+        "m",
+        "a"
+      ],
+      "cible": "ma",
+      "wrong": [
+        "a",
+        "m"
+      ],
+      "joined": "am",
+      "wrongOk": true,
+      "resetOk": true,
+      "resultsAfterCorrect": [
+        false,
+        true
+      ],
+      "progressApresCorrect": "Exercice 2 / 6",
+      "apres2600ms": {
+        "index": 3,
+        "progress": "Exercice 4 / 6",
+        "vueReward": null,
+        "results": [
+          false,
+          true
+        ]
+      }
+    },
+    "trace": {
+      "initial": {
+        "disabled": true
+      },
+      "apresSimpleToucher": {
+        "disabled": false
+      },
+      "feedback": "✓ Bien tracé !",
+      "results": [
+        true
+      ],
+      "vueApres": {
+        "reward": "ref: <Node>",
+        "progress": "Exercice 6 / 6"
+      }
+    },
+    "saisie": {
+      "MAMAN": {
+        "feedback": "✓ Bravo !",
+        "cls": "feedback show ok",
+        "results": [
+          true
+        ]
+      },
+      "espaces": {
+        "feedback": "✓ Bravo !",
+        "cls": "feedback show ok",
+        "results": [
+          true
+        ]
+      },
+      "faute": {
+        "feedback": "✗ Le premier mot commence par M.",
+        "cls": "feedback show ko",
+        "results": [
+          false
+        ]
+      }
+    },
+    "toutFaux": {
+      "reponses": [
+        {
+          "id": "1.5.1",
+          "type": "qcm_audio",
+          "action": true
+        },
+        {
+          "id": "1.5.2",
+          "type": "qcm_texte",
+          "action": true
+        },
+        {
+          "id": "1.5.3",
+          "type": "glisser_deposer",
+          "action": true,
+          "wrong": [
+            "i",
+            "s"
+          ]
+        },
+        {
+          "id": "1.5.4",
+          "type": "qcm_texte",
+          "action": true
+        },
+        {
+          "id": "1.5.5",
+          "type": "comptage",
+          "action": true
+        },
+        {
+          "id": "1.5.6",
+          "type": "saisie_courte",
+          "action": true
+        }
+      ],
+      "etat1_5": {
+        "stars": 1,
+        "mastery": 0,
+        "done": true,
+        "attempts": 1,
+        "lastScore": 0,
+        "lastDurationSec": 12
+      },
+      "etat2_1": {
+        "stars": 0,
+        "mastery": 0,
+        "done": false,
+        "attempts": 0,
+        "lastScore": 0
+      },
+      "historique": {
+        "ep": "1.5",
+        "at": 1796049855120,
+        "correct": 0,
+        "total": 6,
+        "seconds": 12,
+        "stars": 1
+      },
+      "rewardTexte": "Épreuve réussie !\nGrande épreuve — mélange des acquis\n★☆☆\n0 % de réussite — encore 4 épreuve(s) avant l'épisode.\nContinuer"
+    },
+    "reloadEpreuve": {
+      "avant": {
+        "progress": "Exercice 2 / 6",
+        "stars": 0
+      },
+      "apres": {
+        "vueCarte": true,
+        "villages": 9,
+        "stars12": 0,
+        "done12": false,
+        "current": {
+          "obstacle": null,
+          "epreuve": null,
+          "index": 0,
+          "results": []
+        }
+      }
+    },
+    "storage": {
+      "corrompu": {
+        "villages": 9,
+        "stars": 0,
+        "raw": "{\"palier\":\"CP1\",\"obstacles\":{\"1\":{\"epreu",
+        "parse": "ok"
+      },
+      "ancienFormat": {
+        "stars": 2,
+        "e11": {
+          "stars": 2,
+          "mastery": 0,
+          "done": true,
+          "attempts": 0,
+          "lastScore": 0
+        },
+        "sessions": 4,
+        "villages": 9
+      }
+    },
+    "quota": {
+      "vueReward": false,
+      "vueExercise": true,
+      "feedback": "✗ Deux syllabes : pa-pa.",
+      "progress": "Exercice 6 / 6",
+      "erreurs": {
+        "console": [],
+        "page": [
+          "QuotaExceededError: Quota exceeded"
+        ],
+        "failed": [],
+        "bad": []
+      }
+    },
+    "doubleClic": {
+      "results": [
+        true,
+        true
+      ],
+      "desactives": true
+    },
+    "retour": {
+      "vueObstacle": true,
+      "boutons": 2,
+      "reprise": "Exercice 1 / 6"
+    },
+    "contraste": {
+      "carte": [
+        {
+          "tag": "DIV",
+          "cls": "stars",
+          "text": "★ 2",
+          "size": 14,
+          "bold": true,
+          "ratio": 1.7,
+          "need": 4.5
+        },
+        {
+          "tag": "DIV",
+          "cls": "sub",
+          "text": "Couleurs et formes",
+          "size": 12,
+          "bold": false,
+          "ratio": 4.11,
+          "need": 4.5
+        },
+        {
+          "tag": "DIV",
+          "cls": "sub",
+          "text": "Compter et écouter",
+          "size": 12,
+          "bold": false,
+          "ratio": 4.11,
+          "need": 4.5
+        },
+        {
+          "tag": "DIV",
+          "cls": "sub",
+          "text": "Sons et syllabes",
+          "size": 12,
+          "bold": false,
+          "ratio": 4.11,
+          "need": 4.5
+        },
+        {
+          "tag": "DIV",
+          "cls": "sub",
+          "text": "Les premières syllabes",
+          "size": 12,
+          "bold": false,
+          "ratio": 4.11,
+          "need": 4.5
+        },
+        {
+          "tag": "DIV",
+          "cls": "badge",
+          "text": "2★",
+          "size": 12,
+          "bold": true,
+          "ratio": 1.96,
+          "need": 4.5
+        },
+        {
+          "tag": "DIV",
+          "cls": "sub",
+          "text": "Lecture courante",
+          "size": 12,
+          "bold": false,
+          "ratio": 4.11,
+          "need": 4.5
+        },
+        {
+          "tag": "DIV",
+          "cls": "sub",
+          "text": "Récits et opérations",
+          "size": 12,
+          "bold": false,
+          "ratio": 4.11,
+          "need": 4.5
+        },
+        {
+          "tag": "DIV",
+          "cls": "sub",
+          "text": "Grammaire et problèmes",
+          "size": 12,
+          "bold": false,
+          "ratio": 4.11,
+          "need": 4.5
+        },
+        {
+          "tag": "DIV",
+          "cls": "sub",
+          "text": "Fractions et conjugaison",
+          "size": 12,
+          "bold": false,
+          "ratio": 4.11,
+          "need": 4.5
+        },
+        {
+          "tag": "DIV",
+          "cls": "sub",
+          "text": "Synthèse et brevet",
+          "size": 12,
+          "bold": false,
+          "ratio": 4.11,
+          "need": 4.5
+        },
+        {
+          "tag": "DIV",
+          "cls": "empty",
+          "text": "MVP : seul le palier CP1 est jouable pou",
+          "size": 14,
+          "bold": false,
+          "ratio": 3.95,
+          "need": 4.5
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "",
+          "text": "Carnet",
+          "size": 11,
+          "bold": true,
+          "ratio": 4.11,
+          "need": 4.5
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "",
+          "text": "Parent",
+          "size": 11,
+          "bold": true,
+          "ratio": 4.11,
+          "need": 4.5
+        }
+      ],
+      "qcm": [
+        {
+          "tag": "DIV",
+          "cls": "stars",
+          "text": "★ 2",
+          "size": 14,
+          "bold": true,
+          "ratio": 1.7,
+          "need": 4.5
+        },
+        {
+          "tag": "DIV",
+          "cls": "progress",
+          "text": "Exercice 1 / 6",
+          "size": 12,
+          "bold": false,
+          "ratio": 4.11,
+          "need": 4.5
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "",
+          "text": "Carte",
+          "size": 11,
+          "bold": true,
+          "ratio": 4.11,
+          "need": 4.5
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "",
+          "text": "Carnet",
+          "size": 11,
+          "bold": true,
+          "ratio": 4.11,
+          "need": 4.5
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "",
+          "text": "Parent",
+          "size": 11,
+          "bold": true,
+          "ratio": 4.11,
+          "need": 4.5
+        }
+      ],
+      "qcmErreur": [
+        {
+          "tag": "DIV",
+          "cls": "stars",
+          "text": "★ 2",
+          "size": 14,
+          "bold": true,
+          "ratio": 1.7,
+          "need": 4.5
+        },
+        {
+          "tag": "DIV",
+          "cls": "progress",
+          "text": "Exercice 1 / 6",
+          "size": 12,
+          "bold": false,
+          "ratio": 4.11,
+          "need": 4.5
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "opt",
+          "text": "u",
+          "size": 18,
+          "bold": false,
+          "ratio": 1.97,
+          "need": 4.5
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "opt",
+          "text": "o",
+          "size": 18,
+          "bold": false,
+          "ratio": 1.97,
+          "need": 4.5
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "",
+          "text": "Carte",
+          "size": 11,
+          "bold": true,
+          "ratio": 4.11,
+          "need": 4.5
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "",
+          "text": "Carnet",
+          "size": 11,
+          "bold": true,
+          "ratio": 4.11,
+          "need": 4.5
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "",
+          "text": "Parent",
+          "size": 11,
+          "bold": true,
+          "ratio": 4.11,
+          "need": 4.5
+        }
+      ],
+      "appariement": [
+        {
+          "tag": "DIV",
+          "cls": "stars",
+          "text": "★ 2",
+          "size": 14,
+          "bold": true,
+          "ratio": 1.7,
+          "need": 4.5
+        },
+        {
+          "tag": "DIV",
+          "cls": "progress",
+          "text": "Exercice 5 / 6",
+          "size": 12,
+          "bold": false,
+          "ratio": 4.11,
+          "need": 4.5
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "",
+          "text": "Carte",
+          "size": 11,
+          "bold": true,
+          "ratio": 4.11,
+          "need": 4.5
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "",
+          "text": "Carnet",
+          "size": 11,
+          "bold": true,
+          "ratio": 4.11,
+          "need": 4.5
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "",
+          "text": "Parent",
+          "size": 11,
+          "bold": true,
+          "ratio": 4.11,
+          "need": 4.5
+        }
+      ]
+    },
+    "audio": {
+      "auto": {
+        "tts": [],
+        "audio": [
+          {
+            "src": "a-86f7e4.mp3",
+            "events": [
+              "playing"
+            ]
+          }
+        ]
+      },
+      "apresClic": {
+        "tts": [],
+        "audio": [
+          {
+            "src": "a-86f7e4.mp3",
+            "events": [
+              "playing"
+            ],
+            "currentTime": null
+          }
+        ]
+      }
+    },
+    "premierHorsLigne": {
+      "ok": false,
+      "error": "Error: page.goto: net::ERR_INTERNET_DISCONNECTED at https://educci.vercel.app/app/index.html\nCall log:\n\u001b[2m  - navigating to \"https://educci.vercel.app/app/index.html\", waiting until \"domcontentloaded"
+    },
+    "http": {
+      "/": {
+        "status": 200,
+        "location": null,
+        "cache": "public, max-age=0, must-revalidate",
+        "type": "text/html; charset=utf-8",
+        "csp": null,
+        "xcto": null,
+        "frame": null,
+        "nosniff": null
+      },
+      "/app/index.html": {
+        "status": 200,
+        "location": null,
+        "cache": "public, max-age=3600",
+        "type": "text/html; charset=utf-8",
+        "csp": null,
+        "xcto": null,
+        "frame": null,
+        "nosniff": null
+      },
+      "/app/app.js": {
+        "status": 200,
+        "location": null,
+        "cache": "public, max-age=3600",
+        "type": "application/javascript; charset=utf-8",
+        "csp": null,
+        "xcto": null,
+        "frame": null,
+        "nosniff": null
+      },
+      "/app/data.js": {
+        "status": 200,
+        "location": null,
+        "cache": "public, max-age=3600",
+        "type": "application/javascript; charset=utf-8",
+        "csp": null,
+        "xcto": null,
+        "frame": null,
+        "nosniff": null
+      },
+      "/app/style.css": {
+        "status": 200,
+        "location": null,
+        "cache": "public, max-age=3600",
+        "type": "text/css; charset=utf-8",
+        "csp": null,
+        "xcto": null,
+        "frame": null,
+        "nosniff": null
+      },
+      "/app/sw.js": {
+        "status": 200,
+        "location": null,
+        "cache": "public, max-age=3600",
+        "type": "application/javascript; charset=utf-8",
+        "csp": null,
+        "xcto": null,
+        "frame": null,
+        "nosniff": null
+      },
+      "/app/manifest.webmanifest": {
+        "status": 200,
+        "location": null,
+        "cache": "public, max-age=3600",
+        "type": "application/manifest+json; charset=utf-8",
+        "csp": null,
+        "xcto": null,
+        "frame": null,
+        "nosniff": null
+      },
+      "/favicon.ico": {
+        "status": 404,
+        "location": null,
+        "cache": "public, max-age=0, must-revalidate",
+        "type": "text/plain; charset=utf-8",
+        "csp": null,
+        "xcto": null,
+        "frame": null,
+        "nosniff": null
+      },
+      "/robots.txt": {
+        "status": 404,
+        "location": null,
+        "cache": "public, max-age=0, must-revalidate",
+        "type": "text/plain; charset=utf-8",
+        "csp": null,
+        "xcto": null,
+        "frame": null,
+        "nosniff": null
+      },
+      "/app/audio/a-86f7e4.mp3": {
+        "status": 200,
+        "location": null,
+        "cache": "public, max-age=3600",
+        "type": "audio/mpeg",
+        "csp": null,
+        "xcto": null,
+        "frame": null,
+        "nosniff": null
+      },
+      "/out/02-conte-ep01.mp4": {
+        "status": 200,
+        "location": null,
+        "cache": "public, max-age=31536000, immutable",
+        "type": "video/mp4",
+        "csp": null,
+        "xcto": null,
+        "frame": null,
+        "nosniff": null
+      }
+    }
+  },
+  "erreurs": {
+    "ctx0": {
+      "console": [],
+      "page": [
+        "QuotaExceededError: Quota exceeded"
+      ],
+      "failed": [],
+      "bad": []
+    },
+    "audio": {
+      "console": [],
+      "page": [],
+      "failed": [],
+      "bad": []
+    }
+  }
+}
